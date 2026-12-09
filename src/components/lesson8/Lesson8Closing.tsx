@@ -63,15 +63,9 @@ export function Lesson8Closing({ onGate, reducedMotion }: Props) {
             <ReadingRoomLine compact>{copy.bridge}</ReadingRoomLine>
             <p className="rr-surprise">{copy.nextLesson}</p>
             <div className="rr-closing-cta">
-              <button
-                type="button"
-                className="rr-btn rr-btn-soon"
-                disabled
-                aria-label={`${copy.nextLabel} (${ui.comingSoon})`}
-              >
-                <span>{copy.nextLabel}</span>
-                <span className="rr-soon">{ui.comingSoon}</span>
-              </button>
+              <Link href="/lessons/9" className="rr-btn inline-flex">
+                {copy.nextLabel}
+              </Link>
               <Link href="/" className="rr-btn-secondary inline-flex">
                 {copy.home}
               </Link>

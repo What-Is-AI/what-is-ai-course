@@ -22,6 +22,9 @@ import ltLesson7 from "../../messages/lesson7/lt.json";
 import enLesson8 from "../../messages/lesson8/en.json";
 import esLesson8 from "../../messages/lesson8/es.json";
 import ltLesson8 from "../../messages/lesson8/lt.json";
+import enLesson9 from "../../messages/lesson9/en.json";
+import esLesson9 from "../../messages/lesson9/es.json";
+import ltLesson9 from "../../messages/lesson9/lt.json";
 import enWhenItGoesLooking from "../../messages/when-it-goes-looking/en.json";
 import esWhenItGoesLooking from "../../messages/when-it-goes-looking/es.json";
 import ltWhenItGoesLooking from "../../messages/when-it-goes-looking/lt.json";
@@ -49,6 +52,7 @@ const MESSAGES: Record<Locale, Dict> = {
     asDict(enLesson6),
     asDict(enLesson7),
     asDict(enLesson8),
+    asDict(enLesson9),
     asDict(enWhenItGoesLooking),
   ),
   es: mergeMessages(
@@ -60,6 +64,7 @@ const MESSAGES: Record<Locale, Dict> = {
     asDict(esLesson6),
     asDict(esLesson7),
     asDict(esLesson8),
+    asDict(esLesson9),
     asDict(esWhenItGoesLooking),
   ),
   lt: mergeMessages(
@@ -71,6 +76,7 @@ const MESSAGES: Record<Locale, Dict> = {
     asDict(ltLesson6),
     asDict(ltLesson7),
     asDict(ltLesson8),
+    asDict(ltLesson9),
     asDict(ltWhenItGoesLooking),
   ),
 };

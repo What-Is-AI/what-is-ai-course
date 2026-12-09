@@ -197,8 +197,8 @@
         "under": "Esa es la arquitectura en la que se basan los modelos del lenguaje modernos.",
         "but": "Pero todavía no hemos recorrido todo el camino.",
         "bridge": "¿Qué ocurre realmente cuando escribes un texto en un LLM? ¿Qué es un token? ¿Cómo se convierte el texto en números? ¿Qué ocurre dentro del Transformer? ¿Y cómo convierte el modelo todo eso en su siguiente token?",
-        "nextLesson": "Lo veremos en la siguiente lección: ¿Cómo funcionan realmente los LLM?",
-        "nextLabel": "Siguiente: Lección 9 · ¿Cómo funcionan realmente los LLM?",
+        "nextLesson": "Lo veremos en la siguiente lección: ¿Cómo funcionan los LLM?",
+        "nextLabel": "Siguiente: Lección 9 · ¿Cómo funcionan los LLM?",
         "home": "Volver al inicio"
       }
     },
