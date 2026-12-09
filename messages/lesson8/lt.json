@@ -197,8 +197,8 @@
         "under": "That gives us the architecture underneath modern language models.",
         "but": "But we still haven't followed the whole path.",
         "bridge": "What actually happens when you type text into an LLM? What is a token? How does text become numbers? What happens inside the Transformer? And how does the model turn all of that into its next token?",
-        "nextLesson": "That's the next lesson: How Do LLMs Actually Work?",
-        "nextLabel": "Next: Lesson 9 – How Do LLMs Actually Work?",
+        "nextLesson": "That's the next lesson: How Do LLMs Work?",
+        "nextLabel": "Next: Lesson 9 – How Do LLMs Work?",
         "home": "Back home"
       }
     },

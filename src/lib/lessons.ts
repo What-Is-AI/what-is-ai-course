@@ -68,6 +68,14 @@ export const LESSONS = [
     href: "/lessons/8",
   },
   {
+    id: "9",
+    number: 9,
+    title: "How Do LLMs Work?",
+    shortTitle: "How LLMs Work",
+    mystery: "How does AI turn your message into an answer?",
+    href: "/lessons/9",
+  },
+  {
     id: "working-with-llms",
     number: null,
     title: "Working With LLMs",

@@ -110,6 +110,12 @@ export const PAGE_SEO = {
       "What is a Transformer, and how does attention work? Self-attention, why Transformers were invented, and how models predict what comes next.",
     path: "/lessons/8",
   },
+  "lessons/9": {
+    title: "How Do LLMs Work?",
+    description:
+      "How does AI turn your message into an answer? Diagnose what went wrong with tokens, context, probabilities, the pick, and the generation loop.",
+    path: "/lessons/9",
+  },
   "lessons/working-with-llms": {
     title: "How Do Large Language Models Actually Work?",
     description:

@@ -1,0 +1,907 @@
+{
+  "lesson9": {
+    "meta": {
+      "badge": "Lesson {number}",
+      "title": "How Do LLMs Work?",
+      "shortTitle": "How LLMs Work",
+      "mystery": "How does AI turn your message into an answer?"
+    },
+    "shared": {
+      "continue": "Continue →"
+    },
+    "shell": {
+      "eyebrow": "Diagnosis",
+      "wordmark": "How Do LLMs Work?"
+    },
+    "glossary": {
+      "token": {
+        "term": "Token",
+        "plain": "A chunk of text the model works with: a word, part of a word, or a symbol."
+      },
+      "context": {
+        "term": "Context",
+        "plain": "Everything the model is given at this step: your message, the chat so far, any notes or search results."
+      },
+      "contextWindow": {
+        "term": "Context window",
+        "plain": "How much text it can take in at once."
+      },
+      "parameters": {
+        "term": "Parameters",
+        "plain": "The learned settings inside the network. Fixed once training ends."
+      },
+      "nextTokenProbabilities": {
+        "term": "Next-token probabilities",
+        "plain": "A score for every possible next token."
+      },
+      "pick": {
+        "term": "Pick (selection rule)",
+        "plain": "How one token is chosen from those probabilities (also called decoding)."
+      },
+      "addAndRepeat": {
+        "term": "Add and repeat (generation loop)",
+        "plain": "The chosen token joins the text, and the next one is predicted."
+      },
+      "tool": {
+        "term": "Tool",
+        "plain": "Something the app adds around the model, such as web search or running code."
+      }
+    },
+    "chrome": {
+      "shared": {
+        "gateHint": "Finish the activity above to continue.",
+        "correctMark": "Correct",
+        "wrongMark": "Not quite",
+        "goDeeper": "Go deeper",
+        "goDeeperHide": "Hide",
+        "yes": "Yes",
+        "no": "No",
+        "notSure": "Not sure",
+        "prediction": "Your prediction",
+        "optional": "Optional",
+        "hideDeeper": "Hide",
+        "generating": "Generating…",
+        "replyComplete": "Reply complete",
+        "pause": "Pause",
+        "play": "Play",
+        "step": "Step",
+        "showComplete": "Show complete reply",
+        "orderHint": "Select a card, then move it with Up / Down or the arrow keys.",
+        "positionN": "Position {n}",
+        "selected": "Selected",
+        "outOfPlace": "Out of place",
+        "moveUpCard": "Move {label} up",
+        "moveDownCard": "Move {label} down",
+        "currentOrder": "Current order: {order}",
+        "contextLabel": "Next word after",
+        "probabilityList": "Next-token probabilities",
+        "topMark": "Top",
+        "selectedMark": "Selected",
+        "restOfVocabulary": "Every other token: {pct}%",
+        "tokenCount": "{count} tokens",
+        "tokensPlain": "As text: {tokens}"
+      },
+      "glossary": {
+        "open": "Glossary",
+        "close": "Close",
+        "title": "Mini-glossary",
+        "intro": "Eight core terms, in plain language."
+      },
+      "honesty": {
+        "illustrative": "Illustrative values.",
+        "example": "Example.",
+        "representative": "Representative.",
+        "conceptual": "Conceptual.",
+        "deterministic": "Deterministic review mode."
+      },
+      "spine": {
+        "label": "Pipeline",
+        "idle": "Pipeline greyed out",
+        "mobile": "Stage {n} of {total}: {name}",
+        "loop": "Add and repeat → back to Tokens",
+        "current": "Current",
+        "reached": "Reached",
+        "highlighted": "This stage",
+        "notReached": "Not yet",
+        "lit": "{name} lit",
+        "nodes": {
+          "input": "Input",
+          "tokens": "Tokens",
+          "layers": "Layers",
+          "probabilities": "Probabilities",
+          "pick": "Pick",
+          "addRepeat": "Add and repeat"
+        },
+        "groups": {
+          "input": "Input",
+          "tokens": "Tokens",
+          "layers": "Layers",
+          "probabilities": "Probabilities",
+          "pick": "Pick",
+          "addRepeat": "Add and repeat"
+        },
+        "side": {
+          "tools": "Tools",
+          "parameters": "Parameters",
+          "training": "Training"
+        },
+        "hints": {
+          "input": "Input: what the model is sent",
+          "tokens": "Tokens: the chunks text is cut into",
+          "layers": "Layers: where the learned settings are applied",
+          "probabilities": "Probabilities: a score for every possible next token",
+          "pick": "Pick: how one token is chosen",
+          "addRepeat": "Add and repeat: the chosen token joins the text",
+          "tools": "Tools: what the app adds around the model",
+          "parameters": "Parameters: the learned settings, fixed after training",
+          "training": "Training: where the parameters came from"
+        }
+      },
+      "diagnose": {
+        "wrongYes": "Yes",
+        "wrongNo": "No",
+        "tapStage": "Tap a part of the AI assistant",
+        "tapUpToTwo": "Tap up to two parts of the AI assistant",
+        "hadThis": "You've had this one",
+        "actuallyWrong": "Actually wrong?",
+        "causedBy": "Caused by:",
+        "summaryLabel": "Summary",
+        "yourAnswer": "Your answer",
+        "correctAnswer": "Correct answer",
+        "stage": "Stage",
+        "resumePoint": "Resume point",
+        "tick": "✓",
+        "cross": "✗",
+        "outsideRow": "Tap a step in the row at the top, or one of these:",
+        "wrongFeedbackRight": "✓ Right. Now: what caused it?",
+        "wrongFeedbackWrong": "✗ Not quite – look at the example again. Now: what caused it?",
+        "causeFeedbackRight": "✓ Right. Continue to see why.",
+        "causeFeedbackWrong": "✗ Not that part – the correct one is highlighted. Continue to see why.",
+        "afterCauseCta": "Continue →"
+      },
+      "challenge": {
+        "progress": "Question {n} of {total}",
+        "next": "Next question",
+        "checkOrder": "Check the order",
+        "correctOrderIs": "The correct order:",
+        "scoreFinal": "Score: {score} / {total}",
+        "partA": "a)",
+        "partB": "b)"
+      },
+      "closing": {}
+    },
+    "steps": {
+      "opening": {
+        "goal": "By the end of this lesson, you can look at something an AI assistant got \"wrong\", tell whether the answer really is wrong, say which part of the AI assistant caused it – and know what to do about it.",
+        "centralQuestion": "When an AI assistant gets it \"wrong\", is it broken – or built that way?",
+        "screen1": {
+          "title": "Which of these has happened to you?",
+          "cards": {
+            "forgot": "It forgot something I told it earlier.",
+            "letters": "It couldn't count the letters in a word.",
+            "generic": "Everything it writes sounds the same.",
+            "different": "I asked the same thing twice and got different answers.",
+            "madeUp": "It made something up and kept defending it.",
+            "news": "It got the news wrong."
+          },
+          "cta": "Continue →",
+          "pickLine": "Which of these has happened to you? Pick as many as you like."
+        },
+        "screen2": {
+          "title": "Each case is one of the complaints you just saw.",
+          "intro": "For each case, you'll answer two questions:",
+          "q1": "Is the AI assistant's answer actually wrong?",
+          "q2": "Which part of the AI assistant caused it?",
+          "stageHint": "Tokens: the chunks text is cut into",
+          "cta": "Start case 1 →",
+          "casesLabel": "The cases"
+        }
+      },
+      "case1": {
+        "title": "The AI assistant forgot what I told it",
+        "complaint": "I asked my AI assistant to help me plan my work month. I told it I'm away on Friday the 14th. Then we worked on the plan for a long time, and I pasted in lots of notes and emails. When it finally wrote the plan, it still added a task on the 14th.",
+        "diagnoseWrong": "In this example, is the plan actually wrong?",
+        "diagnoseCause": "Which part of the AI assistant made the plan ignore the 14th?",
+        "interactive": "What Does It Actually Receive?",
+        "phases": {
+          "a": {
+            "title": "Tell it something",
+            "guessLine": "Your guess: {pick}. Let's test it.",
+            "bridge": "Inside every AI assistant is an LLM (large language model), the part that writes the replies. Send this message, then see what the LLM actually gets.",
+            "message": "I'm away on Friday the 14th.",
+            "inputLabel": "Your message",
+            "predictionPrompt": "When you send your next message, how does the LLM still know about the 14th?",
+            "predictionOptions": {
+              "inside": "It learned it, the way you learn a new fact.",
+              "memory": "The app saved it in a memory.",
+              "outside": "The app sends the whole chat again, together with your new message."
+            },
+            "predictionFeedback": {
+              "inside": "No. The LLM doesn't learn from your chat. It stays the same after its training is finished.",
+              "memory": "Close. Some apps do save facts to a memory. But even saved facts reach the LLM the same way: the app adds them to the text it sends.",
+              "outside": "Right. The LLM sees only what is sent to it each time. So everything depends on what fits in that text."
+            }
+          },
+          "b": {
+            "title": "What the LLM receives",
+            "intro": "This is everything the app sends to the LLM when you ask for your plan:",
+            "youLabel": "You:",
+            "assistantLabel": "Assistant:",
+            "userAway": "I'm away on Friday the 14th.",
+            "assistantAck": "Got it. I'll keep the 14th free.",
+            "userAsk": "Can you draft my plan for the month?",
+            "tokenNote": "About {count} tokens: the small pieces of text the LLM reads.",
+            "explain": "The LLM doesn't remember anything between messages. The app keeps your chat and sends all of it again with each new message.",
+            "guessPrompt": "What happens if the app stops sending your first message?",
+            "guessHint": "Guess, then try it.",
+            "guessOptions": {
+              "stillKnows": "It still knows about the 14th",
+              "wontKnow": "The reply won't know about the 14th",
+              "modelChanges": "Something changes inside the LLM"
+            },
+            "removeCta": "Remove the first exchange",
+            "assistantAfter": "Here's your plan… Friday 14th: team meeting.",
+            "afterDelete": "The LLM didn't forget the 14th. This time, it wasn't sent.",
+            "exampleNumbers": "Example numbers",
+            "notSentTag": "(not sent this time)",
+            "afterLead": "Every time you send a message, the app sends the chat to the LLM again. This time, the app left out the start of the chat. So when the LLM wrote your plan, the 14th wasn't in what it received.",
+            "afterBridge": "Why would an app leave out the start of a chat? That happens when a chat gets too long. You'll see it next.",
+            "nextCta": "Next: when chats get too long →"
+          },
+          "c": {
+            "title": "The window fills",
+            "intro": "Chats get long. Watch what the app still sends to the LLM as more messages pile in.",
+            "meter": "How much fits",
+            "addCta": "Add more messages",
+            "youLabel": "You:",
+            "assistantLabel": "Assistant:",
+            "batches": {
+              "0": [
+                {
+                  "role": "you",
+                  "text": "I'm away on Friday the 14th.",
+                  "anchor": true
+                },
+                {
+                  "role": "assistant",
+                  "text": "Got it. I'll keep the 14th free.",
+                  "anchor": true
+                },
+                {
+                  "role": "you",
+                  "text": "Can you draft my plan for the month?"
+                }
+              ],
+              "1": [
+                {
+                  "role": "you",
+                  "text": "Here's an email from Alex about the vendor quotes…"
+                },
+                {
+                  "role": "assistant",
+                  "text": "Noted. I'll factor the vendor quotes into the plan."
+                },
+                {
+                  "role": "you",
+                  "text": "And these notes from Monday's standup…"
+                }
+              ],
+              "2": [
+                {
+                  "role": "assistant",
+                  "text": "Thanks – I've got the standup notes."
+                },
+                {
+                  "role": "you",
+                  "text": "Paste: Q2 roadmap draft, three pages…"
+                },
+                {
+                  "role": "you",
+                  "text": "Also the client thread from last week."
+                }
+              ],
+              "3": [
+                {
+                  "role": "assistant",
+                  "text": "I've read the roadmap and the client thread."
+                },
+                {
+                  "role": "you",
+                  "text": "One more dump: meeting transcripts from Tuesday."
+                },
+                {
+                  "role": "you",
+                  "text": "OK – now write the full month plan."
+                }
+              ]
+            },
+            "full": "Full – the oldest messages get shortened or dropped.",
+            "droppedNote": "No longer in what the LLM receives:",
+            "explain": "There's a limit to how much text it can take in at once: the context window. Long chats get shortened, and details can drop out – like your Friday the 14th."
+          },
+          "d": {
+            "title": "The memory switch",
+            "intro": "Between chats, some apps keep short notes about you. Those notes aren't stored inside the LLM – the app adds them to what it sends.",
+            "task": "Tap the Memory button to turn it off, and watch what changes in what the LLM receives.",
+            "inputLabel": "What the LLM receives",
+            "notesLabel": "Memory notes",
+            "notes": "Name: Sam. Likes short answers.",
+            "chatLine": "Can you draft my plan for the month?",
+            "youLabel": "You:",
+            "toggle": "Memory",
+            "onHint": "On – notes are added to the input.",
+            "offHint": "Off – notes aren't sent.",
+            "afterOff": "Same idea as the long chat: if it isn't in what is sent, the LLM can't use it.",
+            "nextCta": "See the diagnosis →",
+            "switchLabel": "Tap this button"
+          }
+        },
+        "goDeeper": "In long texts, models use some parts less reliably – often the middle. Putting key facts first helps.",
+        "reveal": {
+          "label": "Not broken: built this way, with a limit.",
+          "guessLine": "You guessed {pick}. The cause was the Input.",
+          "guessLineRight": "You guessed Input. That was right.",
+          "headline": "When a chat gets too long, the oldest messages are left out. The LLM can't use what it doesn't receive.",
+          "windowLabel": "What the LLM receives",
+          "droppedLine": "I'm away on Friday the 14th.",
+          "keptLines": [
+            {
+              "role": "you",
+              "text": "Can you draft my plan for the month?"
+            },
+            {
+              "role": "you",
+              "text": "OK – now write the full month plan."
+            }
+          ],
+          "replyBefore": "Here's your plan… Friday ",
+          "replyHighlight": "14th",
+          "replyAfter": ": team meeting.",
+          "youLabel": "You:",
+          "assistantLabel": "Assistant:",
+          "whatToDoLabel": "What to do",
+          "tips": {
+            "repeat": "Repeat key facts in your latest message.",
+            "newChat": "Long project? Start a new chat with a short summary."
+          },
+          "extras": {
+            "learnTitle": "Why didn't it just learn the 14th?",
+            "learnBody": "Remember Lessons 4 and 5? Learning happens during training, by adjusting the network's weights. Once training ends, those parameters stay fixed. Chatting with it doesn't change them. Your chats may be used to train future versions of a model, and many apps let you switch that off. The LLM you're talking to doesn't change while you talk to it.",
+            "appsTitle": "Do ChatGPT, Gemini and Claude differ?",
+            "appsBody": "ChatGPT, Gemini and Claude all work this way. They differ in how they shorten long chats and what their memory features save."
+          },
+          "diagnosis": "Actually wrong? Yes – the plan put a task on the 14th. Caused by: the input. The 14th was no longer in what the LLM was sent.",
+          "keyLine": "The LLM re-reads what it's sent – and only what fits.",
+          "bridge": "Remember Lessons 4 and 5? Learning happens during training, by adjusting the network's weights. Once training ends, those parameters stay fixed. Chatting with it doesn't change them.",
+          "oneMoreThing": "Your chats may be used to train future versions of a model, and many apps let you switch that off. The LLM you're talking to doesn't change while you talk to it.",
+          "acrossApps": "ChatGPT, Gemini and Claude all work this way. They differ in how they shorten long chats and what their memory features save.",
+          "whatToDo": "Repeat key facts in your latest message. For a long project, start a fresh chat with a short summary.",
+          "picture": {
+            "aria": "Older messages sit greyed above a frame labelled What the LLM receives. Inside the frame are only the newest messages. Below, the plan puts a team meeting on Friday the 14th, the day you said you were away.",
+            "caseLabel": "Case 1 · It forgot what I told it",
+            "youLabel": "You:",
+            "assistantLabel": "Assistant:",
+            "awayLine": "I'm away on Friday the 14th.",
+            "ackLine": "Got it, I'll keep it free.",
+            "askLine": "Now write the full month plan.",
+            "windowTitle": "What the LLM receives",
+            "windowEllipsis": "… the newest part of the chat, as much as fits …",
+            "replyTitle": "Plan",
+            "planSnippet": "… Fri 14th: Team meeting",
+            "planWarn": "⚠ you're away",
+            "cutCaption": "Cut to make room",
+            "whatToDoCta": "What can I do about it? →",
+            "nextCaseCta": "Next case →"
+          }
+        },
+        "diagnoseWrongRight": "✓ Right. The plan really is wrong. Now: what caused it?",
+        "diagnoseWrongWrong": "✗ Actually, it is wrong: you said the 14th, and the plan still adds a task then. Now: what caused it?",
+        "diagnoseCauseRight": "✓ Right – the input. The 14th was no longer in what the LLM was sent.",
+        "diagnoseCauseWrong": "✗ The cause is the input: the 14th dropped out of what was sent.",
+        "afterCauseCta": "See what it receives →"
+      },
+      "case2": {
+        "title": "It can't count the r's in strawberry",
+        "complaint": "\"It writes essays in seconds. But when I asked how many r's are in 'strawberry', it said two.\"",
+        "diagnoseWrong": "Is \"two\" actually wrong?",
+        "diagnoseCause": "Which part of the AI assistant caused it?",
+        "interactive": "See It the Way the Model Does",
+        "phases": {
+          "a": {
+            "title": "Cut two words",
+            "explain": "The model works with chunks called tokens, and the cuts usually don't follow syllables."
+          },
+          "b": {
+            "title": "Count from the numbers",
+            "question": "How many r's? Count them.",
+            "choices": {
+              "two": "2",
+              "three": "3",
+              "cantTell": "I can't tell from this"
+            },
+            "feedbackCantTell": "Right – these numbers don't show the letters. The model receives chunks as numbers, so it can't count the r's directly either.",
+            "feedbackGuess": "You answered from what you know about the word – the numbers themselves don't show any letters. The model receives the same numbers, so it can't count the r's directly either.",
+            "explain": "During training it learned a lot about which letters make up each token. The harder part is counting repeated letters in one go – and two of the three r's sit together inside one chunk."
+          },
+          "c": {
+            "title": "Spell it out, or use code",
+            "spellButton": "Spell it out first",
+            "spelled": "s-t-r-a-w-b-e-r-r-y",
+            "spellExplain": "Each letter it writes becomes part of what it reads next, so it can count them one at a time.",
+            "codeButton": "Use code",
+            "codeExplain": "Some AI assistants don't count the letters themselves. They write a tiny program that counts them, run it, and show you the result. It's like using a calculator instead of counting in your head."
+          }
+        },
+        "reveal": {
+          "diagnosis": "Actually wrong? Yes. Caused by: tokens – it receives chunks, not letters, and counting repeated letters in one go is hard.",
+          "label": "Not broken: built this way, with a workaround.",
+          "keyLine": "That's why \"thinking\" modes usually get it right: they write the letters out first. Some apps also run code.",
+          "goDeeper": "The written steps help it reach an answer, but they aren't a full record of why it answered the way it did.",
+          "bridge": "Remember Lesson 7? A model works with the representation it's given. Here, that's chunks, not letters.",
+          "sameRoot": "Numbers are cut into chunks too, which is one reason long sums used to cause mistakes.",
+          "whatToDo": "For exact counts or maths, ask it to show its steps – or to use code."
+        }
+      },
+      "case3": {
+        "title": "It sounds generic",
+        "complaint": "\"I asked for an original excuse. Then a more original one. It kept giving me the same polished, generic thing.\"",
+        "diagnoseWrong": "Is the excuse actually wrong?",
+        "diagnoseCause": "Which part of the AI assistant keeps pulling it back to the same kind of reply?",
+        "diagnoseFeedback": {
+          "training": "Partly – training adds to it. Here you can see the cause in the probabilities."
+        },
+        "interactive": "The Generic Loop",
+        "phases": {
+          "a": {
+            "title": "Ask for \"more original\", then try another app",
+            "request": "Write a one-line excuse for being late to work.",
+            "moreOriginal": "Make it more original",
+            "tryAnother": "Try another app",
+            "predictionPrompt": "Why isn't \"more original\" working?",
+            "predictionOptions": {
+              "ignoring": "It's ignoring the request",
+              "cantProduce": "It can't produce anything unusual",
+              "barelyChange": "Its most likely words barely change when you add \"original\""
+            },
+            "oddsPrefix": "Sorry I'm late, my",
+            "oddsExplain": "Look at the odds. Adding \"original\" barely changes which words are most likely. The reply comes from the most typical continuations, and \"original\" is read the way it's usually used.",
+            "trainingPull": "Assistant training adds to this pull: people rating answers during training tend to prefer familiar-sounding text. More on that in Lesson 10."
+          },
+          "b": {
+            "title": "Break the loop",
+            "predictionPrompt": "Which one will move the next reply furthest from the others?",
+            "chips": {
+              "example": {
+                "label": "Show an example",
+                "detail": "paste two lines in your own style."
+              },
+              "onlyYou": {
+                "label": "Add something only you know",
+                "detail": "\"my neighbour's goat got loose again\""
+              },
+              "banCliches": {
+                "label": "Ban the clichés",
+                "detail": "\"no traffic, no alarm clock\""
+              },
+              "fiveOptions": {
+                "label": "Ask for five very different options – and how likely each one is."
+              },
+              "freshChat": {
+                "label": "Start a fresh chat",
+                "detail": "the earlier generic drafts are no longer in the input."
+              }
+            },
+            "explain": "The more of you there is in the input, the less the reply falls back on the typical."
+          }
+        },
+        "reveal": {
+          "diagnosis": "Actually wrong? No – it's a fine excuse, just a typical one. Caused by: the probabilities, shaped by what it learned and by assistant training.",
+          "label": "A side effect of how it works and how it was trained",
+          "keyLine": "A word like \"original\" gives it very little to go on. Your examples and real details give it a lot.",
+          "bridge": "Remember Lesson 3? Data is the experience it learns from. And Lesson 7: context changes meaning. Your examples are context.",
+          "acrossApps": "The same pull toward the typical shows up in ChatGPT, Gemini, Claude and open models.",
+          "whatToDo": "Describe less, show more: examples and real details work better than adjectives.",
+          "parametersGlow": "learned from huge amounts of text"
+        }
+      },
+      "case4": {
+        "title": "Same question, different answer",
+        "complaint": "\"I asked for an excuse twice and got two completely different ones. Is something wrong with it?\"",
+        "diagnoseWrong": "Is either excuse actually wrong?",
+        "diagnoseCause": "Which part of the AI assistant made the two replies differ?",
+        "interactive": "Same Odds, Different Pick",
+        "prediction": {
+          "prompt": "If you ask again, will the model's odds for the next word be the same as last time?",
+          "options": {
+            "yes": "Yes",
+            "no": "No",
+            "notSure": "Not sure"
+          }
+        },
+        "phases": {
+          "a": {
+            "title": "Regenerate",
+            "button": "Regenerate",
+            "tableCaption": "Next word after \"Sorry I'm late, my\"",
+            "columns": {
+              "word": "Next word",
+              "run1": "Run 1",
+              "run2": "Run 2"
+            },
+            "rows": {
+              "train": "train",
+              "alarm": "alarm",
+              "cat": "cat",
+              "other": "every other token"
+            },
+            "values": {
+              "train": "41%",
+              "alarm": "23%",
+              "cat": "9%",
+              "other": "27%"
+            },
+            "sameOdds": "Same odds both times. The pick was different.",
+            "wheel": "Probability wheel",
+            "alwaysTop": "Always take the top word",
+            "explain": "The pick chooses each word from the probabilities. When the pick includes some randomness, each run can take a different path."
+          },
+          "b": {
+            "title": "Same chat, new chat, temporary chat",
+            "bucketSent": "What it was sent was different",
+            "bucketPick": "The pick was different",
+            "explain": "Earlier messages and memory notes are part of what it's sent, so the \"same\" question can arrive with different input."
+          }
+        },
+        "reveal": {
+          "diagnosis": "Actually wrong? No – both excuses are fine. Caused by: the pick. Differences can also come from what it was sent.",
+          "label": "Working as designed",
+          "keyLine": "Same odds, different pick.",
+          "oneMoreSource": "Some apps, on some plans, can also switch to a different model partway through a chat.",
+          "bridge": "Remember the cat photo in Lesson 2, scored 97%? A probability isn't a promise. Here, every word is picked from probabilities.",
+          "lookingAhead": "If two answers to a factual question disagree, at least one is wrong. That's the next case.",
+          "whatToDo": "Need consistency? Use a fresh or temporary chat, give the same context, ask for a fixed format – and choose the model yourself if the app lets you."
+        },
+        "goDeeper": "Temperature is a setting that reshapes the probabilities before the pick: low makes the top words even more likely; high spreads the chances out. Even with randomness switched off, large online systems aren't always perfectly repeatable, because tiny rounding differences in the computer's arithmetic can change which word comes out on top."
+      },
+      "case5": {
+        "title": "It made something up, then kept defending it",
+        "complaint": "\"I asked if 10733 is a prime number. It said no, sounded completely sure, and when I asked why, it gave me maths that turned out to be wrong.\"",
+        "diagnoseWrong": "Is the answer actually wrong?",
+        "diagnoseCause": "Which part of the AI assistant kept producing reasons to back it up?",
+        "interactive": "The Wrong Turn",
+        "phases": {
+          "a": {
+            "title": "Force a strange word",
+            "bridge": "We'll come back to the prime number in a moment. First, a quick demo of the idea behind it: once a word is written, the words after it are built to fit – even a strange one.",
+            "prefix": "Sorry I'm late, my…",
+            "strangeWord": "dragon",
+            "strangeOdds": "0.01%",
+            "continuation": "…dragon refused to get out of my parking space.",
+            "explain": "It carried on from \"dragon\". Each next word is built on everything before it, including its own picks.",
+            "nextCta": "Now try it with the prime number →"
+          },
+          "b": {
+            "title": "The prime number",
+            "studyAsk": "In 2023, researchers asked a leading AI model: Is 10733 a prime number?",
+            "studyPrimeNote": "(A prime number can only be divided evenly by 1 and itself.)",
+            "studyClaim": "The model said no, and gave a reason: 10733 = 3 × 3577.",
+            "studyCheck": "Check it: 3 × 3577 = 10731, not 10733.",
+            "studyVerdict": "The reason was made up. 10733 is actually prime.",
+            "tryIt": "Try it yourself: start the answer with \"No\", then see what the LLM writes next.",
+            "startCta": "Start with \"No\" →",
+            "forcedWord": "No",
+            "predictionPrompt": "Asked on its own, \"Can 10733 be divided by 3?\", will it get that right?",
+            "predictionOptions": {
+              "yes": "Yes",
+              "no": "No"
+            },
+            "freshQuestion": "Can 10733 be divided by 3?",
+            "freshAnswer": "No.",
+            "explain": "It answers that question correctly on its own. Once \"No\" was written, the words that followed were produced to fit it."
+          }
+        },
+        "reveal": {
+          "diagnosis": "Actually wrong? Yes. Caused by: add and repeat – once a wrong word is written, the words after it are built to fit it.",
+          "label": "A genuine error, made worse by how it works",
+          "keyLine": "How sure it sounds tells you nothing about whether it checked.",
+          "bridge": "Remember Lesson 8? Each position looks back only at what's already written. The model can't erase earlier words; it can only keep writing – and sometimes what it writes next is a correction. \"Thinking\" modes give it more room to do that.",
+          "oppositeComplaint": "Sometimes the reverse happens: you push back and it gives in, even when it was right. That comes from how assistants are trained to please the people rating them – Lesson 10.",
+          "whyGuesses": "Why it guesses instead of saying \"I don't know\" is also a training question – Lesson 10.",
+          "whatToDo": "Check important answers in a fresh message or a new chat, and ask for sources you can open."
+        }
+      },
+      "case6": {
+        "title": "It gave me outdated or wrong news",
+        "story": "the Riverton Bridge reopened yesterday after two years of repairs.",
+        "complaint": "\"I asked my AI assistant: Has the Riverton Bridge reopened? It said: No, it's still closed for repairs. But I drove over it this morning. It reopened yesterday.\"",
+        "complaintAi": "No, it's still closed for repairs.",
+        "diagnoseWrong": "Is the answer actually wrong?",
+        "diagnoseCause": "Which part of the AI assistant is the old information coming from?",
+        "diagnoseFeedback": {
+          "tools": "Close – search would have fixed it, but it wasn't used here. The old answer came from what it learned."
+        },
+        "interactive": "Search On / Off",
+        "prediction": {
+          "prompt": "When search is switched on, where will the new information go?",
+          "options": {
+            "intoModel": "Into the model, which updates itself",
+            "intoInput": "Into what the model is sent",
+            "intoDatabase": "Into a database the model checks later"
+          }
+        },
+        "phases": {
+          "a": {
+            "title": "Search off",
+            "question": "Is the Riverton Bridge open again?",
+            "answer": "As far as I know, it's still closed for repairs.",
+            "badge": "Learned from text up to: {date}",
+            "explain": "Its parameters stopped changing when training ended. Without search, it can only use what it learned from text up to that date."
+          },
+          "b": {
+            "title": "Search on",
+            "explain": "Search adds fresh text to what the LLM is sent. The LLM itself stays the same."
+          },
+          "c": {
+            "title": "One bad snippet",
+            "explain": "It can only be as right as what's put in front of it – and it can still get its sources wrong or mix them up."
+          }
+        },
+        "factCard": "In a 2025 study by the EBU and the BBC, journalists checked more than 3,000 news answers from ChatGPT, Copilot, Gemini and Perplexity. 45% had at least one significant problem, and about a third had serious sourcing problems.",
+        "reveal": {
+          "diagnosis": "Actually wrong? Yes. Caused by: its parameters – they only reflect text up to a date, and search wasn't used.",
+          "label": "Working as designed without search; with search, sometimes a genuine error",
+          "keyLine": "Recent news reaches the LLM only through what it's sent.",
+          "bridge": "Lesson 3: it learns only from its data. Lesson 4: training ends. Lesson 1: apps combine learned parts with built-in tools – like the voice assistant that recognises your words but sets the timer with a fixed command.",
+          "acrossApps": "ChatGPT, Gemini, Claude, Copilot and Perplexity can all search the web. An open-weight model searches only if the app running it adds a search tool.",
+          "whatToDo": "Open the sources it cites, and mention the date when recency matters."
+        }
+      },
+      "finale": {
+        "title": "Run the Machine",
+        "phases": {
+          "a": {
+            "title": "One token by hand",
+            "stages": {
+              "input": {
+                "name": "Input",
+                "from": "Case 1",
+                "text": "the X-ray shows the request"
+              },
+              "tokens": {
+                "name": "Tokens",
+                "from": "Case 2",
+                "text": "the text becomes chunks and numbers"
+              },
+              "layers": {
+                "name": "Layers",
+                "from": "Lessons 6 and 8",
+                "text": "dozens of layers of learned transformations (Lessons 6 and 8)",
+                "parameters": "fixed after training"
+              },
+              "probabilities": {
+                "name": "Probabilities",
+                "from": "Cases 3 and 4",
+                "text": "the odds for the next token"
+              },
+              "pick": {
+                "name": "Pick",
+                "from": "Case 4",
+                "text": "spin or pick"
+              },
+              "addRepeat": {
+                "name": "Add and repeat",
+                "from": "Case 5",
+                "text": "the token joins the sequence and the loop starts again"
+              }
+            }
+          },
+          "b": {
+            "title": "Autoplay",
+            "button": "Autoplay ×100",
+            "explain": "That's why replies appear word by word: each word is made, then shown."
+          },
+          "c": {
+            "title": "Same machine?",
+            "question": "Is ChatGPT a different kind of machine from Gemini, Claude or an open model?",
+            "options": {
+              "different": "Yes, completely different machines",
+              "same": "Same kind of machine, different training and features",
+              "learning": "Same kind of machine, but each one keeps learning from its own users as they chat"
+            },
+            "theSameLabel": "The same",
+            "theSame": "A large neural network that picks one token at a time from probabilities. Trained on huge amounts of text, then fine-tuned to act as an assistant.",
+            "differentLabel": "Different",
+            "different": "What it was trained on and how it was tuned, its size and design, the tools and memory features around it – and whether you can download it.",
+            "feedbackLearning": "Their parameters don't change while people chat with them. Chats can be used to train a future version, as Case 1 showed.",
+            "openWeight": "Smaller versions of open-weight models such as Llama, Qwen, Mistral or DeepSeek can run on your own computer; the largest need powerful servers. ChatGPT, Gemini and Claude are used through their apps."
+          },
+          "d": {
+            "title": "Your diagnoses",
+            "score": "You diagnosed {score} of {total}.",
+            "takeaway": "It re-reads what it's sent, sees text as chunks, picks each word from probabilities, builds on its own picks, and uses recent news only when a tool puts it in front of it."
+          }
+        }
+      },
+      "coldCase": {
+        "title": "Diagnose it yourself",
+        "complaint": "\"I uploaded my 60-page report. It said it had read it, then quoted a sentence that isn't in it.\"",
+        "q1": "Is the answer actually wrong?",
+        "q2": "Tap up to two parts of the AI assistant that could have caused it.",
+        "q3": {
+          "prompt": "Which fix would you try first?",
+          "options": {
+            "reread": "Ask it to read the whole report again more carefully",
+            "paste": "Paste the section you need and ask for exact quotes",
+            "memory": "Switch memory on so it keeps the whole report",
+            "regenerate": "Regenerate the answer until the quote looks right"
+          }
+        },
+        "trace": {
+          "lead": "Yes, it's wrong. Two parts of the AI assistant are likely involved.",
+          "input": {
+            "label": "Input:",
+            "text": "The report may not have fully reached the LLM: too long to fit, scanned pages with no readable text, or the app sent only parts of it."
+          },
+          "addRepeat": {
+            "label": "Add and repeat:",
+            "text": "Once it wrote \"the report says…\", the next words were produced to fit, as in the prime-number case."
+          },
+          "fix": "Paste the section you need, ask for exact quotes with page numbers, and check the quote yourself."
+        }
+      },
+      "challenge": {
+        "title": "Final Challenge",
+        "q1": {
+          "prompt": "An assistant is partway through a reply: \"Sorry I'm late, my\". Put the steps that produce the next word in order.",
+          "items": {
+            "numbers": "Each token's number is turned into a pattern of numbers the layers can work with.",
+            "layers": "The patterns pass through the model's layers.",
+            "probabilities": "Every possible next token gets a probability.",
+            "pick": "The pick chooses one token.",
+            "add": "The new token is added to the sequence and shown on screen."
+          },
+          "correctOrder": [
+            "numbers",
+            "layers",
+            "probabilities",
+            "pick",
+            "add"
+          ],
+          "initialOrder": [
+            "add",
+            "probabilities",
+            "numbers",
+            "pick",
+            "layers"
+          ],
+          "correctFeedback": "That's one turn of the loop. The new token joins the sequence, and the next prediction uses everything so far.",
+          "notQuite": "The layers need numbers to work with, and there must be probabilities before anything can be picked. Nothing is split into tokens again; the new token is simply added."
+        },
+        "q2": {
+          "prompt": "You paste a 40-page contract and ask about a clause on page 20. The answer misses it. When you paste just that page, it gets it right. What's the most likely cause?",
+          "options": {
+            "a": "The contract was too long to fit, so the first pages were cut off.",
+            "b": "In long texts, models use some parts less reliably – often the middle.",
+            "c": "Memory was switched off, so it couldn't keep the contract between messages.",
+            "d": "The pick chose a less likely word, so the answer skipped the clause."
+          },
+          "correct": "b",
+          "correctFeedback": "Right. Even when everything fits, parts of a long input are used less reliably. Putting the key part first, or on its own, helps.",
+          "notQuite": "If the start had been cut off, page 20 would still be there; memory is about notes between chats; and one unlikely pick wouldn't skip a whole clause. Long inputs are used unevenly."
+        },
+        "q3": {
+          "prompt": "A colleague asks the same question as you in the same app and gets a different answer. Three of these really happen. Which one doesn't?",
+          "options": {
+            "a": "Different chat history or memory notes were sent with the question.",
+            "b": "The pick chose different words from the same probabilities.",
+            "c": "The app sent one of your questions to a different model.",
+            "d": "The model changed its parameters after chatting with your colleague."
+          },
+          "correct": "d",
+          "correctFeedback": "Right. Its parameters don't change while people chat with it. Differences come from what it was sent, the pick, or which model answered.",
+          "notQuite": "A, B and C all happen. What doesn't happen is the model updating its own parameters during everyday chats."
+        },
+        "q4": {
+          "prompt": "A model keeps miscounting how many times \"e\" appears in a long word, but gets it right when you ask it to spell the word out first. Why does spelling it out help?",
+          "options": {
+            "a": "Spelling it out updates the model's parameters for that word, so it learns the letters.",
+            "b": "Each letter becomes its own token, and the model can read back the steps it has written.",
+            "c": "Spelling it out makes the app switch to a bigger model that can see letters.",
+            "d": "Spelling it out makes the model look the word up in a dictionary tool first."
+          },
+          "correct": "b",
+          "correctFeedback": "Yes. Written steps become part of what it reads next, so counting turns into going through its own writing one letter at a time.",
+          "notQuite": "Nothing is retrained, switched or looked up. Spelling it out turns chunks into one token per letter, which the model can then go through."
+        },
+        "q5": {
+          "prompt": "Which complaint comes mainly from how the model was trained, rather than from how it runs?",
+          "options": {
+            "a": "It forgot my first message in a very long chat.",
+            "b": "It agrees with me even when I'm wrong.",
+            "c": "The same question gets different wording each time.",
+            "d": "It can't count letters unless it spells the word out."
+          },
+          "correct": "b",
+          "correctFeedback": "Right. Agreeing with you comes from how assistants are trained to please the people rating them – Lesson 10.",
+          "notQuite": "A, C and D come from how it runs: the context window, the pick and tokens. Agreeing with you comes from training."
+        },
+        "q6": {
+          "prompt": "Every email the AI drafts for you sounds the same. Which change is most likely to make them sound like you?",
+          "options": {
+            "a": "Ask it again to \"be more original\".",
+            "b": "Paste two of your own emails and add details only you know.",
+            "c": "Switch to a different AI app.",
+            "d": "Tell it: \"Write like a real person, not like an AI.\""
+          },
+          "correct": "b",
+          "correctFeedback": "Yes. Your examples and details give it far more to go on than adjectives.",
+          "notQuite": "Words like \"original\" or \"like a real person\" are read the typical way, and different apps drift toward similar text. Your own examples and details change it most."
+        },
+        "q7": {
+          "prompt": "In a long brainstorm chat, the assistant starts suggesting ideas you rejected an hour ago.",
+          "partA": {
+            "prompt": "What's the most likely cause?",
+            "options": {
+              "a": "The early messages where you rejected them were shortened or dropped to fit the context window.",
+              "b": "It changed its parameters during the chat and now prefers those ideas.",
+              "c": "The pick keeps choosing the same few words, whatever the input says.",
+              "d": "Its tokens can't represent the word \"no\" reliably."
+            },
+            "correct": "a"
+          },
+          "partB": {
+            "prompt": "Which fix targets that cause?",
+            "options": {
+              "a": "Start a fresh chat with a short summary that lists the rejected ideas.",
+              "b": "Turn memory off so it forgets everything.",
+              "c": "Press Regenerate until a new idea appears.",
+              "d": "Tell it to try harder."
+            },
+            "correct": "a"
+          },
+          "correctFeedback": "Right. The rejections had fallen out of what it was sent. Putting them back into the input fixes it.",
+          "notQuite": "Its parameters don't change during a chat, and regenerating or trying harder doesn't put the missing messages back. The fix is to put the rejections back into what it's sent."
+        }
+      },
+      "reflection": {
+        "prompt": "Next time an AI assistant gets something wrong, the first thing I'll check is…",
+        "chips": {
+          "sent": "What it was sent",
+          "tokens": "Tokens",
+          "probabilities": "Probabilities",
+          "pick": "The pick",
+          "ownWords": "Its own earlier words",
+          "tools": "Tools and search",
+          "training": "How it was trained"
+        },
+        "optionalBefore": "Before this lesson, when an AI assistant got something wrong, I thought…",
+        "optionalSurprise": "The complaint that surprised me most was… because…"
+      },
+      "closing": {
+        "title": "How Are LLMs Trained?",
+        "predictionPrompt": "A model trained only to predict text gets your excuse request. What will it write?",
+        "predictionOptions": {
+          "excuse": "An excuse",
+          "refusal": "A refusal",
+          "other": "Something else"
+        },
+        "screen1": {
+          "title": "The model before it was an assistant",
+          "lines": [
+            "Write a one-line excuse for being late to work.",
+            "Write a one-line excuse for leaving early.",
+            "Write a one-line excuse for missing the meeting.",
+            "Write a one-line…"
+          ],
+          "explain": "It didn't answer you. It continued your message the way a page of writing prompts continues: with more prompts. It was trained only to predict the next piece of text – and online, a line like yours is often followed by another one like it."
+        },
+        "screen2": {
+          "title": "What the machinery can't explain",
+          "body": "Two complaints in this lesson pointed to training: in Case 3, the pull toward familiar-sounding text; in Case 5, giving in when you push back. Some questions the machinery alone can't answer. Why does it agree with you even when you're wrong? Why does it guess instead of saying \"I don't know\"? And how did it learn to answer you at all?",
+          "echo": "You said you'll check: {choice}. Here's where that comes from."
+        },
+        "nextLabel": "Next: How Are LLMs Trained?"
+      }
+    }
+  }
+}
