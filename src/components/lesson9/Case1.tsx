@@ -55,8 +55,9 @@ const UI = {
   dropped: "(dropped)",
 } as const;
 
+/** Message-catalog lines widen `role` to `string`; keep that here. */
 type ChatLine = {
-  role: "you" | "assistant";
+  role: string;
   text: string;
   anchor?: boolean;
 };
