@@ -1,0 +1,387 @@
+{
+  "lesson6": {
+    "meta": {
+      "badge": "Leçon {number}",
+      "title": "L'apprentissage profond",
+      "shortTitle": "L'apprentissage profond",
+      "mystery": "Que devient possible quand un réseau neuronal peut s'appuyer sur ses propres représentations antérieures ?"
+    },
+    "shared": {
+      "continue": "Continuer →"
+    },
+    "shell": {
+      "eyebrow": "La profondeur",
+      "wordmark": "L'apprentissage profond"
+    },
+    "steps": {
+      "arrive": {
+        "plaque": "Ouverture",
+        "title": "À partir de quand un ensemble de pixels devient-il un « 7 » ?",
+        "body1": "Un réseau neuronal ne reçoit pas l'idée d'un « 7 ». Il reçoit des informations numériques provenant des pixels.",
+        "body2": "Comment ces informations deviennent-elles alors quelque chose que le réseau peut utiliser pour reconnaître un 7 ?",
+        "cta": "Commencer →"
+      },
+      "compose": {
+        "plaque": "Étape par étape",
+        "title": "Chaque étape s'appuie sur la précédente",
+        "body": "C'est le même 7 que tout à l'heure. Empilez quelques modifications — comme appliquer un filtre photo par-dessus un autre — et observez comment chacune agit sur le résultat de l'étape précédente, et non sur l'original.",
+        "gateHint": "Ajoutez-en au moins deux pour voir le résultat.",
+        "pivot": "Vous venez de choisir vous-même ces étapes. Et si le réseau pouvait trouver les siennes — et bien plus utiles encore ?",
+        "cta": "Voir à quoi ressemble l'apprentissage →"
+      },
+      "compressHuman": {
+        "plaque": "Le 7, en 20 nombres",
+        "title": "Décrivez ce 7 avec seulement 20 nombres",
+        "body": "Imaginez que vous décriviez ce 7 à quelqu'un par téléphone pour qu'il puisse le redessiner — mais tout ce que vous pouvez envoyer, ce sont 20 nombres. Réglez chaque valeur comme vous voulez et regardez ce qui est dessiné à partir d'eux. Ensuite, découvrez les 20 nombres que le réseau a choisis.",
+        "liveHelper": "Faites glisser n'importe quel curseur — le dessin se met à jour au fur et à mesure.",
+        "panelTarget": "Le 7",
+        "panelYours": "Dessiné à partir de vos 20 nombres",
+        "panelNetwork": "Dessiné à partir des 20 nombres du réseau",
+        "clueLabel": "Valeur {n} sur {total}",
+        "showNetwork": "Révéler les 20 nombres du réseau",
+        "tryAgain": "Réessayer",
+        "takeaway": "N'importe qui peut choisir 20 nombres. Mais ceux-ci ont été appris à partir de l'image, ils contiennent donc assez d'informations pour que le réseau reconstruise le 7.",
+        "cta": "Maintenant, réduisez-le encore →"
+      },
+      "compressBottleneck": {
+        "plaque": "Le 7, réduit",
+        "title": "Et si on vous donnait encore moins de nombres ?",
+        "body": "Il y a un instant, le réseau résumait ce 7 en 20 nombres. Modifiez maintenant le nombre de nombres qu'il a le droit d'utiliser et observez quelle part du 7 réapparaît.",
+        "controlLabel": "Combien de nombres",
+        "scaleHint": "plus de nombres → plus de détails · moins de nombres → moins de détails",
+        "readout": {
+          "5": "5 nombres : seule la forme grossière du 7 subsiste.",
+          "20": "20 nombres : toujours clairement un 7, quelques détails perdus.",
+          "100": "100 nombres : presque tous les détails reviennent."
+        },
+        "takeaway": "Moins il a de nombres à sa disposition, moins le 7 peut subsister. Il conserve la forme générale et abandonne d'abord les détails fins.",
+        "cta": "Qu'est-ce qui a subsisté ? →"
+      },
+      "compressReveal": {
+        "plaque": "Représentation",
+        "title": "Ces 20 nombres ont un nom : une représentation",
+        "definition": "Une représentation saisit quelque chose d'une manière qui conserve les informations utiles et laisse de côté le reste.",
+        "analogy": "Comme une carte saisit les caractéristiques importantes d'un lieu sans en montrer chaque détail, ou comme un résumé retient les idées principales d'un long article.",
+        "recap": "Vous ne pourriez pas résumer le 7 en 20 nombres à la main. Le réseau, si — pas avec des mots, mais avec 20 nombres qui contiennent assez d'informations pour le redessiner.",
+        "tease": "Alors, que conserve-t-on et que laisse-t-on de côté quand il reste très peu de place ?",
+        "cta": "Voir ce qui a subsisté →"
+      },
+      "deepenCallback": {
+        "plaque": "Profondeur",
+        "title": "Les couches s'appuient les unes sur les autres",
+        "body1": "Chaque couche reprend la représentation de la couche précédente et la transforme en une nouvelle représentation.",
+        "body2": "Les chercheurs constatent souvent que ces couches développent des motifs de plus en plus complexes après l'entraînement. Mais c'est quelque chose que nous observons dans le réseau entraîné — ce n'est pas un ensemble de règles qui lui aurait été donné.",
+        "cta": "Comparer un réseau peu profond et un réseau profond →"
+      },
+      "deepenInspect": {
+        "plaque": "Profondeur",
+        "title": "Que peuvent faire plus d'étapes ?",
+        "body": "Laissons le 7 de côté pour un écran — cette énigme montre l'idée plus clairement. Chaque point a l'une de deux couleurs, et le réseau doit tracer une ligne qui place une couleur de chaque côté.",
+        "shallowLabel": "Peu profond",
+        "shallowResult": "Peu d'étapes : la ligne reste droite — et ne peut pas les séparer. Il réussit {pct} % du temps.",
+        "deeperLabel": "Plus profond",
+        "deeperResult": "Plus d'étapes : la ligne peut se courber et les envelopper — elle les sépare maintenant. Il réussit {pct} % du temps.",
+        "takeaway": "C'est de nouveau La séparation impossible de la leçon 5 : une seule ligne droite n'y arrive pas. Plus d'étapes permettent au réseau de courber la ligne pour lui donner une forme qui y parvient. Voilà ce que la profondeur apporte — pas « plus intelligent », juste capable de gérer des formes plus difficiles.",
+        "training": "Entraînement du réseau peu profond et du réseau plus profond…",
+        "cta": "Ne suffirait-il pas d'ajouter plus d'unités ? →"
+      },
+      "deepenWidth": {
+        "plaque": "Profondeur",
+        "title": "Ne suffirait-il pas plutôt d'ajouter plus d'unités ?",
+        "body": "La profondeur a aidé sur cette énigme. Mais voici l'objection évidente : au lieu d'empiler des couches, pourquoi ne pas garder une seule couche et y mettre plus d'unités ? Le même nombre de pièces dans les deux cas. Disposez-les en largeur ou empilez-les en profondeur. Essayez les deux avec les mêmes points.",
+        "controlLabel": "Comment répartir vos unités",
+        "options": {
+          "wide": "Une couche large",
+          "deep": "Quelques couches empilées"
+        },
+        "layoutAnnounce": {
+          "wide": "Disposition : une couche large",
+          "deep": "Disposition : trois couches empilées"
+        },
+        "predictLabel": "Votre pronostic : plus d'unités dans une seule couche permettront-elles de séparer les points ?",
+        "preds": {
+          "yes": "Oui, la largeur suffit",
+          "no": "Non, il faut des couches"
+        },
+        "predictFirst": "Pronostiquez d'abord, puis essayez les deux dispositions.",
+        "illustrativeNote": "À titre indicatif — {n} unités dans les deux cas (une couche large contre trois couches empilées).",
+        "training": "Entraînement…",
+        "readout": {
+          "wide": "Une couche large, {n} unités : la ligne ne peut toujours pas se courber — {pct} % de réussite. Plus de largeur n'a pas permis de la courber.",
+          "deep": "Les mêmes {n} unités réparties sur quelques couches : la ligne enveloppe les points — {pct} % de réussite."
+        },
+        "verdict": {
+          "separated": "séparés",
+          "notSeparated": "non séparés"
+        },
+        "takeaway": "Plus d'unités dans une seule couche, ce n'est pas la même chose que plus de couches. Avec le même nombre de pièces, les empiler en étapes permet à chaque étape de remodeler ce qu'a fait la précédente — la frontière peut donc se courber et s'enrouler d'une manière qu'une couche large ne permet pas. La profondeur, ce n'est pas « plus de neurones ». Ce sont des pièces qui s'appuient les unes sur les autres.",
+        "hedge": "En principe, une seule couche peut s'ajuster à presque n'importe quelle forme — si on la rend assez large. Le piège, c'est que « assez large » peut vouloir dire absurdement large, au point d'être impraticable. L'empilement permet d'obtenir la même puissance dans une taille raisonnable. La profondeur échange de la largeur contre de l'ordre.",
+        "cta": "Plus de profondeur aide-t-elle toujours ? →"
+      },
+      "deepenPlateau": {
+        "plaque": "Profondeur",
+        "title": "Plus, c'est toujours mieux ?",
+        "body": "Vous venez de voir qu'ajouter de la profondeur aidait. La question suivante est donc naturelle : si un peu de profondeur aide, en ajouter toujours plus rend-il toujours le réseau meilleur ?",
+        "predictLabel": "Votre pronostic :",
+        "preds": {
+          "improve": "Cela continue de s'améliorer",
+          "plateau": "Cela plafonne",
+          "worse": "Cela empire"
+        },
+        "addDepth": "Ajouter plus de profondeur →",
+        "chartTitle": "Performance selon la profondeur",
+        "chartSummaryTemplate": "Monte jusqu'à la profondeur {peak}, puis redescend — plus de profondeur n'aide plus.",
+        "readout": {
+          "rising": "Profondeur {d} : {pct} % — mieux.",
+          "peak": "Profondeur {d} : {pct} % — le meilleur jusqu'ici.",
+          "slip": "Profondeur {d} : {pct} % — commence à reculer.",
+          "worse": "Profondeur {d} : {pct} % — pire, et plus difficile à entraîner.",
+          "shallow": "Profondeur {d} : {pct} % — trop peu profonde, ne peut pas assez se courber."
+        },
+        "reveal": "Plus de profondeur n'est pas automatiquement mieux. Passé un certain point, les couches supplémentaires arrêtent d'aider et commencent à nuire — elles deviennent plus difficiles à entraîner et le modèle obtient de moins bons résultats. La profondeur est une opportunité, pas une garantie.",
+        "predictFirst": "Pronostiquez d'abord, puis ajoutez de la profondeur.",
+        "cta": "Continuer →"
+      },
+      "deepenReveal": {
+        "plaque": "Profondeur",
+        "title": "La profondeur est une opportunité, pas une garantie",
+        "body1": "Plus de couches donnent à un réseau plus de marge pour apprendre — mais rendent aussi l'entraînement plus difficile. Une profondeur supplémentaire n'est pas automatiquement mieux.",
+        "historyCallback": "Comme vous l'avez vu dans la leçon 5, certains motifs sont trop complexes pour une seule couche. Ajouter des couches rend possibles davantage de transformations.",
+        "historyNew": "L'empilement seul ne suffisait pas. Les méthodes d'entraînement devaient aussi progresser. En 2012, AlexNet a montré ce qui devenait possible quand la profondeur rencontrait un entraînement praticable, des données et de la puissance de calcul.",
+        "whyLabel": "Pourquoi c'était important",
+        "whyBody": "ImageNet était une grande référence pour la reconnaissance d'objets dans les images. La percée d'AlexNet a contribué à montrer que les grands réseaux profonds pouvaient remarquablement bien fonctionner dès lors que les méthodes d'entraînement, les données et la puissance de calcul étaient prêtes.",
+        "cta": "Continuer →"
+      },
+      "budget": {
+        "plaque": "Échelle",
+        "title": "Vous disposez d'un budget de calcul fixe pour l'entraînement",
+        "body": "Faut-il le dépenser pour agrandir le modèle ou pour lui donner plus de données d'entraînement ?",
+        "helper": "Choisissez une approche pour dépenser le budget.",
+        "options": {
+          "bigger": {
+            "name": "Un modèle plus grand",
+            "label": "Consacrer l'essentiel du budget à un modèle plus grand"
+          },
+          "data": {
+            "name": "Plus de données",
+            "label": "Consacrer l'essentiel du budget à plus de données d'entraînement"
+          },
+          "balanced": {
+            "name": "Équilibré",
+            "label": "Faire croître ensemble la taille du modèle et les données d'entraînement"
+          }
+        },
+        "revealTitle": "Le calcul est un budget",
+        "reveal": "Pour un budget de calcul d'entraînement fixe, la taille du modèle et les données d'entraînement doivent croître ensemble — pas la taille du modèle seule.",
+        "chinchillaLabel": "Chinchilla (2022)",
+        "chinchillaBody": "70 milliards de paramètres + plus de données, avec à peu près la même puissance de calcul que Gopher, bien plus grand avec ses 280 milliards de paramètres — et de meilleurs résultats quand la taille et les tokens croissent ensemble.",
+        "cta": "Continuer →"
+      },
+      "challenge": {
+        "plaque": "Défi final",
+        "title": "L'apprentissage profond est utile parce que…",
+        "cta": "Continuer →"
+      },
+      "reflection": {
+        "plaque": "Réflexion",
+        "title": "Prenez le temps d'y réfléchir",
+        "sub": "Écrivez autant ou aussi peu que vous le souhaitez — puis continuez.",
+        "beforeLabel": "Avant cette leçon, je pensais que l'apprentissage profond était…",
+        "beforePlaceholder": "simplement empiler plus de couches… agrandir les modèles…",
+        "afterLabel": "Maintenant, je pense que l'apprentissage profond est…",
+        "afterPlaceholder": "composer des transformations apprises pour construire des représentations utiles — et la profondeur est une opportunité, pas une garantie…",
+        "cta": "Continuer →"
+      },
+      "tracker": {
+        "plaque": "Modèle mental",
+        "title": "Avant et après",
+        "before": "Les réseaux neuronaux ont des couches et des paramètres ajustables.",
+        "after": "L'apprentissage profond utilise plusieurs couches de transformations apprises pour construire des représentations utiles à partir des données.",
+        "cta": "Continuer →"
+      },
+      "closing": {
+        "plaque": "Suivant",
+        "title": "Vous venez de voir ce qui se passe quand un réseau peut enchaîner une transformation après l'autre.",
+        "question": "Mais qu'apprend réellement le réseau à représenter ?",
+        "nextWorld": "La salle d'écoute",
+        "hint": "Des données et une tâche — sans qu'on lui dise quelles caractéristiques rechercher. Alors, d'où viennent ces caractéristiques utiles ?",
+        "nextLabel": "Suivant : Des caractéristiques aux représentations",
+        "home": "Retour à l'accueil →"
+      }
+    },
+    "data": {
+      "reconstructionVerdicts": {
+        "5": {
+          "network": "Dessiné à partir des nombres du réseau : décomposé — pas assez de place pour conserver le 7.",
+          "humanGarbage": "Dessiné à partir de vos nombres : un 7 méconnaissable."
+        },
+        "20": {
+          "network": "Dessiné à partir des nombres du réseau : ressemble encore au 7 ; quelques détails perdus.",
+          "humanGarbage": "Dessiné à partir de vos nombres : un 7 méconnaissable."
+        },
+        "100": {
+          "network": "Dessiné à partir des nombres du réseau : assez détaillé ; ressemble encore au 7.",
+          "humanGarbage": "Dessiné à partir de vos nombres : un 7 méconnaissable."
+        }
+      },
+      "deepenVerdicts": {
+        "shallowFail": "Réseau peu profond : non séparé — la frontière reste trop simple.",
+        "deeperWraps": "Réseau plus profond : la frontière se courbe et enveloppe les données.",
+        "plateaued": "La courbe d'entraînement a plafonné — plus de profondeur n'a pas continué d'aider.",
+        "overfit": "L'entraînement s'est amélioré sur l'ensemble jouet, mais la courbe montre un surapprentissage (overfitting) ou un entraînement instable."
+      },
+      "featureVizCaption": "Les chercheurs observent des motifs comme ceux-ci après l'entraînement — ce ne sont pas des règles données au réseau.",
+      "finalChallenge": {
+        "prompt": "L'apprentissage profond est utile parce que…",
+        "options": [
+          {
+            "id": "A",
+            "label": "Il fait que les ordinateurs pensent plus profondément."
+          },
+          {
+            "id": "B",
+            "label": "Il ajoute simplement plus de neurones."
+          },
+          {
+            "id": "C",
+            "label": "Il permet aux réseaux neuronaux de composer de nombreuses transformations apprises et de construire des représentations utiles à partir des données."
+          }
+        ],
+        "correctId": "C"
+      },
+      "transformations": [
+        "brighten",
+        "blur",
+        "sharpen",
+        "contrast",
+        "invert",
+        "reduce detail"
+      ],
+      "budgetChoices": [
+        "bigger",
+        "data",
+        "balanced"
+      ]
+    },
+    "chrome": {
+      "arrive": {
+        "pixels": "Pixels",
+        "earlyTransform": "Première transformation",
+        "deeperRepresentation": "Représentation plus profonde",
+        "descentComplete": "Descente terminée.",
+        "watchingStages": "Observation de l'image qui traverse des étapes translucides…"
+      },
+      "compose": {
+        "originalToResult": "Original → Résultat",
+        "originalArrow": "Original → ",
+        "arrowResult": " → Résultat",
+        "stackedChanges": "{n} modifications empilées — chacune agit sur la précédente, pas sur l'original.",
+        "transforms": {
+          "brighten": "éclaircir",
+          "blur": "flouter",
+          "sharpen": "accentuer la netteté",
+          "contrast": "augmenter le contraste",
+          "invert": "inverser",
+          "reduce detail": "réduire les détails"
+        }
+      },
+      "compressHuman": {
+        "couldNotLoadTools": "Impossible de charger les outils de dessin.",
+        "couldNotLoadNetwork": "Impossible de charger les nombres du réseau.",
+        "networkValues": "Les 20 valeurs du réseau",
+        "yourValues": "Vos 20 valeurs",
+        "originalAndDrawings": "Original et dessins",
+        "originalHandwritten7": "7 manuscrit original",
+        "yourAttemptLocked": "Votre tentative (verrouillée)",
+        "fromYourValues": "À partir de vos 20 valeurs",
+        "fromNetwork20": "À partir des 20 du réseau",
+        "original": "Original",
+        "finding": "Constat"
+      },
+      "compressBottleneck": {
+        "couldNotLoadDrawings": "Impossible de charger les dessins.",
+        "drawingFailed": "Le dessin a échoué.",
+        "originalAndDrawing": "Original et dessin",
+        "originalHandwritten7": "7 manuscrit original",
+        "original": "Original",
+        "the7": "Le 7",
+        "fromNNumbers": "À partir de {n} nombres",
+        "whatComesBack": "Ce qui revient"
+      },
+      "compressReveal": {
+        "whatJustHappened": "Ce qui vient de se passer",
+        "highlightedTerm": "une représentation"
+      },
+      "deepenPlateau": {
+        "noDepthsMeasured": "Aucune profondeur mesurée pour l'instant.",
+        "depthsSoFar": "Points de profondeur jusqu'ici : {points}."
+      },
+      "depthOpportunity": {
+        "fewLayers": "Peu de couches",
+        "fewLayersNote": "Certains motifs sont hors de portée.",
+        "moreLayers": "Plus de couches",
+        "moreLayersNote": "Davantage de transformations deviennent possibles.",
+        "tooMuch": "Trop ?",
+        "tooMuchNote": "Plus de profondeur peut aussi rendre l'entraînement plus difficile.",
+        "alexNet": "2012 — AlexNet",
+        "alexNetNote": "Réseaux profonds + meilleur entraînement",
+        "deepTrainable": "Profond + entraînable",
+        "theArc": "La trajectoire",
+        "input": "Entrée",
+        "output": "Sortie",
+        "asideTooMuch": "Plus de couches donnent au réseau plus de marge pour apprendre — mais rendent aussi l'entraînement plus difficile.",
+        "asideAlexNet": "AlexNet a montré que les grands réseaux profonds pouvaient fonctionner quand les méthodes d'entraînement, les données et la puissance de calcul étaient prêtes.",
+        "layerOne": "{n} couche",
+        "layerMany": "{n} couches"
+      },
+      "layerStack": {
+        "inputRepresentation": "Représentation d'entrée",
+        "nextLayerTransforms": "La couche suivante la transforme",
+        "deeperRepresentation": "Représentation plus profonde",
+        "caption": "Ce que produit une couche devient le point de départ de la couche suivante."
+      },
+      "budget": {
+        "fixedBudget": "Budget fixe",
+        "modelSize": "Taille du modèle",
+        "trainingData": "Données d'entraînement",
+        "afterChoice": "Votre choix modifie la façon dont le budget fixe est dépensé.",
+        "beforeChoice": "Choisissez une option — puis découvrez ce qu'a montré la recherche.",
+        "finding": "Constat"
+      },
+      "challenge": {
+        "correct": "Correct — des transformations composées et des représentations utiles.",
+        "wrong": "Pas tout à fait. Rappelez-vous : largeur contre profondeur — plus d'unités dans une seule couche ne pouvaient pas courber la ligne ; empiler ces mêmes unités le pouvait. La profondeur, ce sont des transformations composées, pas plus de neurones ni « réfléchir plus fort ». Réessayez."
+      },
+      "tracker": {
+        "before": "Avant la leçon 6",
+        "after": "Après la leçon 6"
+      },
+      "closing": {
+        "edges": "Bords",
+        "shape": "Forme",
+        "pattern": "Motif",
+        "features": "Caractéristiques",
+        "representation": "Représentation",
+        "usefulStructure": "Structure utile, gardée compacte"
+      },
+      "deepenWidth": {
+        "finding": "Constat",
+        "verdictSuffix": "Verdict : {verdict}."
+      }
+    },
+    "seoSpine": {
+      "h1": "Qu'est-ce que l'apprentissage profond ?",
+      "lead": "L'apprentissage profond utilise des réseaux neuronaux à nombreuses couches pour que le système construise des représentations internes plus riches — des motifs simples à des éléments plus abstraits — en empilant des transformations.",
+      "sections": [
+        {
+          "heading": "Pourquoi les réseaux neuronaux sont-ils profonds ?",
+          "body": "La profondeur permet à chaque étape de réutiliser ce que les couches précédentes ont déjà calculé. Un modèle peu profond se heurte souvent à un mur ; un empilement plus profond peut composer de nombreux petits calculs en un comportement plus flexible."
+        },
+        {
+          "heading": "Qu'apprennent les couches dans l'apprentissage profond ?",
+          "body": "Les premières couches s'accrochent souvent à une structure plus simple. Les couches suivantes combinent ces réponses en caractéristiques de plus haut niveau. Cette progression représente une grande partie de ce que veut vraiment dire « l'apprentissage profond expliqué »."
+        }
+      ]
+    }
+  }
+}

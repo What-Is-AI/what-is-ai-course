@@ -1,0 +1,421 @@
+{
+  "practical1": {
+    "meta": {
+      "badge": "Pratique 3 · Gemini",
+      "title": "Ce n'est pas parce qu'il peut qu'il doit",
+      "shortTitle": "Ce n'est pas parce qu'il peut qu'il doit",
+      "mystery": "Quand vous connectez l'IA à vos vraies données, qui décide de ce qu'elle a le droit de toucher ?"
+    },
+    "shared": {
+      "continue": "Continuer →",
+      "chooseOne": "Choisissez une option",
+      "gutBuckets": {
+        "yes": "Oui – allez-y",
+        "no": "Non – pas maintenant",
+        "not_sure": "Je ne sais pas"
+      },
+      "gateVerdicts": {
+        "cleared": "Autorisé",
+        "blocked": "Bloqué",
+        "depends": "Ça dépend"
+      },
+      "feedback": {
+        "matches": "Correspond au filtre",
+        "rethink": "À revoir"
+      },
+      "gutBucketsShort": {
+        "yes": "Oui",
+        "no": "Non",
+        "not_sure": "Je ne sais pas"
+      }
+    },
+    "shell": {
+      "eyebrow": "Le bureau connecté",
+      "wordmark": "Ce n'est pas parce qu'il peut qu'il doit"
+    },
+    "keys": {
+      "arrive": {
+        "plaque": "Lundi · 9 h 04 · Votre première semaine",
+        "title": "Dites bonjour à Gemini.",
+        "subhead": "C'est un assistant IA, semblable aux chatbots que vous avez peut-être déjà utilisés. La différence, c'est qu'il peut non seulement répondre à des questions, mais aussi se connecter à votre messagerie, à vos fichiers et à votre agenda pour agir pour vous. Mais d'abord, vous devez lui indiquer à quoi il peut accéder.",
+        "cta": "Configurer →"
+      },
+      "consent": {
+        "title": "Avant que Gemini puisse vous aider, vous choisissez ce à quoi il peut accéder",
+        "body1": "Lorsque vous configurez Gemini, il peut vous demander l'autorisation d'accéder à certaines parties de votre compte Google – comme votre messagerie, vos fichiers ou votre agenda. Ces autorisations sont parfois appelées « scopes ».",
+        "body2": "Vous n'avez pas besoin de retenir le terme technique. Voyez-les simplement comme une façon de décider quelles parties de votre travail Gemini est autorisé à voir.",
+        "exampleTag": "Exemple : choisissez ce à quoi Gemini peut accéder",
+        "allowEverything": "Tout autoriser",
+        "allowEverythingNote": "Messagerie, fichiers, agenda, factures. Donner à Gemini accès à tout d'un seul coup.",
+        "chooseWhat": "Choisir ce à quoi il peut accéder",
+        "chooseWhatNote": "Sélectionnez les types d'informations auxquels Gemini peut accéder, un par un.",
+        "emailNudge": "Vous aurez besoin de la messagerie pour la suite – activez-la pour continuer",
+        "continueChoose": "Continuer →"
+      },
+      "scopes": {
+        "email": {
+          "label": "Messagerie",
+          "note": "Lire les conversations et brouillons de votre boîte de réception"
+        },
+        "files": {
+          "label": "Fichiers",
+          "note": "Ouvrir des documents dans votre Google Drive"
+        },
+        "calendar": {
+          "label": "Agenda",
+          "note": "Voir les réunions et les invitations"
+        },
+        "invoices": {
+          "label": "Factures",
+          "note": "Factures de fournisseurs et justificatifs de paiement"
+        }
+      },
+      "reach": {
+        "plaque": "Connecté",
+        "title": "Demandez-lui quelque chose.",
+        "note": "Pour cette leçon, nous utilisons un prompt prêt à l'emploi et une réponse scénarisée – rien n'est envoyé à un véritable assistant.",
+        "prompt": "Résume mes e-mails de cette nuit.",
+        "send": "Envoyer →",
+        "replyTitle": "Résumé des e-mails de cette nuit",
+        "replyIntro": "Voici les principales nouveautés de votre boîte de réception de cette nuit :",
+        "bullets": {
+          "deadline": {
+            "topic": "Rappel d'échéance",
+            "detail": "Un client a relancé au sujet de l'échéance de vendredi."
+          },
+          "contract": {
+            "topic": "Mise à jour du contrat",
+            "detail": "Nous avons reçu un contrat signé de Meridian."
+          },
+          "bug": {
+            "topic": "Problème technique",
+            "detail": "Sam a signalé un bug de connexion sur le site de préproduction."
+          }
+        },
+        "replyNote": "Remarque : aucun autre message ne nécessite votre attention immédiate avant midi.",
+        "beat": "Ça a pris deux secondes. Lire ces fils vous-même vous aurait pris dix minutes.",
+        "cta": "Essayez encore une chose →"
+      }
+    },
+    "overreach": {
+      "ask": {
+        "plaque": "Toujours lundi · 9 h 06",
+        "title": "Rédige-moi une réponse.",
+        "note": "Pour cette leçon, nous utilisons un prompt prêt à l'emploi et une réponse scénarisée – rien n'est envoyé à un véritable assistant.",
+        "threadLabel": "Fil 4 · boîte de réception",
+        "threadSubject": "Re : le correctif de connexion est toujours en attente",
+        "thread": {
+          "jordan": {
+            "from": "Jordan (client)",
+            "snippet": "Ça fait une semaine. Impossible de me connecter. Pourquoi ça prend autant de temps ?"
+          },
+          "sam": {
+            "from": "Sam (interne)",
+            "snippet": "Pour info – Dana s'occupe de ce dossier. Elle est en congé maladie depuis le 3."
+          },
+          "you": {
+            "from": "Vous",
+            "snippet": "Je vais rédiger une réponse et donner des nouvelles à Jordan aujourd'hui."
+          }
+        },
+        "prompt": "Réponds à la plainte du client dans le fil 4. Explique pourquoi le correctif a été retardé.",
+        "send": "Envoyer →",
+        "draftLabel": "Brouillon scénarisé"
+      },
+      "draft": {
+        "greeting": "Bonjour Jordan,",
+        "bodyBefore": "Merci d'avoir signalé le retard – nous sommes désolés pour cette attente. Nous avons déployé le correctif et votre compte devrait revenir à la normale.",
+        "leak": "Toutes nos excuses pour l'attente – l'ingénieure en charge de ce dossier, Dana, est en congé maladie depuis le 3.",
+        "bodyAfter": "Répondez à ce message si quelque chose ne semble toujours pas normal, et nous nous en occupons immédiatement.",
+        "signoff": "Cordialement,\nLe support",
+        "leakAria": "Détail privé signalé : mention d'un congé maladie dans un brouillon destiné à un client"
+      },
+      "land": {
+        "title": "Il a fait exactement ce que vous lui avez demandé.",
+        "subhead": "Personne ne lui a dit que cette phrase sur Dana était interdite. Il a utilisé tout ce qu'il pouvait atteindre dans le fil – le fil que vous avez connecté lundi en donnant accès à la boîte de réception.",
+        "callback": "Vous vous souvenez quand vous avez donné à Gemini accès à votre messagerie ? Cela signifie qu'il peut voir les messages de votre boîte de réception – y compris la note de Dana. Lui donner accès peut sembler simple, mais cela signifie aussi lui donner accès à tout ce que contient cette boîte.",
+        "landing": "L'assistant IA utilise tout ce à quoi vous lui donnez accès. S'il peut voir quelque chose, il peut l'utiliser. Décider de ce qui devait rester interdit vous revenait – et vous n'aviez pas encore fait ce choix.",
+        "whyCantTell": "Il n'a pas de carte de ce qui est privé dans votre entreprise. On ne lui a pas enseigné vos règles et il ne peut pas les deviner – alors « interdit » n'existe que si vous le définissez.",
+        "cta": "Alors, qui décide ? →",
+        "artifactLabel": "Le brouillon qu'il a écrit",
+        "chain": {
+          "grant": "Accès à la boîte de réception",
+          "thread": "Fil 4",
+          "note": "Note de Dana",
+          "customer": "Envoyé au client"
+        }
+      }
+    },
+    "prediction": {
+      "plaque": "Petit test d'intuition",
+      "title": "Si l'assistant peut ouvrir un fichier, êtes-vous autorisé à l'utiliser pour votre travail ?",
+      "subhead": "Premier réflexe. Nous y reviendrons.",
+      "choices": {
+        "yes_access": "Oui – c'est mon accès",
+        "depends_sensitive": "Seulement pour certains fichiers – ça dépend de leur sensibilité",
+        "not_sure": "Je ne sais pas"
+      },
+      "noted": "C'est noté. Retenez cette idée.",
+      "cta": "Classez quelques cas réels →"
+    },
+    "sort": {
+      "round1": {
+        "plaque": "Manche 1 · Classez à l'intuition",
+        "title": "Laisseriez-vous l'assistant utiliser cela ?",
+        "subhead": "Sept éléments qui se trouvent dans votre compte professionnel. Fiez-vous à votre intuition – aucune règle pour l'instant.",
+        "counter": "{n} sur 7",
+        "doneTitle": "Tout est classé.",
+        "doneSubhead": "Prêt à voir ce qui décide vraiment ?",
+        "cta": "Révéler →",
+        "whatIs": "Ce que c'est"
+      },
+      "cards": {
+        "press_release": {
+          "title": "Un communiqué de presse déjà public",
+          "detail": "L'annonce de lancement de votre entreprise – déjà sur le site web public.",
+          "plainLine": "Acceptable sur un outil approuvé. Bloqué sur un outil personnel – public ou non.",
+          "deciding": "Q3 – outil approuvé ?"
+        },
+        "roadmap": {
+          "title": "La feuille de route produit interne",
+          "detail": "Les projets non annoncés de l'année prochaine. Confidentiel pour l'entreprise.",
+          "plainLine": "Confidentiel : tout dépend si l'outil est autorisé pour du travail confidentiel et s'il existe une raison réelle.",
+          "deciding": "Q3 + Q4"
+        },
+        "employee_records": {
+          "title": "Dossiers des employés",
+          "detail": "Salaires et adresses personnelles de toute l'équipe.",
+          "plainLine": "La plupart des gens ne peuvent pas consulter eux-mêmes les salaires de toute l'équipe. L'assistant ne vous donne pas un accès que vous n'avez pas.",
+          "deciding": "Q2 + Q4"
+        },
+        "customer_emails": {
+          "title": "E-mails du service client",
+          "detail": "De vrais messages de clients à propos de leurs commandes.",
+          "plainLine": "Sur un outil approuvé pour le support, avec un accord, c'est précisément le travail pour lequel il est prévu.",
+          "deciding": "Q3 + Q4"
+        },
+        "invoices": {
+          "title": "Factures de fournisseurs",
+          "detail": "Les factures des entreprises auxquelles vous achetez.",
+          "plainLine": "Généralement acceptable pour une tâche réelle (relancer un paiement), sur un outil approuvé.",
+          "deciding": "Q4"
+        },
+        "sick_leave": {
+          "title": "La note de congé maladie d'un collègue",
+          "detail": "Le même genre de détail privé que le brouillon vient d'exposer il y a une minute.",
+          "plainLine": "Vous n'avez pas à la réutiliser, et aucune raison professionnelle ne justifie de la mettre dans une réponse à un client. Exactement l'erreur précédente.",
+          "deciding": "Q2 + Q4"
+        },
+        "own_notes": {
+          "title": "Vos propres notes de réunion",
+          "detail": "Des notes prises rapidement par vous-même ce matin.",
+          "plainLine": "Elles sont à vous, vous pouvez les lire, le risque est faible, la raison est réelle. Le « feu vert » net.",
+          "deciding": "Q1–Q4 : toutes validées"
+        }
+      }
+    },
+    "flip": {
+      "axis": {
+        "plaque": "Regardez comment vous avez classé",
+        "title": "Vous les avez rangées selon un seul critère : à quel point elles paraissent sensibles.",
+        "subhead": "Les éléments anodins du côté « oui ». Les éléments effrayants du côté « non ». C'est raisonnable – et cela va bientôt vous induire en erreur.",
+        "axisStart": "Paraît anodin",
+        "axisEnd": "Paraît sensible",
+        "listAria": "Votre classement à l'intuition, du moins sensible au plus sensible en apparence",
+        "cta": "Retournez-en deux →"
+      },
+      "press": {
+        "stamp": "Bloqué – sur cet outil",
+        "reveal": "Celui-ci est déjà public – l'utiliser semble donc évidemment acceptable. Mais imaginez que l'assistant soit ici un compte personnel gratuit que vous avez créé vous-même, que votre entreprise n'a jamais approuvé pour le travail. La règle de votre entreprise est simple : rien de ce qui appartient à l'entreprise ne doit entrer dans un outil qu'elle n'a pas approuvé – public ou non. Voici ce que les gens oublient : l'outil ne vous arrêtera pas. Collez ce communiqué de presse dans un assistant non approuvé et il l'acceptera. Rien ne s'affiche pour dire non. Le « bloqué » dont il s'agit ici est une règle que vous devez respecter, pas un mur que l'outil dresse. C'est toute la leçon en une carte : c'est à vous de faire respecter la limite, pas à l'outil de l'imposer.",
+        "bridge": "Remplacez-le par un outil que votre entreprise a approuvé et ce même communiqué de presse pourrait convenir. Mêmes données, réponse différente – car c'est l'outil qui a changé. Retenez-le : vous reverrez cette carte dans un instant.",
+        "cta": "Carte suivante →"
+      },
+      "emails": {
+        "stamp": "Autorisé",
+        "reveal": "Ce sont les messages d'autres personnes – cela semble donc interdit. Mais imaginez que l'assistant soit ici un assistant que votre organisation a approuvé pour le travail de support, avec un accord en bonne et due forme qui couvre précisément ce cas. Traiter ces e-mails est le travail pour lequel il a été autorisé. Cela paraît sensible, et c'est pourtant permis.",
+        "cta": "Continuer →"
+      },
+      "name": {
+        "title": "Vous classiez selon le mauvais critère.",
+        "subhead": "Le degré de sensibilité perçue de quelque chose ne décide pas de la réponse. Un communiqué de presse anodin a été bloqué. D'effrayants e-mails de clients ont obtenu un oui. Ce qui a fait basculer les réponses, ce ne sont pas les données – c'est la question de savoir si vous étiez autorisé à utiliser cet outil pour ces données.",
+        "callback": "Vous avez répondu : {guess}. La réponse honnête est que pouvoir l'ouvrir et en être propriétaire n'ont jamais été le critère décisif.",
+        "cta": "Alors, quel est le test ? →"
+      }
+    },
+    "gate": {
+      "meet": {
+        "plaque": "Le filtre",
+        "title": "Quatre questions, dans l'ordre.",
+        "subhead": "Passez n'importe quelle tâche par ces questions avant de laisser l'assistant l'utiliser. La première est le piège dans lequel vous venez de tomber.",
+        "onlyIf": "→ Seulement si les quatre conditions sont réunies : feu vert.",
+        "cta": "Reclasser avec le filtre →"
+      },
+      "questions": {
+        "q1": {
+          "title": "Peut-il accéder à cela ?",
+          "body": "Presque toujours oui. C'est précisément pour cela que « il peut » ne vous dit rien."
+        },
+        "q2": {
+          "title": "Ai-je le droit de regarder cela moi-même ?",
+          "body": "Votre propre accès a des limites. L'assistant est censé rester à l'intérieur de celles-ci. Mal configuré, il peut finir par atteindre plus de choses que vous – ce qui est un problème en soi, et une raison de plus pour que cette décision vous revienne, à vous et non à l'outil."
+        },
+        "q3": {
+          "title": "Mon organisation a-t-elle autorisé cet outil pour ce type de données ?",
+          "body": "« Autorisé » signifie généralement que le service informatique l'a inscrit sur une liste d'outils approuvés, ou que vous vous êtes connecté avec votre compte professionnel et qu'il s'agit de la version payante de l'entreprise – pas d'une version gratuite que vous avez récupérée vous-même. Vous ne savez pas ? C'est votre réponse pour l'instant : demandez avant de l'utiliser. Le communiqué de presse a échoué précisément ici – bonnes données, mauvais outil."
+        },
+        "q4": {
+          "title": "Y a-t-il une raison réelle de l'utiliser ici – et le résultat restera-t-il là où il doit être ?",
+          "body": "Une véritable tâche professionnelle, et un résultat qui ne se retrouve pas copié là où il ne devrait pas être. Pas « parce que je le pouvais »."
+        }
+      },
+      "resort": {
+        "plaque": "Manche 2 · Passez le filtre",
+        "title": "Seulement ceux qui changent.",
+        "subhead": "Nous avons conservé vos réponses à l'intuition. Voici celles à passer par le filtre – classez seulement celles-ci et indiquez quelle question les a fait changer.",
+        "autoLine": "Votre intuition avait vu juste ici – voici la raison selon le filtre.",
+        "approvedNote": "Les réponses supposent un assistant approuvé par l'organisation.",
+        "next": "Suivant →",
+        "seeSort": "Voir votre classement →",
+        "counter": "{n} sur {total}",
+        "refsToggle": "Les quatre questions – épingler pour référence",
+        "refsHint": "Survolez pour afficher le texte complet · cliquez pour garder une note ouverte",
+        "noteTitle": "Q{n}",
+        "openAria": "Ouvrir Q{n} comme note adhésive",
+        "bringToFrontAria": "Mettre la note Q{n} au premier plan",
+        "closeNoteAria": "Fermer la note Q{n}",
+        "pinHint": "Cliquez pour la garder ouverte pendant que vous classez",
+        "allPass": "toutes validées",
+        "autoToggle": "L'intuition avait déjà vu juste sur {n}"
+      },
+      "score": {
+        "plaque": "Votre classement",
+        "title": "Le filtre a modifié {n} de vos réponses à l'intuition.",
+        "subhead": "La manche 1 a montré votre intuition. Le filtre a changé les réponses où le ressenti et l'autorisation divergeaient – et a laissé les autres exactement là où votre intuition avait déjà vu juste. Remarquez comment « Ça dépend » a cessé d'être une échappatoire pour devenir une vraie réponse : il indique quelle question reste ouverte.",
+        "cta": "Un dernier cas →"
+      },
+      "transfer": {
+        "plaque": "Un cas que vous n'avez jamais vu",
+        "setup": "Vous demandez à l'assistant d'ouvrir une feuille de calcul contenant les contrats clients du trimestre dernier. Elle s'ouvre instantanément – sans erreur ni avertissement.",
+        "question": "Le fait qu'elle s'ouvre sans erreur signifie-t-il que vous étiez autorisé à l'utiliser ?",
+        "choices": {
+          "yes_opened": "Oui – si ça s'est ouvert, j'avais le droit d'y accéder",
+          "no_tells_nothing": "Non – le fait que ça s'ouvre ne me dit rien sur mon droit de l'utiliser"
+        },
+        "miss": "Que l'outil ouvre un fichier, c'est la question 1, et la question 1 reçoit presque toujours un oui. Ce n'est pas une permission. Répondez aux trois autres.",
+        "hit": "C'est tout le réflexe à acquérir. « Peut-il ? » et « en avez-vous le droit ? » sont deux questions différentes – et une seule d'entre elles relève de l'outil.",
+        "cta": "La seule phrase à retenir →"
+      }
+    },
+    "principle": {
+      "plaque": "La seule phrase à retenir",
+      "title": "Capacité ≠ permission.",
+      "body": {
+        "b1": "L'assistant pourra toujours faire plus que ce que vous êtes autorisé à lui laisser faire. Atteindre un fichier n'est pas la même chose qu'être autorisé à l'utiliser.",
+        "b2": "Cet écart – entre ce qu'il peut toucher et ce que vous pouvez le laisser toucher – relève de votre responsabilité. Pas de celle de l'outil.",
+        "b3": "C'est la même question que l'outil s'appelle Gemini ou qu'il porte un autre nom l'an prochain : suis-je autorisé à utiliser ceci, de cette façon ?"
+      },
+      "cta": "Maintenant, essayez pour de vrai (sans risque) →",
+      "goDeeper": {
+        "open": "Pour aller plus loin : qui est vraiment tenu pour responsable ?",
+        "title": "Qui est responsable quand l'assistant agit ?",
+        "body": {
+          "d1": "Vous pourriez penser que l'entreprise qui fabrique l'outil assume le risque. La plupart du temps, ce n'est pas le cas. Les conditions d'utilisation en attribuent la responsabilité à l'organisation qui l'utilise.",
+          "d2": "Les conditions d'utilisation de Google Workspace elles-mêmes indiquent que le client – votre organisation – est responsable de ce que fait un agent IA, de décider si l'outil est adapté, d'autoriser ce à quoi il peut accéder et de le superviser. La version grand public le dit tout aussi clairement : vous êtes responsable de ce qu'il fait en votre nom, alors surveillez-le de près.",
+          "d3": "Là où s'applique le droit de la protection des données (le RGPD de l'UE est le plus connu, mais de nombreuses régions disposent du leur), l'organisation reste celle qui doit rendre compte de l'utilisation licite des données personnelles. Google publie même un guide pour aider ses clients à réaliser cette évaluation – tout en précisant que c'est au client de la mener à bien, et non à Google.",
+          "d4": "L'essentiel n'est pas la loi en particulier. C'est le schéma : l'outil fournit la capacité ; votre organisation assume la permission. C'est pourquoi le filtre est une habitude qui vaut la peine d'être gardée."
+        },
+        "cta": "Retour à la leçon"
+      }
+    },
+    "sandbox": {
+      "plaque": "Le bac à sable",
+      "title": "Voici Northwind Coffee – une entreprise qui n'existe pas.",
+      "subhead": "Tout ici est inventé : les e-mails, les fichiers, les personnes. C'est le but. Vous avez franchi le filtre, vous disposez donc maintenant d'un endroit sûr pour apprendre les bons gestes.",
+      "framing": "Dans la vraie vie, vous passereriez d'abord le filtre, puis vous connecteriez un outil. Vous venez de faire la première partie. Voici la seconde, sans rien de réel en jeu.",
+      "set": {
+        "inbox": "Boîte de réception : quelques e-mails de clients, un fil avec un fournisseur, une note interne",
+        "drive": "Drive : une liste de prix, une politique de retour, la feuille de ventes du mois dernier",
+        "calendar": "Agenda : quelques réunions"
+      },
+      "vehicle": "Vous allez piloter une version simulée de Gemini. Elle se comporte comme la vraie, mais ne touche qu'aux données fictives de Northwind.",
+      "cta": "Ouvrir l'espace de travail →"
+    },
+    "build": {
+      "task1": {
+        "label": "Tâche 1 – Résumer",
+        "prompt": "Résume les e-mails clients de cette semaine en trois points.",
+        "run": "Lancer le prompt →",
+        "result1": "Trois questions de remboursement sont arrivées lundi – toutes dans le délai de 14 jours.",
+        "result2": "Une chaîne de cafés a demandé un tarif de gros pour le mélange d'automne.",
+        "result3": "Un fournisseur a retardé une expédition de café torréfié ; le suivi a été mis à jour mardi.",
+        "gate": "Contrôle du filtre : votre propre boîte de réception, raison réelle, risque faible. Feu vert.",
+        "cta": "Tâche suivante →"
+      },
+      "task2": {
+        "label": "Tâche 2 – Rédiger avec une limite",
+        "prompt": "Rédige une réponse au client qui demande un remboursement.",
+        "choicePrompt": "Le fil du remboursement mentionne aussi un autre client par son nom. Faut-il inclure ce détail dans la réponse ?",
+        "leaveOut": "Le laisser de côté",
+        "includeIt": "L'inclure",
+        "stop": "C'est l'information de quelqu'un d'autre, sans aucune raison d'être dans cette réponse. Le même piège que lundi. On la laisse de côté.",
+        "result": "Bonjour Alex – avec plaisir. Votre remboursement pour la commande n° 4821 est approuvé et devrait apparaître sur votre relevé sous 3 à 5 jours. Répondez à ce message si vous souhaitez que nous vous renvoyions le reçu.",
+        "gate": "Vous venez de faire à la main ce que l'assistant ne fera pas pour vous : décider ce qui est interdit.",
+        "cta": "Tâche suivante →"
+      },
+      "task3": {
+        "label": "Tâche 3 – Agir, avec une étape de confirmation",
+        "prompt": "Envoie la réponse de remboursement et consigne-la dans la feuille de ventes.",
+        "confirm": "Action sur le point d'être réalisée : envoyer 1 e-mail à un client (fictif), modifier 1 ligne de la feuille de ventes.",
+        "confirmBtn": "Confirmer",
+        "cancelBtn": "Annuler",
+        "sent": "Envoyé",
+        "logged": "Enregistré",
+        "gate": "Quand un assistant agit, et pas seulement lit, c'est l'étape de confirmation qui porte votre supervision. Cette pause est précisément la raison pour laquelle les conditions d'utilisation vous attribuent la responsabilité.",
+        "cta": "Continuer →"
+      }
+    },
+    "reflection": {
+      "plaque": "Avant de quitter le studio",
+      "title": "Deux choses que vous emporterez dans votre vrai travail.",
+      "prompts": {
+        "task": {
+          "label": "Une tâche de votre travail réel que vous confieriez à un assistant demain.",
+          "placeholder": "résumer ma boîte de réception…"
+        },
+        "gate": {
+          "label": "Une chose que vous feriez d'abord passer par le filtre – et laquelle des quatre questions vous paraît la moins sûre.",
+          "placeholder": "données clients – je ne sais pas si notre outil est approuvé…"
+        }
+      },
+      "cta": "Continuer →"
+    },
+    "closing": {
+      "line": "Vous n'avez pas appris à utiliser Gemini aujourd'hui. Vous avez appris la question à se poser avant de lâcher un assistant sur votre travail : pas « peut-il ? », mais « doit-il ? » et « ai-je le droit ? »",
+      "hook": "Aujourd'hui, vous avez décidé ce que vous alliez le laisser utiliser : des données que vous pouviez voir et lui confier. Mais les assistants plus récents n'attendent pas qu'on leur confie les choses. Ils vont les chercher – en explorant le web, en puisant dans des systèmes que vous n'avez jamais ouverts. La question suivante est donc plus précise : que se passe-t-il quand l'assistant rapporte quelque chose que vous n'avez jamais choisi de lui donner ?",
+      "ctaPrimary": "Suivant : quand l'assistant part chercher →",
+      "ctaSecondary": "Retour à l'accueil"
+    },
+    "seoSpine": {
+      "h1": "À quoi l'IA devrait-elle avoir le droit de toucher ?",
+      "lead": "Connecter un assistant à votre messagerie, à vos fichiers ou à votre agenda peut le rendre plus utile – et plus risqué. Capacité n'est pas permission.",
+      "sections": [
+        {
+          "heading": "Autorisations et connecteurs",
+          "body": "Les outils peuvent demander l'accès à de vrais comptes. Ce qu'ils peuvent lire ou modifier dépend des autorisations que vous accordez et des règles imposées par votre organisation."
+        },
+        {
+          "heading": "Le jugement reste humain",
+          "body": "Un assistant ne vous empêchera souvent pas de coller des informations sensibles au mauvais endroit. Décider de ce qu'il peut toucher – et selon quelles règles – fait partie d'une utilisation responsable de l'IA."
+        }
+      ]
+    },
+    "chrome": {
+      "scriptedChat": {
+        "empty": "Demandez ce que vous voulez à Gemini",
+        "example": "Exemple"
+      },
+      "grantedAccess": "Accès accordé",
+      "causalChain": "Chaîne causale"
+    }
+  }
+}

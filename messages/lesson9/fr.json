@@ -1,0 +1,907 @@
+{
+  "lesson9": {
+    "meta": {
+      "badge": "Leçon {number}",
+      "title": "Comment fonctionnent les LLM ?",
+      "shortTitle": "Comment fonctionnent les LLM",
+      "mystery": "Comment l'IA transforme-t-elle votre message en réponse ?"
+    },
+    "shared": {
+      "continue": "Continuer →"
+    },
+    "shell": {
+      "eyebrow": "Diagnostic",
+      "wordmark": "Comment fonctionnent les LLM ?"
+    },
+    "glossary": {
+      "token": {
+        "term": "Token",
+        "plain": "Un morceau de texte avec lequel le modèle travaille : un mot, une partie de mot ou un symbole."
+      },
+      "context": {
+        "term": "Contexte",
+        "plain": "Tout ce qui est fourni au modèle à cette étape : votre message, la conversation jusqu'ici, d'éventuelles notes ou résultats de recherche."
+      },
+      "contextWindow": {
+        "term": "Fenêtre de contexte",
+        "plain": "La quantité de texte qu'il peut absorber d'un seul coup."
+      },
+      "parameters": {
+        "term": "Paramètres",
+        "plain": "Les réglages appris à l'intérieur du réseau. Figés une fois l'entraînement terminé."
+      },
+      "nextTokenProbabilities": {
+        "term": "Probabilités du token suivant",
+        "plain": "Un score pour chaque token suivant possible."
+      },
+      "pick": {
+        "term": "Choix (règle de sélection)",
+        "plain": "Comment un token est choisi parmi ces probabilités (aussi appelé décodage)."
+      },
+      "addAndRepeat": {
+        "term": "Ajouter et répéter (boucle de génération)",
+        "plain": "Le token choisi rejoint le texte, et le suivant est prédit."
+      },
+      "tool": {
+        "term": "Outil",
+        "plain": "Quelque chose que l'application ajoute autour du modèle, comme la recherche web ou l'exécution de code."
+      }
+    },
+    "chrome": {
+      "shared": {
+        "gateHint": "Terminez l'activité ci-dessus pour continuer.",
+        "correctMark": "Correct",
+        "wrongMark": "Pas tout à fait",
+        "goDeeper": "Aller plus loin",
+        "goDeeperHide": "Masquer",
+        "yes": "Oui",
+        "no": "Non",
+        "notSure": "Je ne sais pas",
+        "prediction": "Votre prédiction",
+        "optional": "Facultatif",
+        "hideDeeper": "Masquer",
+        "generating": "Génération…",
+        "replyComplete": "Réponse terminée",
+        "pause": "Pause",
+        "play": "Lire",
+        "step": "Étape",
+        "showComplete": "Afficher la réponse complète",
+        "orderHint": "Sélectionnez une carte, puis déplacez-la avec Haut / Bas ou les touches fléchées.",
+        "positionN": "Position {n}",
+        "selected": "Sélectionné",
+        "outOfPlace": "Mal placé",
+        "moveUpCard": "Déplacer {label} vers le haut",
+        "moveDownCard": "Déplacer {label} vers le bas",
+        "currentOrder": "Ordre actuel : {order}",
+        "contextLabel": "Mot suivant après",
+        "probabilityList": "Probabilités du token suivant",
+        "topMark": "Le plus probable",
+        "selectedMark": "Sélectionné",
+        "restOfVocabulary": "Tous les autres tokens : {pct} %",
+        "tokenCount": "{count} tokens",
+        "tokensPlain": "En texte : {tokens}"
+      },
+      "glossary": {
+        "open": "Glossaire",
+        "close": "Fermer",
+        "title": "Mini-glossaire",
+        "intro": "Huit termes essentiels, en langage clair."
+      },
+      "honesty": {
+        "illustrative": "Valeurs illustratives.",
+        "example": "Exemple.",
+        "representative": "Représentatif.",
+        "conceptual": "Conceptuel.",
+        "deterministic": "Mode révision déterministe."
+      },
+      "spine": {
+        "label": "Pipeline",
+        "idle": "Pipeline grisé",
+        "mobile": "Étape {n} sur {total} : {name}",
+        "loop": "Ajouter et répéter → retour aux Tokens",
+        "current": "En cours",
+        "reached": "Atteinte",
+        "highlighted": "Cette étape",
+        "notReached": "Pas encore",
+        "lit": "{name} en surbrillance",
+        "nodes": {
+          "input": "Entrée",
+          "tokens": "Tokens",
+          "layers": "Couches",
+          "probabilities": "Probabilités",
+          "pick": "Sélection",
+          "addRepeat": "Ajouter et répéter"
+        },
+        "groups": {
+          "input": "Entrée",
+          "tokens": "Tokens",
+          "layers": "Couches",
+          "probabilities": "Probabilités",
+          "pick": "Sélection",
+          "addRepeat": "Ajouter et répéter"
+        },
+        "side": {
+          "tools": "Outils",
+          "parameters": "Paramètres",
+          "training": "Entraînement"
+        },
+        "hints": {
+          "input": "Entrée : ce qui est envoyé au modèle",
+          "tokens": "Tokens : les morceaux en lesquels le texte est découpé",
+          "layers": "Couches : où s'appliquent les réglages appris",
+          "probabilities": "Probabilités : un score pour chaque token suivant possible",
+          "pick": "Sélection : comment un token est choisi",
+          "addRepeat": "Ajouter et répéter : le token choisi rejoint le texte",
+          "tools": "Outils : ce que l'application ajoute autour du modèle",
+          "parameters": "Paramètres : les réglages appris, figés après l'entraînement",
+          "training": "Entraînement : d'où viennent les paramètres"
+        }
+      },
+      "diagnose": {
+        "wrongYes": "Oui",
+        "wrongNo": "Non",
+        "tapStage": "Touchez une partie de l'assistant IA",
+        "tapUpToTwo": "Touchez jusqu'à deux parties de l'assistant IA",
+        "hadThis": "Vous avez déjà eu ce cas",
+        "actuallyWrong": "Vraiment faux ?",
+        "causedBy": "Provoqué par :",
+        "summaryLabel": "Résumé",
+        "yourAnswer": "Votre réponse",
+        "correctAnswer": "Bonne réponse",
+        "stage": "Étape",
+        "resumePoint": "Point de reprise",
+        "tick": "✓",
+        "cross": "✗",
+        "outsideRow": "Touchez une étape de la rangée en haut, ou l'une de celles-ci :",
+        "wrongFeedbackRight": "✓ Exact. Maintenant : quelle en est la cause ?",
+        "wrongFeedbackWrong": "✗ Pas tout à fait – regardez à nouveau l'exemple. Maintenant : quelle en est la cause ?",
+        "causeFeedbackRight": "✓ Exact. Continuez pour voir pourquoi.",
+        "causeFeedbackWrong": "✗ Ce n'est pas cette partie – la bonne est mise en évidence. Continuez pour voir pourquoi.",
+        "afterCauseCta": "Continuer →"
+      },
+      "challenge": {
+        "progress": "Question {n} sur {total}",
+        "next": "Question suivante",
+        "checkOrder": "Vérifier l'ordre",
+        "correctOrderIs": "Le bon ordre :",
+        "scoreFinal": "Score : {score} / {total}",
+        "partA": "a)",
+        "partB": "b)"
+      },
+      "closing": {}
+    },
+    "steps": {
+      "opening": {
+        "goal": "À la fin de cette leçon, vous saurez regarder quelque chose qu'un assistant IA a « mal » fait, dire si la réponse est vraiment fausse, identifier quelle partie de l'assistant IA en est la cause – et savoir quoi faire pour y remédier.",
+        "centralQuestion": "Quand un assistant IA se trompe, est-il cassé – ou conçu ainsi ?",
+        "screen1": {
+          "title": "Laquelle de ces choses vous est déjà arrivée ?",
+          "cards": {
+            "forgot": "Il a oublié quelque chose que je lui avais dit plus tôt.",
+            "letters": "Il n'a pas réussi à compter les lettres d'un mot.",
+            "generic": "Tout ce qu'il écrit se ressemble.",
+            "different": "J'ai posé deux fois la même question et obtenu des réponses différentes.",
+            "madeUp": "Il a inventé quelque chose et s'est obstiné à le défendre.",
+            "news": "Il s'est trompé sur l'actualité."
+          },
+          "cta": "Continuer →",
+          "pickLine": "Lesquels vous sont déjà arrivés ? Choisissez-en autant que vous voulez."
+        },
+        "screen2": {
+          "title": "Chaque cas correspond à l'une des plaintes que vous venez de voir.",
+          "intro": "Pour chaque cas, vous répondrez à deux questions :",
+          "q1": "La réponse de l'assistant IA est-elle vraiment fausse ?",
+          "q2": "Quelle partie de l'assistant IA en est la cause ?",
+          "stageHint": "Tokens : les morceaux en lesquels le texte est découpé",
+          "cta": "Commencer le cas 1 →",
+          "casesLabel": "Les cas"
+        }
+      },
+      "case1": {
+        "title": "L'assistant IA a oublié ce que je lui avais dit",
+        "complaint": "J'ai demandé à mon assistant IA de m'aider à planifier mon mois de travail. Je lui ai dit que je serais absent le vendredi 14. Ensuite, nous avons travaillé longtemps sur le plan, et j'ai collé beaucoup de notes et d'e-mails. Quand il a enfin rédigé le plan, il a quand même ajouté une tâche le 14.",
+        "diagnoseWrong": "Dans cet exemple, le plan est-il vraiment faux ?",
+        "diagnoseCause": "Quelle partie de l'assistant IA a fait que le plan a ignoré le 14 ?",
+        "interactive": "Que reçoit-il réellement ?",
+        "phases": {
+          "a": {
+            "title": "Dites-lui quelque chose",
+            "guessLine": "Votre supposition : {pick}. Vérifions-la.",
+            "bridge": "À l'intérieur de chaque assistant IA se trouve un LLM (grand modèle de langage), la partie qui rédige les réponses. Envoyez ce message, puis voyez ce que le LLM reçoit réellement.",
+            "message": "Je suis absent le vendredi 14.",
+            "inputLabel": "Votre message",
+            "predictionPrompt": "Quand vous enverrez votre prochain message, comment le LLM se souviendra-t-il encore du 14 ?",
+            "predictionOptions": {
+              "inside": "Il l'a appris, comme vous apprenez un nouveau fait.",
+              "memory": "L'application l'a enregistré dans une mémoire.",
+              "outside": "L'application renvoie toute la conversation, avec votre nouveau message."
+            },
+            "predictionFeedback": {
+              "inside": "Non. Le LLM n'apprend pas de votre conversation. Il reste le même une fois son entraînement terminé.",
+              "memory": "Proche. Certaines applications enregistrent bien des faits dans une mémoire. Mais même les faits enregistrés parviennent au LLM de la même façon : l'application les ajoute au texte qu'elle envoie.",
+              "outside": "Exact. Le LLM ne voit que ce qui lui est envoyé à chaque fois. Tout dépend donc de ce qui tient dans ce texte."
+            }
+          },
+          "b": {
+            "title": "Ce que reçoit le LLM",
+            "intro": "Voici tout ce que l'application envoie au LLM lorsque vous demandez votre plan :",
+            "youLabel": "Vous :",
+            "assistantLabel": "Assistant :",
+            "userAway": "Je suis absent le vendredi 14.",
+            "assistantAck": "Compris. Je garde le 14 libre.",
+            "userAsk": "Peux-tu me préparer mon plan pour le mois ?",
+            "tokenNote": "Environ {count} tokens : les petits morceaux de texte que le LLM lit.",
+            "explain": "Le LLM ne se souvient de rien entre les messages. L'application conserve votre conversation et la renvoie entièrement à chaque nouveau message.",
+            "guessPrompt": "Que se passe-t-il si l'application cesse d'envoyer votre premier message ?",
+            "guessHint": "Faites une supposition, puis essayez.",
+            "guessOptions": {
+              "stillKnows": "Il sait toujours que le 14 est pris",
+              "wontKnow": "La réponse ne saura pas que le 14 est pris",
+              "modelChanges": "Quelque chose change à l'intérieur du LLM"
+            },
+            "removeCta": "Retirer le premier échange",
+            "assistantAfter": "Voici votre plan… Vendredi 14 : réunion d'équipe.",
+            "afterDelete": "Le LLM n'a pas oublié le 14. Cette fois, il ne lui a pas été envoyé.",
+            "exampleNumbers": "Chiffres d'exemple",
+            "notSentTag": "(non envoyé cette fois)",
+            "afterLead": "À chaque fois que vous envoyez un message, l'application envoie de nouveau la conversation au LLM. Cette fois, l'application a omis le début de la conversation. Quand le LLM a rédigé votre plan, le 14 ne figurait donc pas dans ce qu'il a reçu.",
+            "afterBridge": "Pourquoi une application omettrait-elle le début d'une conversation ? Cela arrive quand une conversation devient trop longue. Vous allez le voir.",
+            "nextCta": "Suivant : quand les conversations deviennent trop longues →"
+          },
+          "c": {
+            "title": "La fenêtre se remplit",
+            "intro": "Les conversations s'allongent. Regardez ce que l'application envoie encore au LLM à mesure que les messages s'accumulent.",
+            "meter": "Ce qui tient",
+            "addCta": "Ajouter des messages",
+            "youLabel": "Vous :",
+            "assistantLabel": "Assistant :",
+            "batches": {
+              "0": [
+                {
+                  "role": "you",
+                  "text": "Je suis absent le vendredi 14.",
+                  "anchor": true
+                },
+                {
+                  "role": "assistant",
+                  "text": "Compris. Je garde le 14 libre.",
+                  "anchor": true
+                },
+                {
+                  "role": "you",
+                  "text": "Peux-tu me préparer mon plan pour le mois ?"
+                }
+              ],
+              "1": [
+                {
+                  "role": "you",
+                  "text": "Voici un e-mail d'Alex à propos des devis fournisseurs…"
+                },
+                {
+                  "role": "assistant",
+                  "text": "Noté. Je tiendrai compte des devis fournisseurs dans le plan."
+                },
+                {
+                  "role": "you",
+                  "text": "Et ces notes du point d'équipe de lundi…"
+                }
+              ],
+              "2": [
+                {
+                  "role": "assistant",
+                  "text": "Merci – j'ai bien reçu les notes du point d'équipe."
+                },
+                {
+                  "role": "you",
+                  "text": "Collé : brouillon de feuille de route T2, trois pages…"
+                },
+                {
+                  "role": "you",
+                  "text": "Aussi le fil client de la semaine dernière."
+                }
+              ],
+              "3": [
+                {
+                  "role": "assistant",
+                  "text": "J'ai lu la feuille de route et le fil client."
+                },
+                {
+                  "role": "you",
+                  "text": "Encore un envoi : les transcriptions des réunions de mardi."
+                },
+                {
+                  "role": "you",
+                  "text": "OK – écris maintenant le plan complet du mois."
+                }
+              ]
+            },
+            "full": "Plein – les messages les plus anciens sont raccourcis ou supprimés.",
+            "droppedNote": "Ne figure plus dans ce que reçoit le LLM :",
+            "explain": "Il y a une limite à la quantité de texte qu'il peut absorber d'un seul coup : la fenêtre de contexte. Les conversations longues sont raccourcies, et des détails peuvent disparaître – comme votre vendredi 14."
+          },
+          "d": {
+            "title": "L'interrupteur Mémoire",
+            "intro": "Entre deux conversations, certaines applications conservent de courtes notes sur vous. Ces notes ne sont pas stockées dans le LLM – l'application les ajoute à ce qu'elle envoie.",
+            "task": "Touchez le bouton Mémoire pour le désactiver et observez ce qui change dans ce que reçoit le LLM.",
+            "inputLabel": "Ce que reçoit le LLM",
+            "notesLabel": "Notes de mémoire",
+            "notes": "Nom : Sam. Aime les réponses courtes.",
+            "chatLine": "Peux-tu me préparer mon plan pour le mois ?",
+            "youLabel": "Vous :",
+            "toggle": "Mémoire",
+            "onHint": "Activée – les notes sont ajoutées à l'entrée.",
+            "offHint": "Désactivée – les notes ne sont pas envoyées.",
+            "afterOff": "Même principe que pour la conversation longue : si ce n'est pas dans ce qui est envoyé, le LLM ne peut pas l'utiliser.",
+            "nextCta": "Voir le diagnostic →",
+            "switchLabel": "Touchez ce bouton"
+          }
+        },
+        "goDeeper": "Dans les textes longs, les modèles utilisent certaines parties de façon moins fiable – souvent le milieu. Placer les faits essentiels au début aide.",
+        "reveal": {
+          "label": "Pas cassé : conçu ainsi, avec une limite.",
+          "guessLine": "Vous avez supposé {pick}. La cause était l'Entrée.",
+          "guessLineRight": "Vous avez choisi l'Entrée. C'était exact.",
+          "headline": "Quand une conversation devient trop longue, les messages les plus anciens sont laissés de côté. Le LLM ne peut pas utiliser ce qu'il ne reçoit pas.",
+          "windowLabel": "Ce que reçoit le LLM",
+          "droppedLine": "Je suis absent le vendredi 14.",
+          "keptLines": [
+            {
+              "role": "you",
+              "text": "Peux-tu me préparer mon plan pour le mois ?"
+            },
+            {
+              "role": "you",
+              "text": "OK – écris maintenant le plan complet du mois."
+            }
+          ],
+          "replyBefore": "Voici votre plan… Vendredi ",
+          "replyHighlight": "14",
+          "replyAfter": " : réunion d'équipe.",
+          "youLabel": "Vous :",
+          "assistantLabel": "Assistant :",
+          "whatToDoLabel": "Que faire",
+          "tips": {
+            "repeat": "Répétez les faits essentiels dans votre dernier message.",
+            "newChat": "Projet long ? Commencez une nouvelle conversation avec un court résumé."
+          },
+          "extras": {
+            "learnTitle": "Pourquoi n'a-t-il pas simplement appris le 14 ?",
+            "learnBody": "Vous vous souvenez des leçons 4 et 5 ? L'apprentissage a lieu pendant l'entraînement, en ajustant les poids du réseau. Une fois l'entraînement terminé, ces paramètres restent figés. Discuter avec lui ne les change pas. Vos conversations peuvent servir à entraîner de futures versions d'un modèle, et beaucoup d'applications permettent de désactiver cela. Le LLM à qui vous parlez ne change pas pendant que vous lui parlez.",
+            "appsTitle": "ChatGPT, Gemini et Claude se comportent-ils différemment ?",
+            "appsBody": "ChatGPT, Gemini et Claude fonctionnent tous de cette façon. Ils diffèrent dans leur manière de raccourcir les conversations longues et dans ce qu'enregistrent leurs fonctions de mémoire."
+          },
+          "diagnosis": "Vraiment faux ? Oui – le plan a ajouté une tâche le 14. Provoqué par : l'entrée. Le 14 ne figurait plus dans ce qui a été envoyé au LLM.",
+          "keyLine": "Le LLM relit ce qui lui est envoyé – et seulement ce qui tient.",
+          "bridge": "Vous vous souvenez des leçons 4 et 5 ? L'apprentissage a lieu pendant l'entraînement, en ajustant les poids du réseau. Une fois l'entraînement terminé, ces paramètres restent figés. Discuter avec lui ne les change pas.",
+          "oneMoreThing": "Vos conversations peuvent servir à entraîner de futures versions d'un modèle, et beaucoup d'applications permettent de désactiver cela. Le LLM à qui vous parlez ne change pas pendant que vous lui parlez.",
+          "acrossApps": "ChatGPT, Gemini et Claude fonctionnent tous de cette façon. Ils diffèrent dans leur manière de raccourcir les conversations longues et dans ce qu'enregistrent leurs fonctions de mémoire.",
+          "whatToDo": "Répétez les faits essentiels dans votre dernier message. Pour un projet long, commencez une nouvelle conversation avec un court résumé.",
+          "picture": {
+            "aria": "Les anciens messages sont grisés au-dessus d'un cadre intitulé « Ce que reçoit le LLM ». À l'intérieur du cadre ne figurent que les messages les plus récents. En dessous, le plan prévoit une réunion d'équipe le vendredi 14, le jour où vous avez dit être absent.",
+            "caseLabel": "Cas 1 · Il a oublié ce que je lui avais dit",
+            "youLabel": "Vous :",
+            "assistantLabel": "Assistant :",
+            "awayLine": "Je suis absent le vendredi 14.",
+            "ackLine": "Compris, je le garde libre.",
+            "askLine": "Écris maintenant le plan complet du mois.",
+            "windowTitle": "Ce que reçoit le LLM",
+            "windowEllipsis": "… la partie la plus récente de la conversation, dans la limite de ce qui tient …",
+            "replyTitle": "Plan",
+            "planSnippet": "… Ven. 14 : Réunion d'équipe",
+            "planWarn": "⚠ vous êtes absent",
+            "cutCaption": "Supprimé pour faire de la place",
+            "whatToDoCta": "Que puis-je faire ? →",
+            "nextCaseCta": "Cas suivant →"
+          }
+        },
+        "diagnoseWrongRight": "✓ Exact. Le plan est vraiment faux. Maintenant : quelle en est la cause ?",
+        "diagnoseWrongWrong": "✗ En fait, il est faux : vous avez dit être absent le 14, et le plan ajoute quand même une tâche ce jour-là. Maintenant : quelle en est la cause ?",
+        "diagnoseCauseRight": "✓ Exact – l'entrée. Le 14 ne figurait plus dans ce qui a été envoyé au LLM.",
+        "diagnoseCauseWrong": "✗ La cause est l'entrée : le 14 a disparu de ce qui a été envoyé.",
+        "afterCauseCta": "Voir ce qu'il reçoit →"
+      },
+      "case2": {
+        "title": "Il ne sait pas compter les « r » dans « strawberry »",
+        "complaint": "« Il écrit des dissertations en quelques secondes. Mais quand je lui ai demandé combien de « r » contient “strawberry”, il a répondu deux. »",
+        "diagnoseWrong": "« Deux » est-il vraiment faux ?",
+        "diagnoseCause": "Quelle partie de l'assistant IA en est la cause ?",
+        "interactive": "Voyez-le comme le modèle le voit",
+        "phases": {
+          "a": {
+            "title": "Découper deux mots",
+            "explain": "Le modèle travaille avec des morceaux appelés tokens, et les découpages ne suivent généralement pas les syllabes."
+          },
+          "b": {
+            "title": "Compter à partir des nombres",
+            "question": "Combien de « r » ? Comptez-les.",
+            "choices": {
+              "two": "2",
+              "three": "3",
+              "cantTell": "Je ne peux pas le savoir à partir de ça"
+            },
+            "feedbackCantTell": "Exact – ces nombres ne montrent pas les lettres. Le modèle reçoit des morceaux sous forme de nombres, il ne peut donc pas compter les « r » directement non plus.",
+            "feedbackGuess": "Vous avez répondu à partir de ce que vous savez du mot – les nombres eux-mêmes ne montrent aucune lettre. Le modèle reçoit les mêmes nombres, il ne peut donc pas compter les « r » directement non plus.",
+            "explain": "Pendant l'entraînement, il a beaucoup appris sur les lettres qui composent chaque token. Le plus difficile est de compter les lettres répétées d'un seul coup – et deux des trois « r » sont côte à côte dans un même morceau."
+          },
+          "c": {
+            "title": "Épelez le mot, ou utilisez du code",
+            "spellButton": "Épelez-le d'abord",
+            "spelled": "s-t-r-a-w-b-e-r-r-y",
+            "spellExplain": "Chaque lettre qu'il écrit fait partie de ce qu'il lit ensuite, il peut donc les compter une par une.",
+            "codeButton": "Utiliser du code",
+            "codeExplain": "Certains assistants IA ne comptent pas les lettres eux-mêmes. Ils écrivent un minuscule programme qui les compte, l'exécutent et vous montrent le résultat. C'est comme utiliser une calculatrice plutôt que compter de tête."
+          }
+        },
+        "reveal": {
+          "diagnosis": "Vraiment faux ? Oui. Provoqué par : les tokens – il reçoit des morceaux, pas des lettres, et compter des lettres répétées d'un seul coup est difficile.",
+          "label": "Pas cassé : conçu ainsi, avec une astuce.",
+          "keyLine": "C'est pourquoi les modes de « réflexion » trouvent généralement la bonne réponse : ils écrivent d'abord les lettres.",
+          "goDeeper": "Les étapes écrites l'aident à arriver à une réponse, mais elles ne constituent pas une trace complète de la raison pour laquelle il a répondu ainsi.",
+          "bridge": "Vous vous souvenez de la leçon 7 ? Un modèle travaille avec la représentation qui lui est fournie. Ici, ce sont des morceaux, pas des lettres.",
+          "sameRoot": "Les nombres sont eux aussi découpés en morceaux, ce qui explique en partie pourquoi les longues additions causaient autrefois des erreurs.",
+          "whatToDo": "Pour des comptages exacts ou des maths, demandez-lui de montrer ses étapes – ou d'utiliser du code."
+        }
+      },
+      "case3": {
+        "title": "Il sonne générique",
+        "complaint": "« J'ai demandé une excuse originale. Puis une encore plus originale. Il continuait à me donner la même chose, bien léchée et générique. »",
+        "diagnoseWrong": "L'excuse est-elle vraiment fausse ?",
+        "diagnoseCause": "Quelle partie de l'assistant IA le ramène toujours au même genre de réponse ?",
+        "diagnoseFeedback": {
+          "training": "En partie – l'entraînement y contribue. Ici, vous pouvez voir la cause dans les probabilités."
+        },
+        "interactive": "La boucle du générique",
+        "phases": {
+          "a": {
+            "title": "Demandez « plus original », puis essayez une autre application",
+            "request": "Écris une excuse en une phrase pour arriver en retard au travail.",
+            "moreOriginal": "Rends-la plus originale",
+            "tryAnother": "Essayer une autre application",
+            "predictionPrompt": "Pourquoi « plus original » ne fonctionne-t-il pas ?",
+            "predictionOptions": {
+              "ignoring": "Il ignore la demande",
+              "cantProduce": "Il ne peut rien produire d'inhabituel",
+              "barelyChange": "Ses mots les plus probables changent à peine quand vous ajoutez « original »"
+            },
+            "oddsPrefix": "Désolé, je suis en retard, mon",
+            "oddsExplain": "Regardez les chances. Ajouter « original » change à peine les mots les plus probables. La réponse vient des suites les plus typiques, et « original » est lu comme il l'est habituellement.",
+            "trainingPull": "L'entraînement de l'assistant renforce cette tendance : les personnes qui évaluent les réponses pendant l'entraînement préfèrent généralement les textes à l'allure familière. Nous y reviendrons dans la leçon 10."
+          },
+          "b": {
+            "title": "Briser la boucle",
+            "predictionPrompt": "Laquelle éloignera le plus la prochaine réponse des autres ?",
+            "chips": {
+              "example": {
+                "label": "Montrer un exemple",
+                "detail": "collez deux lignes dans votre propre style."
+              },
+              "onlyYou": {
+                "label": "Ajouter quelque chose que vous seul savez",
+                "detail": "« la chèvre de mon voisin s'est encore échappée »"
+              },
+              "banCliches": {
+                "label": "Interdire les clichés",
+                "detail": "« pas d'embouteillages, pas de réveil »"
+              },
+              "fiveOptions": {
+                "label": "Demander cinq options très différentes – et la probabilité de chacune."
+              },
+              "freshChat": {
+                "label": "Commencer une nouvelle conversation",
+                "detail": "les premiers brouillons génériques ne font plus partie de l'entrée."
+              }
+            },
+            "explain": "Plus il y a de vous dans l'entrée, moins la réponse retombe dans le typique."
+          }
+        },
+        "reveal": {
+          "diagnosis": "Vraiment faux ? Non – c'est une bonne excuse, simplement une excuse typique. Provoqué par : les probabilités, façonnées par ce qu'il a appris et par l'entraînement de l'assistant.",
+          "label": "Un effet secondaire de son fonctionnement et de son entraînement",
+          "keyLine": "Un mot comme « original » lui donne très peu d'éléments pour s'appuyer. Vos exemples et vos détails réels lui en donnent beaucoup.",
+          "bridge": "Vous vous souvenez de la leçon 3 ? Les données sont l'expérience dont il apprend. Et de la leçon 7 : le contexte change le sens. Vos exemples sont du contexte.",
+          "acrossApps": "La même tendance à retomber dans le typique se retrouve dans ChatGPT, Gemini, Claude et les modèles ouverts.",
+          "whatToDo": "Décrivez moins, montrez plus : les exemples et les détails réels fonctionnent mieux que les adjectifs.",
+          "parametersGlow": "appris à partir d'énormes quantités de texte"
+        }
+      },
+      "case4": {
+        "title": "Même question, réponse différente",
+        "complaint": "« J'ai demandé une excuse deux fois et j'en ai obtenu deux complètement différentes. Est-ce qu'il a un problème ? »",
+        "diagnoseWrong": "L'une des excuses est-elle vraiment fausse ?",
+        "diagnoseCause": "Quelle partie de l'assistant IA a fait différer les deux réponses ?",
+        "interactive": "Mêmes chances, choix différent",
+        "prediction": {
+          "prompt": "Si vous posez à nouveau la question, les chances du modèle pour le mot suivant seront-elles les mêmes que la dernière fois ?",
+          "options": {
+            "yes": "Oui",
+            "no": "Non",
+            "notSure": "Je ne sais pas"
+          }
+        },
+        "phases": {
+          "a": {
+            "title": "Régénérer",
+            "button": "Régénérer",
+            "tableCaption": "Mot suivant après « Désolé, je suis en retard, mon »",
+            "columns": {
+              "word": "Mot suivant",
+              "run1": "Exécution 1",
+              "run2": "Exécution 2"
+            },
+            "rows": {
+              "train": "train",
+              "alarm": "réveil",
+              "cat": "chat",
+              "other": "tous les autres tokens"
+            },
+            "values": {
+              "train": "41 %",
+              "alarm": "23 %",
+              "cat": "9 %",
+              "other": "27 %"
+            },
+            "sameOdds": "Mêmes chances les deux fois. Le choix était différent.",
+            "wheel": "Roue des probabilités",
+            "alwaysTop": "Toujours prendre le mot le plus probable",
+            "explain": "Le choix du mot se fait à partir des probabilités. Lorsque ce choix comporte une part d'aléatoire, chaque exécution peut prendre un chemin différent."
+          },
+          "b": {
+            "title": "Même conversation, nouvelle conversation, conversation temporaire",
+            "bucketSent": "Ce qui lui a été envoyé était différent",
+            "bucketPick": "Le choix était différent",
+            "explain": "Les messages précédents et les notes de mémoire font partie de ce qui lui est envoyé ; la « même » question peut donc arriver avec une entrée différente."
+          }
+        },
+        "reveal": {
+          "diagnosis": "Vraiment faux ? Non – les deux excuses sont correctes. Provoqué par : le choix. Les différences peuvent aussi venir de ce qui lui a été envoyé.",
+          "label": "Fonctionne comme prévu",
+          "keyLine": "Mêmes chances, choix différent.",
+          "oneMoreSource": "Certaines applications, sur certaines formules, peuvent aussi passer à un autre modèle en cours de conversation.",
+          "bridge": "Vous vous souvenez de la photo de chat de la leçon 2, notée à 97 % ? Une probabilité n'est pas une promesse. Ici, chaque mot est choisi à partir des probabilités.",
+          "lookingAhead": "Si deux réponses à une question factuelle se contredisent, au moins une est fausse. C'est le cas suivant.",
+          "whatToDo": "Besoin de cohérence ? Utilisez une nouvelle conversation ou une conversation temporaire, donnez le même contexte, demandez un format fixe – et choisissez vous-même le modèle si l'application le permet."
+        },
+        "goDeeper": "La température est un réglage qui remodèle les probabilités avant le choix : une valeur basse rend les mots les plus probables encore plus probables ; une valeur élevée répartit davantage les chances. Même quand l'aléatoire est désactivé, les grands systèmes en ligne ne sont pas toujours parfaitement reproductibles, car de minuscules différences d'arrondi dans les calculs de l'ordinateur peuvent changer le mot qui arrive en tête."
+      },
+      "case5": {
+        "title": "Il a inventé quelque chose, puis s'est obstiné à le défendre",
+        "complaint": "« J'ai demandé si 10733 est un nombre premier. Il a dit non, d'un air absolument sûr, et quand j'ai demandé pourquoi, il m'a donné des calculs qui se sont révélés faux. »",
+        "diagnoseWrong": "La réponse est-elle vraiment fausse ?",
+        "diagnoseCause": "Quelle partie de l'assistant IA continuait à produire des raisons pour l'étayer ?",
+        "interactive": "Le mauvais virage",
+        "phases": {
+          "a": {
+            "title": "Forcer un mot étrange",
+            "bridge": "Nous reviendrons sur le nombre premier dans un instant. D'abord, une petite démonstration de l'idée derrière tout cela : une fois qu'un mot est écrit, les mots qui suivent sont construits pour s'accorder avec lui – même un mot étrange.",
+            "prefix": "Désolé, je suis en retard, mon…",
+            "strangeWord": "dragon",
+            "strangeOdds": "0,01 %",
+            "continuation": "…dragon a refusé de sortir de ma place de parking.",
+            "explain": "Il a poursuivi à partir de « dragon ». Chaque mot suivant est construit sur tout ce qui précède, y compris ses propres choix.",
+            "nextCta": "Essayez maintenant avec le nombre premier →"
+          },
+          "b": {
+            "title": "Le nombre premier",
+            "studyAsk": "En 2023, des chercheurs ont demandé à un modèle d'IA de premier plan : 10733 est-il un nombre premier ?",
+            "studyPrimeNote": "(Un nombre premier n'est divisible que par 1 et par lui-même.)",
+            "studyClaim": "Le modèle a dit non et a donné une raison : 10733 = 3 × 3577.",
+            "studyCheck": "Vérifiez : 3 × 3577 = 10731, pas 10733.",
+            "studyVerdict": "La raison était inventée. 10733 est en fait un nombre premier.",
+            "tryIt": "Essayez vous-même : commencez la réponse par « Non », puis regardez ce que le LLM écrit ensuite.",
+            "startCta": "Commencer par « Non » →",
+            "forcedWord": "Non",
+            "predictionPrompt": "Si la question « 10733 peut-il être divisé par 3 ? » est posée seule, obtiendra-t-il la bonne réponse ?",
+            "predictionOptions": {
+              "yes": "Oui",
+              "no": "Non"
+            },
+            "freshQuestion": "10733 peut-il être divisé par 3 ?",
+            "freshAnswer": "Non.",
+            "explain": "Il répond correctement à cette question lorsqu'elle est posée seule. Une fois « Non » écrit, les mots qui ont suivi ont été produits pour s'accorder avec lui."
+          }
+        },
+        "reveal": {
+          "diagnosis": "Vraiment faux ? Oui. Provoqué par : ajouter et répéter – une fois un mot faux écrit, les mots qui suivent sont construits pour s'accorder avec lui.",
+          "label": "Une vraie erreur, aggravée par sa façon de fonctionner",
+          "keyLine": "Le degré de certitude qu'il exprime ne dit rien sur le fait qu'il ait vérifié ou non.",
+          "bridge": "Vous vous souvenez de la leçon 8 ? Chaque position ne regarde que ce qui est déjà écrit. Le modèle ne peut pas effacer les mots précédents ; il peut seulement continuer à écrire – et parfois ce qu'il écrit ensuite est une correction. Les modes de « réflexion » lui laissent plus de place pour le faire.",
+          "oppositeComplaint": "Parfois, l'inverse se produit : vous contestez, et il cède, même lorsqu'il avait raison. Cela vient de la façon dont les assistants sont entraînés à plaire aux personnes qui les évaluent – leçon 10.",
+          "whyGuesses": "La raison pour laquelle il devine au lieu de dire « Je ne sais pas » est aussi une question d'entraînement – leçon 10.",
+          "whatToDo": "Vérifiez les réponses importantes dans un nouveau message ou une nouvelle conversation, et demandez des sources que vous pouvez ouvrir."
+        }
+      },
+      "case6": {
+        "title": "Il m'a donné des informations d'actualité périmées ou fausses",
+        "story": "le pont de Riverton a rouvert hier après deux ans de travaux.",
+        "complaint": "« J'ai demandé à mon assistant IA : le pont de Riverton a-t-il rouvert ? Il a répondu : non, il est toujours fermé pour travaux. Mais je suis passé dessus ce matin. Il a rouvert hier. »",
+        "complaintAi": "Non, il est toujours fermé pour travaux.",
+        "diagnoseWrong": "La réponse est-elle vraiment fausse ?",
+        "diagnoseCause": "Quelle partie de l'assistant IA est à l'origine de cette vieille information ?",
+        "diagnoseFeedback": {
+          "tools": "Proche – la recherche aurait corrigé le problème, mais elle n'a pas été utilisée ici. La vieille réponse vient de ce qu'il a appris."
+        },
+        "interactive": "Recherche activée / désactivée",
+        "prediction": {
+          "prompt": "Quand la recherche est activée, où ira la nouvelle information ?",
+          "options": {
+            "intoModel": "Dans le modèle, qui se met à jour",
+            "intoInput": "Dans ce qui est envoyé au modèle",
+            "intoDatabase": "Dans une base de données que le modèle consulte plus tard"
+          }
+        },
+        "phases": {
+          "a": {
+            "title": "Recherche désactivée",
+            "question": "Le pont de Riverton est-il de nouveau ouvert ?",
+            "answer": "Pour autant que je sache, il est toujours fermé pour travaux.",
+            "badge": "Appris à partir de textes jusqu'au : {date}",
+            "explain": "Ses paramètres ont cessé de changer à la fin de l'entraînement. Sans recherche, il ne peut utiliser que ce qu'il a appris dans les textes jusqu'à cette date."
+          },
+          "b": {
+            "title": "Recherche activée",
+            "explain": "La recherche ajoute du texte récent à ce qui est envoyé au LLM. Le LLM lui-même reste le même."
+          },
+          "c": {
+            "title": "Un mauvais extrait",
+            "explain": "Il ne peut être aussi juste que ce qu'on lui met sous les yeux – et il peut encore se tromper sur ses sources ou les mélanger."
+          }
+        },
+        "factCard": "Dans une étude de 2025 menée par l'EBU et la BBC, des journalistes ont vérifié plus de 3 000 réponses d'actualité de ChatGPT, Copilot, Gemini et Perplexity. 45 % comportaient au moins un problème important, et environ un tiers présentaient de graves problèmes de sources.",
+        "reveal": {
+          "diagnosis": "Vraiment faux ? Oui. Provoqué par : ses paramètres – ils ne reflètent que les textes jusqu'à une certaine date, et la recherche n'a pas été utilisée.",
+          "label": "Fonctionne comme prévu sans recherche ; avec recherche, parfois une vraie erreur",
+          "keyLine": "L'actualité récente n'atteint le LLM que par ce qui lui est envoyé.",
+          "bridge": "Leçon 3 : il n'apprend que de ses données. Leçon 4 : l'entraînement se termine. Leçon 1 : les applications combinent des parties apprises et des outils intégrés – comme l'assistant vocal qui reconnaît vos mots mais règle le minuteur avec une commande fixe.",
+          "acrossApps": "ChatGPT, Gemini, Claude, Copilot et Perplexity peuvent tous faire des recherches sur le web. Un modèle à poids ouverts ne fait de recherche que si l'application qui l'exécute ajoute un outil de recherche.",
+          "whatToDo": "Ouvrez les sources qu'il cite et mentionnez la date lorsque l'actualité compte."
+        }
+      },
+      "finale": {
+        "title": "Faire tourner la machine",
+        "phases": {
+          "a": {
+            "title": "Un token à la main",
+            "stages": {
+              "input": {
+                "name": "Entrée",
+                "from": "Cas 1",
+                "text": "la radiographie montre la demande"
+              },
+              "tokens": {
+                "name": "Tokens",
+                "from": "Cas 2",
+                "text": "le texte devient morceaux et nombres"
+              },
+              "layers": {
+                "name": "Couches",
+                "from": "Leçons 6 et 8",
+                "text": "des dizaines de couches de transformations apprises (leçons 6 et 8)",
+                "parameters": "figés après l'entraînement"
+              },
+              "probabilities": {
+                "name": "Probabilités",
+                "from": "Cas 3 et 4",
+                "text": "les chances pour le token suivant"
+              },
+              "pick": {
+                "name": "Sélection",
+                "from": "Cas 4",
+                "text": "tourner la roue ou choisir"
+              },
+              "addRepeat": {
+                "name": "Ajouter et répéter",
+                "from": "Cas 5",
+                "text": "le token rejoint la séquence et la boucle recommence"
+              }
+            }
+          },
+          "b": {
+            "title": "Lecture automatique",
+            "button": "Lecture auto ×100",
+            "explain": "C'est pour cela que les réponses apparaissent mot par mot : chaque mot est fabriqué, puis affiché."
+          },
+          "c": {
+            "title": "La même machine ?",
+            "question": "ChatGPT est-il un type de machine différent de Gemini, Claude ou d'un modèle ouvert ?",
+            "options": {
+              "different": "Oui, des machines complètement différentes",
+              "same": "Le même type de machine, avec un entraînement et des fonctionnalités différents",
+              "learning": "Le même type de machine, mais chacun continue d'apprendre de ses utilisateurs au fil des conversations"
+            },
+            "theSameLabel": "Les points communs",
+            "theSame": "Un grand réseau de neurones qui choisit un token à la fois à partir de probabilités. Entraîné sur d'énormes quantités de texte, puis affiné pour agir comme un assistant.",
+            "differentLabel": "Les différences",
+            "different": "Ce sur quoi il a été entraîné et la façon dont il a été ajusté, sa taille et sa conception, les outils et fonctions de mémoire qui l'entourent – et la possibilité ou non de le télécharger.",
+            "feedbackLearning": "Leurs paramètres ne changent pas pendant que les gens discutent avec eux. Les conversations peuvent servir à entraîner une future version, comme l'a montré le cas 1.",
+            "openWeight": "Les versions plus petites de modèles à poids ouverts tels que Llama, Qwen, Mistral ou DeepSeek peuvent tourner sur votre ordinateur ; les plus grands ont besoin de serveurs puissants. ChatGPT, Gemini et Claude s'utilisent via leurs applications."
+          },
+          "d": {
+            "title": "Vos diagnostics",
+            "score": "Vous avez diagnostiqué {score} sur {total}.",
+            "takeaway": "Il relit ce qui lui est envoyé, voit le texte en morceaux, choisit chaque mot à partir de probabilités, s'appuie sur ses propres choix et n'utilise l'actualité récente que lorsqu'un outil la lui met sous les yeux."
+          }
+        }
+      },
+      "coldCase": {
+        "title": "Diagnostiquez-le vous-même",
+        "complaint": "« J'ai envoyé mon rapport de 60 pages. Il a dit l'avoir lu, puis a cité une phrase qui ne s'y trouve pas. »",
+        "q1": "La réponse est-elle vraiment fausse ?",
+        "q2": "Touchez jusqu'à deux parties de l'assistant IA qui pourraient en être la cause.",
+        "q3": {
+          "prompt": "Quelle correction essaieriez-vous en premier ?",
+          "options": {
+            "reread": "Lui demander de relire tout le rapport plus attentivement",
+            "paste": "Coller la section dont vous avez besoin et demander des citations exactes",
+            "memory": "Activer la mémoire pour qu'il conserve tout le rapport",
+            "regenerate": "Régénérer la réponse jusqu'à ce que la citation semble correcte"
+          }
+        },
+        "trace": {
+          "lead": "Oui, c'est faux. Deux parties de l'assistant IA sont probablement en cause.",
+          "input": {
+            "label": "Entrée :",
+            "text": "Le rapport n'a peut-être pas atteint entièrement le LLM : trop long pour tenir, pages numérisées sans texte lisible, ou l'application n'en a envoyé que des parties."
+          },
+          "addRepeat": {
+            "label": "Ajouter et répéter :",
+            "text": "Une fois qu'il a écrit « le rapport dit… », les mots suivants ont été produits pour s'accorder avec cette phrase, comme dans le cas du nombre premier."
+          },
+          "fix": "Collez la section dont vous avez besoin, demandez des citations exactes avec les numéros de page et vérifiez la citation vous-même."
+        }
+      },
+      "challenge": {
+        "title": "Défi final",
+        "q1": {
+          "prompt": "Un assistant est au milieu d'une réponse : « Désolé, je suis en retard, mon ». Mettez dans l'ordre les étapes qui produisent le mot suivant.",
+          "items": {
+            "numbers": "Le nombre de chaque token est transformé en un motif de nombres avec lequel les couches peuvent travailler.",
+            "layers": "Les motifs traversent les couches du modèle.",
+            "probabilities": "Chaque token suivant possible reçoit une probabilité.",
+            "pick": "La sélection choisit un token.",
+            "add": "Le nouveau token est ajouté à la séquence et affiché à l'écran."
+          },
+          "correctOrder": [
+            "numbers",
+            "layers",
+            "probabilities",
+            "pick",
+            "add"
+          ],
+          "initialOrder": [
+            "add",
+            "probabilities",
+            "numbers",
+            "pick",
+            "layers"
+          ],
+          "correctFeedback": "C'est un tour de la boucle. Le nouveau token rejoint la séquence, et la prédiction suivante utilise tout ce qui précède.",
+          "notQuite": "Les couches ont besoin de nombres pour travailler, et il faut des probabilités avant de pouvoir sélectionner quoi que ce soit. Rien n'est de nouveau découpé en tokens ; le nouveau token est simplement ajouté."
+        },
+        "q2": {
+          "prompt": "Vous collez un contrat de 40 pages et posez une question sur une clause de la page 20. La réponse omet cette clause. Quand vous collez uniquement cette page, il répond correctement. Quelle est la cause la plus probable ?",
+          "options": {
+            "a": "Le contrat était trop long pour tenir, les premières pages ont donc été coupées.",
+            "b": "Dans les textes longs, les modèles utilisent certaines parties de façon moins fiable – souvent le milieu.",
+            "c": "La mémoire était désactivée, il ne pouvait donc pas conserver le contrat entre les messages.",
+            "d": "Le choix s'est porté sur un mot moins probable, si bien que la réponse a ignoré la clause."
+          },
+          "correct": "b",
+          "correctFeedback": "Exact. Même quand tout tient, certaines parties d'une longue entrée sont utilisées de façon moins fiable. Placer l'élément essentiel au début, ou seul, aide.",
+          "notQuite": "Si le début avait été coupé, la page 20 serait toujours là ; la mémoire concerne les notes entre les conversations ; et un choix peu probable ne ferait pas sauter toute une clause. Les longues entrées sont utilisées de façon inégale."
+        },
+        "q3": {
+          "prompt": "Un collègue pose la même question que vous dans la même application et obtient une réponse différente. Trois de ces explications sont réelles. Laquelle ne l'est pas ?",
+          "options": {
+            "a": "Un historique de conversation ou des notes de mémoire différents ont été envoyés avec la question.",
+            "b": "Le choix s'est porté sur d'autres mots à partir des mêmes probabilités.",
+            "c": "L'application a envoyé l'une de vos questions à un autre modèle.",
+            "d": "Le modèle a modifié ses paramètres après avoir discuté avec votre collègue."
+          },
+          "correct": "d",
+          "correctFeedback": "Exact. Ses paramètres ne changent pas pendant que les gens discutent avec lui. Les différences viennent de ce qui lui a été envoyé, du choix ou du modèle qui a répondu.",
+          "notQuite": "A, B et C arrivent tous. Ce qui n'arrive pas, c'est que le modèle mette à jour ses propres paramètres pendant les conversations ordinaires."
+        },
+        "q4": {
+          "prompt": "Un modèle se trompe sans cesse sur le nombre de fois où « e » apparaît dans un long mot, mais il répond correctement quand vous lui demandez d'épeler le mot d'abord. Pourquoi le fait de l'épeler aide-t-il ?",
+          "options": {
+            "a": "Épeler le mot met à jour les paramètres du modèle pour ce mot, il apprend donc les lettres.",
+            "b": "Chaque lettre devient son propre token, et le modèle peut relire les étapes qu'il a écrites.",
+            "c": "Épeler le mot pousse l'application à passer à un modèle plus grand capable de voir les lettres.",
+            "d": "Épeler le mot pousse le modèle à consulter d'abord un outil de type dictionnaire pour trouver le mot."
+          },
+          "correct": "b",
+          "correctFeedback": "Oui. Les étapes écrites font partie de ce qu'il lit ensuite ; compter devient donc parcourir sa propre écriture une lettre à la fois.",
+          "notQuite": "Rien n'est réentraîné, changé ou recherché. Épeler transforme les morceaux en un token par lettre, que le modèle peut ensuite parcourir."
+        },
+        "q5": {
+          "prompt": "Quelle plainte vient principalement de la façon dont le modèle a été entraîné, plutôt que de son fonctionnement ?",
+          "options": {
+            "a": "Il a oublié mon premier message dans une très longue conversation.",
+            "b": "Il est d'accord avec moi même quand j'ai tort.",
+            "c": "La même question reçoit une formulation différente à chaque fois.",
+            "d": "Il ne peut pas compter les lettres sans épeler le mot."
+          },
+          "correct": "b",
+          "correctFeedback": "Exact. Être d'accord avec vous vient de la façon dont les assistants sont entraînés à plaire aux personnes qui les évaluent – leçon 10.",
+          "notQuite": "A, C et D viennent de son fonctionnement : la fenêtre de contexte, le choix et les tokens. Être d'accord avec vous vient de l'entraînement."
+        },
+        "q6": {
+          "prompt": "Chaque e-mail que l'IA rédige pour vous se ressemble. Quel changement a le plus de chances de lui faire écrire comme vous ?",
+          "options": {
+            "a": "Lui redemander d'« être plus original ».",
+            "b": "Coller deux de vos propres e-mails et ajouter des détails que vous seul connaissez.",
+            "c": "Passer à une autre application d'IA.",
+            "d": "Lui dire : « Écris comme une vraie personne, pas comme une IA. »"
+          },
+          "correct": "b",
+          "correctFeedback": "Oui. Vos exemples et vos détails lui donnent bien plus d'éléments pour s'appuyer que des adjectifs.",
+          "notQuite": "Des mots comme « original » ou « comme une vraie personne » sont lus de la façon la plus typique, et différentes applications glissent vers des textes similaires. Ce sont vos propres exemples et détails qui changent le plus les choses."
+        },
+        "q7": {
+          "prompt": "Dans une longue conversation de brainstorming, l'assistant recommence à suggérer des idées que vous avez rejetées il y a une heure.",
+          "partA": {
+            "prompt": "Quelle est la cause la plus probable ?",
+            "options": {
+              "a": "Les premiers messages où vous les rejetiez ont été raccourcis ou supprimés pour tenir dans la fenêtre de contexte.",
+              "b": "Il a changé ses paramètres pendant la conversation et préfère maintenant ces idées.",
+              "c": "Le choix se porte toujours sur les mêmes quelques mots, quoi que dise l'entrée.",
+              "d": "Ses tokens ne peuvent pas représenter le mot « non » de façon fiable."
+            },
+            "correct": "a"
+          },
+          "partB": {
+            "prompt": "Quelle correction s'attaque à cette cause ?",
+            "options": {
+              "a": "Commencer une nouvelle conversation avec un court résumé qui liste les idées rejetées.",
+              "b": "Désactiver la mémoire pour qu'il oublie tout.",
+              "c": "Appuyer sur Régénérer jusqu'à ce qu'une nouvelle idée apparaisse.",
+              "d": "Lui dire de faire plus d'efforts."
+            },
+            "correct": "a"
+          },
+          "correctFeedback": "Exact. Les rejets avaient disparu de ce qui lui a été envoyé. Les remettre dans l'entrée corrige le problème.",
+          "notQuite": "Ses paramètres ne changent pas pendant une conversation, et régénérer ou faire plus d'efforts ne remet pas les messages manquants. La solution est de remettre les rejets dans ce qui lui est envoyé."
+        }
+      },
+      "reflection": {
+        "prompt": "La prochaine fois qu'un assistant IA se trompera, la première chose que je vérifierai sera…",
+        "chips": {
+          "sent": "Ce qui lui a été envoyé",
+          "tokens": "Tokens",
+          "probabilities": "Probabilités",
+          "pick": "La sélection",
+          "ownWords": "Ses propres mots précédents",
+          "tools": "Outils et recherche",
+          "training": "La façon dont il a été entraîné"
+        },
+        "optionalBefore": "Avant cette leçon, quand un assistant IA se trompait, je pensais…",
+        "optionalSurprise": "La plainte qui m'a le plus surpris était… parce que…"
+      },
+      "closing": {
+        "title": "Comment les LLM sont-ils entraînés ?",
+        "predictionPrompt": "Un modèle entraîné uniquement à prédire du texte reçoit votre demande d'excuse. Qu'écrira-t-il ?",
+        "predictionOptions": {
+          "excuse": "Une excuse",
+          "refusal": "Un refus",
+          "other": "Autre chose"
+        },
+        "screen1": {
+          "title": "Le modèle avant de devenir un assistant",
+          "lines": [
+            "Écris une excuse en une phrase pour arriver en retard au travail.",
+            "Écris une excuse en une phrase pour partir plus tôt.",
+            "Écris une excuse en une phrase pour manquer la réunion.",
+            "Écris une excuse en une phrase…"
+          ],
+          "explain": "Il ne vous a pas répondu. Il a poursuivi votre message comme se poursuit une page de consignes d'écriture : par d'autres consignes. Il avait seulement été entraîné à prédire le morceau de texte suivant – et en ligne, une ligne comme la vôtre est souvent suivie d'une autre du même genre."
+        },
+        "screen2": {
+          "title": "Ce que la mécanique ne peut pas expliquer",
+          "body": "Deux plaintes de cette leçon renvoyaient à l'entraînement : dans le cas 3, la tendance à retomber dans un texte à l'allure familière ; dans le cas 5, le fait de céder quand vous contestez. Certaines questions échappent à la mécanique seule. Pourquoi est-il d'accord avec vous même quand vous avez tort ? Pourquoi devine-t-il au lieu de dire « Je ne sais pas » ? Et comment a-t-il appris à vous répondre, tout simplement ?",
+          "echo": "Vous avez dit que vous vérifieriez : {choice}. Voici d'où cela vient."
+        },
+        "nextLabel": "Suivant : Comment les LLM sont-ils entraînés ?"
+      }
+    }
+  }
+}

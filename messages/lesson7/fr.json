@@ -1,0 +1,359 @@
+{
+  "lesson7": {
+    "meta": {
+      "badge": "Leçon {number}",
+      "title": "Des caractéristiques aux représentations",
+      "shortTitle": "D'où viennent les caractéristiques",
+      "mystery": "Quelles informations comptent vraiment ?"
+    },
+    "shared": {
+      "continue": "Continuer →"
+    },
+    "shell": {
+      "eyebrow": "La salle d'écoute",
+      "wordmark": "Des caractéristiques aux représentations"
+    },
+    "steps": {
+      "arrive": {
+        "plaque": "Le studio",
+        "title": "D'où viennent les caractéristiques utiles ?",
+        "body1": "La leçon 6 vous a laissé avec une question. On peut donner à un modèle des exemples et une tâche sans lui dire quelles caractéristiques rechercher — alors, d'où viennent ces caractéristiques utiles ?",
+        "body2": "Pour y répondre, nous allons travailler avec quelque chose sur quoi vous avez déjà un avis : la musique. Pas d'outils de production, pas de théorie. Juste une cabine pour écouter, et un tableau où les morceaux qui vont ensemble peuvent être placés côte à côte.",
+        "cta": "Commencer par une playlist"
+      },
+      "predictPick": {
+        "title": "Lesquelles de ces chansons méritent leur place dans une playlist de sport ?",
+        "subhead": "Écoutez quelques secondes de chaque chanson, puis choisissez celles que vous auriez envie d'entendre pendant votre séance de sport. Il n'y a pas encore de bonne réponse — nous allons utiliser vos choix pour explorer ce qui fait qu'une chanson semble bien convenir.",
+        "cta": "Continuer →"
+      },
+      "predictName": {
+        "title": "Qu'est-ce qui vous a fait les choisir ?",
+        "subhead": "Qu'avez-vous remarqué à propos des chansons que vous avez choisies ?",
+        "hold": "Gardez cette liste. Vous allez maintenant essayer d'en faire un système qui choisit des chansons de sport pour vous.",
+        "options": {
+          "tempo": "Tempo rapide",
+          "beat": "Pulsation marquée",
+          "loud": "Volume élevé",
+          "bass": "Beaucoup de basses",
+          "rhythm": "Rythme répétitif",
+          "vocals": "Voix",
+          "unnamed": "Quelque chose que je n'arrive pas bien à nommer"
+        },
+        "cta": "Transformez votre liste en détecteur"
+      },
+      "handRules": {
+        "plaque": "Construire un détecteur",
+        "title": "Transformez votre liste en règle pour reconnaître une « chanson de sport »",
+        "body": "Voici les mesures que vous avez choisies, sous forme de curseurs. Fixez un seuil pour chacune : à quelle vitesse, avec quel volume et combien de basses une chanson doit-elle atteindre pour que votre détecteur la classe comme chanson de sport ?",
+        "cta": "Testez-le sur de nouvelles chansons"
+      },
+      "handTest": {
+        "subhead": "Une nouvelle série de morceaux est lancée. C'est vous qui jugez d'abord — convient ou ne convient pas — pendant que la réponse du détecteur reste cachée. Ensuite, nous révélons ce qu'a dit votre détecteur et la bonne réponse. Le score indique combien de fois le détecteur a eu raison.",
+        "promptLine": "Jugez chaque chanson — convient ou ne convient pas. Le détecteur reste caché jusqu'à votre réponse.",
+        "hiddenPrompt": "À vous de juger d'abord — détecteur masqué.",
+        "revealLine": "votre détecteur a dit {det} · réponse : {truth} · détecteur {detHit}",
+        "youRight": "vous avez eu raison",
+        "youWrong": "vous vous êtes trompé",
+        "detectorTally": "Détecteur : {hits} bonnes réponses sur {n}.",
+        "learnerTally": "Vous : {hits} sur {n}.",
+        "adjustReadout": "Avec ces seuils : {hits} bonnes réponses sur {n} par rapport aux vraies étiquettes.",
+        "feedback": "votre détecteur a dit {yes/no} · réponse : {belongs/doesn't} · détecteur {hit/miss}",
+        "cta": "Continuer →"
+      },
+      "handWall": {
+        "plaque": "Le mur",
+        "title": "Vous pouvez continuer à modifier les seuils, mais vous vous heurtez à un problème.",
+        "contrastA": "Une chanson peut avoir un tempo rapide et une pulsation marquée sans pour autant avoir sa place dans la playlist.",
+        "contrastB": "Une autre chanson peut ne pas respecter les règles que vous avez choisies et pourtant sembler parfaitement convenir.",
+        "body2": "Les mesures vous donnent des informations utiles, mais elles ne vous disent pas quelles combinaisons compteront.",
+        "body3": "Pendant longtemps, une façon de gérer cela consistait à faire choisir les caractéristiques du système par des personnes. Mais avec quelque chose d'aussi compliqué que la musique, il peut y avoir bien trop de possibilités pour les examiner à la main.",
+        "pivot": "Et si nous donnions des exemples au système et le laissions apprendre quels motifs sont utiles ?",
+        "cta": "Voir l'autre méthode →"
+      },
+      "twoPaths": {
+        "plaque": "Deux façons de faire",
+        "title": "Vous venez d'essayer la première voie. Voici la seconde.",
+        "path1": "Conçu à la main : vous choisissez quoi mesurer → vous fixez les règles → résultat. (C'était l'étape 3, et pendant des années ce fut la seule voie.)",
+        "path2": "Appris : vous donnez des exemples → entraînement → une disposition apprise → résultat.",
+        "body": "Sur la seconde voie, vous ne choisissez pas du tout les mesures. Vous donnez des exemples de ce qui convient et de ce qui ne convient pas, et vous laissez l'entraînement déterminer ce qui mérite d'être remarqué.",
+        "cta": "Donnez-lui des exemples"
+      },
+      "labelTrain": {
+        "title": "Marquez-en quelques-unes. Puis appuyez sur Entraîner.",
+        "status": "Réorganisation selon ce que les exemples ont en commun…",
+        "drawingCaption": "Ce tableau est notre façon de représenter ce que le modèle a appris. Le modèle ne construit pas de carte à l'intérieur — c'est nous qui le faisons, pour que vous puissiez le voir.",
+        "cta": "Voir ce qui s'est passé"
+      },
+      "repReveal": {
+        "plaque": "Représentation",
+        "title": "Vous n'avez jamais dit au modèle quelles caractéristiques utiliser. Vous lui avez seulement donné des exemples.",
+        "tieBack": "Le modèle a modifié ses poids pendant son entraînement, comme vous l'avez vu plus tôt. Mais maintenant, ces changements font autre chose : ils aident le modèle à trouver une façon utile de représenter les chansons.",
+        "term": "Nous appelons cela une représentation apprise.",
+        "body2": "Elle n'a pas forcément à être quelque chose de simple comme « rapide » ou « fort ». La représentation peut faire intervenir un grand nombre de nombres, et nous ne serons peut-être pas capables de donner un nom à chacun d'eux.",
+        "body3": "Ce qui compte, c'est que la représentation contienne des informations qui aident à accomplir la tâche.",
+        "cta": "Alors, à quel point est-elle vraiment efficace ?"
+      },
+      "headToHead": {
+        "plaque": "Mêmes chansons, deux systèmes",
+        "title": "Vos règles face à ce qu'il a appris",
+        "body": "Voici un nouvel ensemble de chansons qu'aucun des deux systèmes n'a vues. Votre détecteur réglé à la main les évalue. Tout comme le modèle qui a appris à partir de vos exemples. Mêmes chansons, mêmes réponses à battre.",
+        "predict": "Avant de les lancer — sur {n}, combien pensez-vous que chacun va en réussir ?",
+        "after1": "Une liste de mesures choisies à la main ne peut vous mener que jusqu'à un certain point. Il y a trop de motifs possibles pour décider à l'avance lesquels compteront.",
+        "after2": "Le modèle, lui, peut apprendre ces motifs à partir des exemples.",
+        "callback": "Vous vous souvenez de « quelque chose que je n'arrive pas bien à nommer » ? C'est la partie que vos seuils ne pouvaient pas atteindre — et celle que la représentation apprise a réussi à atteindre.",
+        "cta": "Alors, qu'a-t-il saisi que vous n'arriviez pas à saisir ?"
+      },
+      "hidden": {
+        "plaque": "Ce que la disposition a saisi",
+        "title": "Ces deux morceaux se ressemblent-ils ?",
+        "body1": "Des choses comme le tempo, le volume et le rythme nous disent quelque chose sur une chanson, mais pas tout. Deux chansons peuvent être proches sur ces mesures et pourtant sonner très différemment. Deux autres peuvent être assez différentes et pourtant donner l'impression d'aller ensemble.",
+        "body2": "Une représentation utile peut saisir des relations qui ne sont évidentes à partir d'aucune mesure prise isolément. C'est la partie qu'une liste de caractéristiques écrite à la main ne peut pas atteindre — et celle qui vous manquait quand vous avez choisi « quelque chose que je n'arrive pas bien à nommer ».",
+        "cta": "Mais utile pour quoi ?"
+      },
+      "taskDep": {
+        "plaque": "Dépendance à la tâche",
+        "bridge": "Cette disposition a été construite pour trouver des chansons de sport. Gardez exactement les mêmes chansons — mais changez la tâche, et observez ce qui commence à compter.",
+        "title": "Utile pour quoi ?",
+        "helper": "Ouvrez-en au moins deux. Remarquez quelles informations deviennent importantes dans chacune.",
+        "revealTitle": "Les mêmes chansons. Un « utile » différent chaque fois.",
+        "revealBody1": "Il n'y a pas une seule représentation correcte de ces chansons. Ce qui mérite d'être conservé dépend de la tâche pour laquelle vous entraînez le modèle.",
+        "revealBody2": "Une représentation excellente pour « fais-moi transpirer » peut être presque inutile pour « trier par instrument » — les informations sur lesquelles s'appuie chaque tâche sont différentes.",
+        "clarification": "On ne remet pas au modèle une liste de ce qu'il doit conserver. Pendant l'entraînement, c'est la tâche — ce qui compte comme bonne réponse — qui fait que certaines informations gagnent en importance et que d'autres s'effacent.",
+        "foundationNod": "Vous vous demandez peut-être : comment une seule IA arrive-t-elle alors à tout faire ? Certaines représentations se révèlent utiles pour de nombreuses tâches à la fois — mais nous y viendrons plus tard. Pour l'instant, le principe tient : l'utile dépend de la tâche.",
+        "cta": "Alors, le modèle décide-t-il de tout ?"
+      },
+      "whoDecides": {
+        "plaque": "Qui décide",
+        "title": "Alors, le modèle décide-t-il de tout ? Non.",
+        "body": "Il a trouvé une disposition utile sans que vous ayez nommé les caractéristiques. Mais il n'a pas tout dirigé. Ce sont toujours des personnes qui ont pris chaque grande décision autour de lui :",
+        "keyLine": "Ce qui a changé, ce n'est pas que les personnes ont cessé de décider. C'est que nous n'avons plus besoin de spécifier à la main chaque caractéristique utile.",
+        "cards": [
+          "Les données — les chansons à partir desquelles il a appris.",
+          "La tâche — le travail pour lequel il était entraîné.",
+          "L'objectif d'entraînement — ce qui compte comme bonne réponse.",
+          "La conception — comment le modèle est construit et entraîné.",
+          "La vérification — si le résultat est vraiment bon."
+        ],
+        "cta": "Un dernier test"
+      },
+      "challenge": {
+        "plaque": "Le problème de la playlist",
+        "prompt": "À partir de ces exemples, pouvez-vous décrire exactement ce qui fait qu'une chanson convient ?",
+        "after": "Vous avez probablement repéré quelques motifs. Mais pourriez-vous tous les énumérer — dans une liste fixe, à l'avance ?",
+        "land": "C'est le vide que comblent les représentations apprises. Au lieu de vous obliger à nommer à l'avance chaque motif utile, l'entraînement ajuste le modèle — ses poids, comme vous l'avez vu — jusqu'à ce que sa représentation soit utile pour la tâche.",
+        "cantPin": "Je n'ai pas réussi à tout cerner",
+        "cta": "Continuer →"
+      },
+      "reflection": {
+        "plaque": "Réflexion",
+        "title": "D'où viennent les caractéristiques utiles ?",
+        "beforeLabel": "Avant cette leçon, je pensais que les caractéristiques utiles venaient de…",
+        "beforePlaceholder": "quelqu'un qui mesure les bonnes choses… une liste que l'on écrit…",
+        "afterLabel": "Maintenant, je pense que…",
+        "afterPlaceholder": "le modèle peut les apprendre à partir d'exemples et d'une tâche — et que l'« utile » dépend de la tâche…",
+        "cta": "Une dernière chose"
+      },
+      "closing": {
+        "plaque": "Ce qui a changé",
+        "before": "Une personne choisit les caractéristiques — tempo, basses, volume, voix…",
+        "after": "Le modèle apprend une représentation — des motifs tirés d'exemples, pour une tâche.",
+        "body": "Pendant des années, les personnes ont conçu ou choisi les caractéristiques avant l'entraînement. L'apprentissage profond a permis aux modèles d'apprendre des représentations utiles directement à partir des données. Cela ne veut pas dire que le modèle entend la musique comme vous — cela veut dire que l'entraînement peut produire des motifs internes utiles pour la tâche à laquelle il a été entraîné.",
+        "bankLine": "Il a brisé la glace.",
+        "bankAsk": "Qu’est-ce qu’il a brisé ?",
+        "bankRiver": "la couche gelée à la surface de l’eau",
+        "bankFinance": "le malaise du début, pour lancer la conversation",
+        "bankThen":"La phrase seule ne suffit pas. C’est le contexte qui en révèle le sens.",
+        "connective": "Vous venez de voir qu'une représentation utile dépend de la tâche. Pour un mot, la tâche est déterminée par ses voisins — une représentation utile d'un mot ne peut donc pas non plus être fixée à l'avance. Ce sera l'objet de la prochaine leçon.",
+        "headline": "Ce qui importe peut dépendre de la compagnie qu'il fréquente.",
+        "nextLabel": "Suivant : Leçon 8 — Transformers (Le contexte)",
+        "home": "Retour à l'accueil"
+      },
+      "drawingCaption": "notre dessin, pas ce qui se trouve dans le modèle"
+    },
+    "data": {
+      "sliderLabels": {
+        "tempo": "Tempo",
+        "beat": "Force de la pulsation",
+        "loud": "Volume",
+        "bass": "Basses",
+        "rhythm": "Rythme",
+        "vocals": "Voix"
+      },
+      "featureOptions": [
+        "tempo",
+        "beat",
+        "loud",
+        "bass",
+        "rhythm",
+        "vocals",
+        "unnamed"
+      ]
+    },
+    "chrome": {
+      "arrive": {
+        "listeningDesk": "Poste d'écoute",
+        "warmingUp": "Préparation de la cabine…",
+        "playHint": "Écoutez quelques secondes. Remarquez la trace d'énergie à côté de chaque morceau."
+      },
+      "predictPick": {
+        "playlistAudition": "Audition de playlist",
+        "tapToAdd": "Touchez une case pour l'ajouter à la playlist.",
+        "loadingClips": "Chargement des extraits…"
+      },
+      "predictName": {
+        "featuresYouWereGoingOn": "Caractéristiques sur lesquelles vous vous basiez"
+      },
+      "clipPlayer": {
+        "play": "Lecture",
+        "pause": "Pause",
+        "add": "Ajouter",
+        "picked": "Choisie",
+        "clipOf": "Extrait {n} sur {total}",
+        "energyTrace": "Trace d'énergie et de rythme pour {title}. Étiquette : {tag}."
+      },
+      "handRules": {
+        "rule": "Règle : une chanson doit dépasser chaque seuil pour compter comme chanson de sport.",
+        "unnamedHelper": "Vous avez signalé quelque chose que vous ne pouviez pas nommer — voici les mesures habituelles à essayer quand même.",
+        "detectorThresholds": "Seuils du détecteur"
+      },
+      "handTest": {
+        "hideThresholds": "Masquer les seuils",
+        "adjustThresholds": "Ajuster les seuils",
+        "heldOutSongs": "Chansons inédites",
+        "clearJudgments": "Effacer les jugements et réessayer",
+        "loadingTestSet": "Chargement de l'ensemble de test…",
+        "belongs": "Convient",
+        "doesnt": "Ne convient pas",
+        "detYes": "oui",
+        "detNo": "non",
+        "truthBelongs": "convient",
+        "truthDoesnt": "ne convient pas",
+        "detHit": "correct",
+        "detMiss": "incorrect",
+        "title": "Testez, et regardez-le se tromper"
+      },
+      "labelTrain": {
+        "done": "Terminé. Les chansons qui partagent des motifs utiles se sont rapprochées ; les chansons de sport se sont regroupées dans leur propre zone.",
+        "afterTrain": "Après ENTRAÎNER — notre dessin de ce que l'entraînement a produit.",
+        "beforeTrainScattered": "Avant ENTRAÎNER — chansons dispersées.",
+        "beforeTrainMark": "Avant ENTRAÎNER — marquez des exemples, puis entraînez.",
+        "loadingSongs": "Chargement des chansons…",
+        "showBefore": "Voir avant",
+        "showAfter": "Voir après",
+        "belongs": "Convient",
+        "doesnt": "Ne convient pas",
+        "tagHint": "Étiquetez au moins une chanson qui convient et une qui ne convient pas, puis appuyez sur ENTRAÎNER.",
+        "train": "ENTRAÎNER",
+        "doneReduced": "Terminé. Les chansons de sport, autrefois dispersées, sont maintenant regroupées (position moyenne {avgX} sur notre dessin)."
+      },
+      "twoPaths": {
+        "path1": "Voie 1 — Conçue à la main",
+        "path2": "Voie 2 — Apprise"
+      },
+      "headToHead": {
+        "sameSongs": "Mêmes chansons",
+        "yourRules": "Vos règles",
+        "theModel": "Le modèle",
+        "runBoth": "Lancer les deux →",
+        "trainFirst": "Entraînez d'abord un modèle dans les étapes précédentes (revenez en arrière si nécessaire).",
+        "loading": "Chargement…",
+        "waiting": "en attente…",
+        "guessed": "prédit {n}",
+        "scoringSong": "Évaluation de la chanson {n} sur {total}…",
+        "resultLine": "règles {rules} · modèle {model}"
+      },
+      "hidden": {
+        "similarMeasurements": " — des mesures similaires sur le papier ?",
+        "differentMeasurements": " — des mesures différentes, une sensation proche ?",
+        "answerFirst": "Répondez d'abord — puis nous montrons le placement en mots et sur notre dessin.",
+        "pairsMissing": "Paires cachées absentes du lot audio.",
+        "similar": "Similaires",
+        "notSimilar": "Pas similaires",
+        "seeWhere": "Voir où elles ont atterri →",
+        "nextPair": "Paire suivante →",
+        "farApart": "éloignées",
+        "closeTogether": "proches",
+        "areTheseSimilar": "Ces deux morceaux se ressemblent-ils ?",
+        "youSaidSimilar": "similaires",
+        "youSaidNotSimilar": "pas similaires",
+        "youSaidPrefix": "Vous avez dit",
+        "placedThem": "La représentation les a placées",
+        "roundOf": "Manche {n} sur 2",
+        "placementSummary": "Position : {where}."
+      },
+      "taskDep": {
+        "sweat": "Fais-moi transpirer",
+        "sweatMatters": "Ce qui compte : l'élan, la cadence, l'énergie.",
+        "sleep": "Aide-moi à dormir",
+        "sleepMatters": "Ce qui compte : le calme, la douceur, l'espace — presque l'inverse de la première.",
+        "instrument": "Trier par instrument",
+        "instrumentMatters": "Ce qui compte : le timbre et l'instrumentation ; le tempo et l'énergie comptent à peine.",
+        "layoutSummary": "Disposition : tâche « {title} » — notre dessin."
+      },
+      "challenge": {
+        "placeholder": "Une chanson convient quand…",
+        "examples": "Exemples",
+        "belongs": "convient",
+        "doesnt": "ne convient pas",
+        "belongsMark": "✓ convient",
+        "doesntMark": "✗ ne convient pas",
+        "yourRule": "Votre règle",
+        "intro": "Quelques chansons sont déjà marquées. Déduisez le motif — puis essayez d'écrire la règle.",
+        "submit": "Envoyer"
+      },
+      "songBoard": {
+        "aria": "Notre dessin de la disposition des chansons",
+        "doesntBelong": "ne convient pas",
+        "legend": "● convient · ■ ne convient pas · ▲ non marquée",
+        "markedBelongs": "Marquée : convient",
+        "markedDoesnt": "Marquée : ne convient pas"
+      },
+      "repReveal": {
+        "trebleClef": "Clé de sol",
+        "weCallThisA": "Nous appelons cela une",
+        "learnedRepresentation": "représentation apprise"
+      },
+      "stepStub": {
+        "testTitle": "Testez, et regardez-le se tromper",
+        "stubNote": "Étape provisoire — l'interaction arrivera dans une phase ultérieure."
+      },
+      "audio": {
+        "failedToLoad": "Impossible de charger l'audio"
+      },
+      "handWall": {
+        "sessionNotes": "Notes de séance",
+        "finding": "Constat"
+      },
+      "whoDecides": {
+        "humanChoices": "Choix humains autour du modèle"
+      },
+      "closing": {
+        "whatChangedTitle": "Ce qui a changé",
+        "before": "Avant",
+        "after": "Après",
+        "oneMoreThing": "Une dernière chose",
+        "continue": "Continuer →"
+      },
+      "musicCredits": {
+        "title": "Crédits musicaux",
+        "body": "Ces courts extraits sont de Kevin MacLeod (incompetech.com), sous licence CC BY 3.0 — et non sous la licence CC BY-NC-SA 4.0 des leçons de ce cours.",
+        "artistLine": "Musique de Kevin MacLeod (incompetech.com).",
+        "licenseLabel": "Licence :"
+      }
+    },
+    "seoSpine": {
+      "h1": "Que sont les représentations apprises en IA ?",
+      "lead": "Une représentation est la façon dont un système encode l'information pour que les étapes suivantes puissent l'utiliser. L'apprentissage de représentations consiste à découvrir des encodages utiles à partir des données — et pas seulement à les choisir à la main.",
+      "sections": [
+        {
+          "heading": "Ingénierie des caractéristiques face à l'apprentissage de représentations",
+          "body": "L'ingénierie des caractéristiques consiste à décider quelles mesures comptent. L'apprentissage de représentations a lieu quand le modèle ajuste son propre encodage pendant l'entraînement, saisissant ainsi des motifs difficiles à spécifier à l'avance."
+        },
+        {
+          "heading": "Comment les réseaux neuronaux apprennent des caractéristiques",
+          "body": "À mesure que les poids changent, les caractéristiques internes du réseau évoluent vers ce qui aide la tâche. Les informations qui comptent peuvent changer quand l'objectif change — les mêmes données brutes, des encodages utiles différents."
+        }
+      ]
+    }
+  }
+}

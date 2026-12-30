@@ -1,0 +1,654 @@
+{
+  "lesson8": {
+    "meta": {
+      "badge": "Leçon {number}",
+      "title": "Qu'est-ce qu'un Transformer et comment fonctionne l'attention",
+      "shortTitle": "Transformers",
+      "mystery": "Et si chaque mot pouvait regarder directement les mots dont il a besoin ?"
+    },
+    "shared": {
+      "continue": "Continuer →",
+      "tapOne": "Touchez une option"
+    },
+    "shell": {
+      "eyebrow": "La salle de lecture",
+      "wordmark": "Transformers"
+    },
+    "steps": {
+      "opening": {
+        "plaque": "La salle de lecture",
+        "title": "Et si chaque mot pouvait regarder directement les mots dont il a besoin ?",
+        "body2": "Prenez l'expression « casser la glace ». S'agit-il de la couche gelée à la surface de l'eau, ou du malaise du début pour lancer la conversation ?",
+        "leadIn": "Essayez maintenant un autre type de phrase :",
+        "sentence": "La propriétaire a vendu sa maison parce qu'elle était trop vieille.",
+        "ask": "Que désigne « elle » ?",
+        "chooseHelper": "Touchez une option",
+        "options": {
+          "animal": "la propriétaire",
+          "road": "la maison",
+          "unsure": "Je ne sais pas encore"
+        },
+        "body3": "Pour répondre, il vous faut une information qui se trouve ailleurs dans la phrase.",
+        "pivot": "Alors, comment une machine relie-t-elle un mot aux autres mots dont il a besoin ?",
+        "cta": "Continuer →"
+      },
+      "telephone": {
+        "plaque": "Le long détour",
+        "title": "Une des premières approches consistait à traiter les mots les uns après les autres.",
+        "rnn": "Cette famille de modèles s'appelle un réseau neuronal récurrent, ou RNN.",
+        "body": "Chaque nouveau mot doit composer avec ce qui a été transmis depuis les mots précédents.",
+        "prompt": "Utilisez le contrôle pour envoyer la référence de « elle » à travers la phrase jusqu'au mot « elle ».",
+        "hopCta": "Avancer d'un pas →",
+        "afterShort": "La référence peut encore arriver par un chemin court — avec seulement un peu d'usure.",
+        "longerPrompt": "Allongez maintenant beaucoup la phrase. Observez ce qui se passe lorsque l'information doit traverser davantage d'étapes.",
+        "surprise": "La référence peut encore arriver — mais elle a dû traverser chaque étape intermédiaire, et les relais successifs la laissent brouillée.",
+        "point": "L'important n'est pas que les RNN perdent toujours de l'information. L'important est qu'une relation entre deux mots éloignés doit être transportée à travers les étapes intermédiaires.",
+        "pivot": "Et si le modèle pouvait relier « elle » directement au mot dont il a besoin ?",
+        "staticSummaryLabel": "Message à chaque étape",
+        "cta": "Continuer →"
+      },
+      "connections": {
+        "plaque": "Connexions directes",
+        "title": "Et si les mots pouvaient se regarder les uns les autres ?",
+        "tryIt": "Essayez.",
+        "instruct": "Touchez un mot qui vous aide à décider ce que désigne « elle ». Touchez ensuite un autre mot qui compte moins.",
+        "hint": "« elle » est déjà la source sélectionnée. Touchez un mot cible pour tracer une connexion.",
+        "madeVisible": "Vous venez de rendre visible l'idée de base de l'attention.",
+        "body": "L'attention permet à une position d'une séquence d'utiliser l'information d'autres positions, avec des connexions plus fortes ou plus faibles selon qu'elles sont plus ou moins utiles.",
+        "history": "L'attention elle-même n'a pas été inventée en 2017. Des travaux antérieurs, notamment ceux de Bahdanau et de ses collègues en 2014, utilisaient l'attention avec des modèles récurrents. Le geste décisif de l'article sur le Transformer de 2017 a été de faire de l'attention le mécanisme principal pour relier les positions, au lieu de s'appuyer sur la récurrence pour transporter l'information pas à pas.",
+        "strengthLabel": "Force de la connexion",
+        "needTwo": "Tracez au moins deux connexions depuis « elle ».",
+        "cta": "Continuer →"
+      },
+      "paper": {
+        "plaque": "2017",
+        "docTitle": "Attention Is All You Need",
+        "authors": "Vaswani et al.",
+        "year": "2017",
+        "title": "L'article qui a changé l'architecture",
+        "body": "Vaswani et ses collègues ont publié un article au titre délibérément audacieux. Cet article a présenté le Transformer.",
+        "idea": "L'idée n'était pas simplement d'« ajouter de l'attention ». Il s'agissait de bâtir le traitement des séquences autour de l'attention, plutôt qu'autour de la récurrence ou de la convolution. Ainsi, les positions pouvaient échanger directement de l'information, et le travail pouvait être effectué bien plus efficacement en parallèle pendant l'entraînement.",
+        "ask": "Laquelle offre à une position un chemin plus court vers l'information dont elle a besoin ?",
+        "optionA": "Traitement pas à pas",
+        "optionADetail": "mot → mot → mot → mot",
+        "optionB": "Connexions directes",
+        "optionBDetail": "des positions qui échangent directement de l'information",
+        "reveal": "Le Transformer.",
+        "revealBody": "Les positions pouvaient échanger directement de l'information — sans faire passer chaque relation par toutes les étapes intermédiaires.",
+        "cta": "Continuer →"
+      },
+      "softLookup": {
+        "plaque": "Recherche douce",
+        "title": "L'attention est une recherche pondérée",
+        "body": "Il y a une façon utile de penser à l'attention : c'est une recherche douce.",
+        "drawers": "Imaginez que vous fouillez dans un meuble à tiroirs. Votre requête est ce que vous cherchez. Chaque tiroir possède une clé — une étiquette qui décrit ce qu'il contient. La valeur est l'information contenue dans le tiroir.",
+        "compare": "Le modèle compare la requête aux clés, attribue une note à chacune, et tire davantage d'information des endroits qui correspondent le mieux.",
+        "analogy": "Dans un Transformer, on les appelle la requête, la clé et la valeur. Ce sont des représentations numériques apprises, et non des questions, des étiquettes et des tiroirs au sens propre. L'analogie sert à rendre l'opération plus facile à se représenter.",
+        "queryLabel": "Qu'est-ce que je cherche ?",
+        "drawerCol": "Tiroir",
+        "matchCol": "Correspondance",
+        "contentCol": "Contenu",
+        "stripLabel": "Retirer la métaphore",
+        "qLabel": "Requête",
+        "kLabel": "Clé",
+        "vLabel": "Valeur",
+        "mixtureLabel": "Mélange pondéré",
+        "mixtureHint": "L'attention ne se contente pas de choisir un mot. Elle peut prendre de l'information auprès de nombreux mots, avec des poids différents.",
+        "nudgeHint": "Ajustez un score illustratif pour voir comment le mélange évolue.",
+        "cta": "Continuer →"
+      },
+      "order": {
+        "plaque": "Conserver l'ordre",
+        "title": "L'attention ne fournit pas l'ordre à elle seule",
+        "body": "Il y a une chose que l'attention ne fournit pas à elle seule : l'ordre des mots.",
+        "sameWords": "« Le chien a mordu l'homme » et « L'homme a mordu le chien » contiennent les mêmes mots. Leur ordre change le sens.",
+        "shuffleCta": "Mélanger les mots →",
+        "restoreCta": "Rétablir l'ordre d'origine →",
+        "afterShuffle": "Mêmes mots. Autre ordre. Autre sens.",
+        "needPositional": "Un Transformer a donc besoin d'information positionnelle, en plus des relations entre positions.",
+        "encodings": "Le Transformer d'origine ajoutait des encodages positionnels pour que le modèle puisse déterminer où se trouve chaque token dans la séquence.",
+        "twoPieces": "Nous avons ainsi deux morceaux du tableau : l'attention indique au modèle quelles positions peuvent échanger de l'information, et l'information positionnelle lui indique où se trouvent ces positions.",
+        "cta": "Continuer →"
+      },
+      "stack": {
+        "plaque": "Empiler les couches",
+        "title": "Une seule opération d'attention ne suffit pas",
+        "body": "Une opération d'attention donne à chaque position un moyen de rassembler de l'information depuis la séquence.",
+        "repeatedly": "Un Transformer le fait de façon répétée.",
+        "eachLayer": "Chaque couche reprend les représentations de la couche précédente, permet aux positions d'échanger de l'information, transforme encore ces représentations, puis les transmet à la suite.",
+        "deepLearning": "Cela rejoint l'apprentissage profond : des représentations utiles peuvent se construire par une succession de transformations apprises.",
+        "notOnlyAttention": "Le Transformer d'origine comporte aussi des transformations feed-forward (propagation avant), des connexions résiduelles, de la normalisation, de l'information positionnelle et d'autres composants. L'attention est le mécanisme central pour échanger de l'information entre positions, pas toute l'architecture à elle seule.",
+        "cta": "Continuer →"
+      },
+      "hideFuture": {
+        "plaque": "Prédiction du token suivant",
+        "title": "Masquer l'avenir",
+        "body": "Il y a un détail important pour les modèles de langage.",
+        "rule": "Quand le modèle prédit le mot suivant, chaque position peut regarder les mots qui viennent avant elle — pas ceux qui ne sont pas encore arrivés.",
+        "why": "Cela empêche le modèle d'utiliser la réponse qu'il est censé prédire.",
+        "mask": "La même idée d'attention peut donc être utilisée avec une restriction sur les positions visibles. Pour la prédiction du token suivant, l'attention est masquée de sorte que chaque position ne puisse utiliser que le contexte disponible.",
+        "prompt": "La propriétaire a vendu sa maison parce ___",
+        "inspectHint": "Observez quelles positions antérieures reçoivent une attention plus ou moins forte. Les mots futurs restent cachés.",
+        "revealFuture": "Révéler un mot futur →",
+        "futureWord": "qu'elle",
+        "futureNote": "« qu'elle » n'a jamais été disponible pour le modèle pendant cette prédiction.",
+        "tableLabel": "Contexte autorisé par position",
+        "cta": "Continuer →"
+      },
+      "multiHead": {
+        "plaque": "Approfondir",
+        "title": "Plusieurs têtes d'attention",
+        "body": "Un Transformer n'est pas obligé d'utiliser un seul motif d'attention. Il peut utiliser plusieurs têtes d'attention en même temps.",
+        "teaser": "Facultatif : voyez comment plusieurs motifs d'attention peuvent se pencher sur la même phrase en même temps. Ignorez cette partie si vous voulez rester sur le fil principal.",
+        "deeperBody": "Chaque tête a ses propres paramètres appris et peut apprendre à se concentrer sur différentes relations au sein de la séquence.",
+        "headA": "La tête A pourrait mettre l'accent sur un lien syntaxique utile.",
+        "headB": "La tête B pourrait mettre l'accent sur une autre dépendance.",
+        "notAssigned": "Nous ne décidons pas à l'avance ce que chaque tête doit apprendre. L'idée importante est que le modèle peut examiner la même séquence de plusieurs façons apprises à la fois.",
+        "loadBearing": "L'attention multi-têtes est un raffinement utile, mais ce n'est pas l'idée principale à retenir de cette leçon. L'idée déterminante est qu'un Transformer offre aux positions des moyens directs et pondérés d'échanger de l'information, et qu'il peut le faire en parallèle.",
+        "skipCta": "Continuer →",
+        "deeperCta": "Aller plus loin"
+      },
+      "whyMattered": {
+        "plaque": "Pourquoi cela comptait",
+        "title": "Le Transformer a changé la façon de concevoir les modèles de séquences",
+        "body": "Au lieu de faire voyager chaque information pas à pas dans une chaîne, l'architecture a donné aux positions un moyen direct d'échanger de l'information.",
+        "benefits": "Les relations à longue portée devenaient ainsi plus faciles à modéliser, et une bien plus grande partie des calculs pouvait être parallélisée pendant l'entraînement.",
+        "later": "Les modèles ultérieurs se sont appuyés sur l'architecture Transformer de différentes façons.",
+        "bert": "Les Transformers de type encodeur, comme BERT, utilisaient un contexte bidirectionnel pour des tâches de compréhension.",
+        "decoder": "Les Transformers à décodeur seul utilisaient une attention masquée et unidirectionnelle pour générer le token suivant.",
+        "scale": "Les grands modèles de langage sont issus de cette lignée de travaux, à mesure que l'architecture, les méthodes d'entraînement, les données et la puissance de calcul étaient mises à l'échelle.",
+        "cta": "Continuer →"
+      },
+      "nextToken": {
+        "plaque": "Expérience finale",
+        "title": "Construire le token suivant",
+        "lead": "Commencez par : « La propriétaire a vendu sa maison parce… »",
+        "body": "À la position actuelle, observez quelles positions antérieures reçoivent une attention plus ou moins forte. Choisissez ensuite parmi une distribution de probabilités sur les tokens suivants possibles.",
+        "process": "Le modèle construit une nouvelle représentation, utilise le contexte disponible, produit des probabilités pour ce qui pourrait venir ensuite, sélectionne un token, l'ajoute à la séquence, puis recommence.",
+        "clarification": "Pour cette tâche de prédiction du token suivant, le modèle ne regarde pas l'avenir. À chaque étape, il n'a accès qu'aux tokens déjà apparus.",
+        "probsLabel": "Tokens suivants possibles",
+        "pickHint": "Choisissez un token suivant (probabilités illustratives).",
+        "historyLabel": "Généré jusqu'ici",
+        "contextLabel": "Contexte disponible",
+        "again": "Générer un autre token →",
+        "cta": "Continuer →"
+      },
+      "challenge": {
+        "plaque": "Défi final",
+        "title": "Vérifiez ce que vous avez retenu",
+        "body": "Score : 5 points au total. Un point par bonne réponse.",
+        "scoreLabel": "Score",
+        "correctLabel": "Correct.",
+        "wrongLabel": "Si vous avez choisi une autre réponse :",
+        "cta": "Continuer →"
+      },
+      "reflection": {
+        "plaque": "Réflexion",
+        "title": "Avant / après",
+        "beforeLabel": "Avant cette leçon, je pensais qu'un modèle de langage comprenait une phrase grâce à",
+        "afterLabel": "Maintenant, je pense qu'un Transformer",
+        "wantLabel": "Une partie que j'aimerais pouvoir expliquer avec mes propres mots est",
+        "cta": "Continuer →"
+      },
+      "closing": {
+        "plaque": "Révélation finale",
+        "headline": "Un Transformer donne à un réseau neuronal un moyen de déplacer l'information le long d'une séquence",
+        "body": "L'attention décide combien d'information tirer des autres positions. L'information positionnelle préserve l'ordre. L'empilement des couches permet de transformer ces représentations encore et encore.",
+        "under": "Voilà l'architecture qui sous-tend les modèles de langage modernes.",
+        "but": "Mais nous n'avons pas encore suivi tout le parcours.",
+        "bridge": "Que se passe-t-il vraiment quand vous tapez du texte dans un LLM ? Qu'est-ce qu'un token ? Comment le texte devient-il des nombres ? Que se passe-t-il à l'intérieur du Transformer ? Et comment le modèle transforme-t-il tout cela en son token suivant ?",
+        "nextLesson": "C'est l'objet de la prochaine leçon : Comment fonctionnent les LLM ?",
+        "nextLabel": "Suivant : Leçon 9 — Comment fonctionnent les LLM ?",
+        "home": "Retour à l'accueil"
+      }
+    },
+    "data": {
+      "illustrativeNumbersNote": "Ces nombres sont illustratifs, choisis pour montrer clairement l'idée, et non issus d'un modèle en fonctionnement.",
+      "canonicalSentence": "La propriétaire a vendu sa maison parce qu'elle était trop vieille.",
+      "telephoneShort": {
+        "id": "short",
+        "label": "Phrase courte",
+        "hops": [
+          {
+            "word": "propriétaire",
+            "message": "référent : propriétaire",
+            "kind": "kept",
+            "note": "Le message part du nom au début de la phrase."
+          },
+          {
+            "word": "a",
+            "message": "référent : propriétaire",
+            "kind": "kept",
+            "note": "Le relais conserve l'essentiel."
+          },
+          {
+            "word": "vendu",
+            "message": "référent : propriétaire",
+            "kind": "kept",
+            "note": "Toujours intact après quelques étapes."
+          },
+          {
+            "word": "sa",
+            "message": "référent : propriét…",
+            "kind": "lost",
+            "note": "Un petit détail s'effiloche."
+          },
+          {
+            "word": "maison",
+            "message": "référent : propriétaire ?",
+            "kind": "changed",
+            "note": "Un léger doute s'installe."
+          },
+          {
+            "word": "parce",
+            "message": "référent : propriétaire ?",
+            "kind": "kept",
+            "note": "Transmis tel quel."
+          },
+          {
+            "word": "qu'elle",
+            "message": "référent : propriétaire ?",
+            "kind": "kept",
+            "note": "Arrive — utilisable, avec un peu de doute."
+          }
+        ]
+      },
+      "telephoneLong": {
+        "id": "long",
+        "label": "Phrase plus longue",
+        "hops": [
+          {
+            "word": "propriétaire",
+            "message": "référent : propriétaire",
+            "kind": "kept",
+            "note": "La même référence de départ."
+          },
+          {
+            "word": "a",
+            "message": "référent : propriétaire",
+            "kind": "kept",
+            "note": "Les premiers relais restent propres."
+          },
+          {
+            "word": "vendu",
+            "message": "référent : propriétaire",
+            "kind": "kept",
+            "note": "Toujours clair."
+          },
+          {
+            "word": "sa",
+            "message": "référent : propriét…",
+            "kind": "lost",
+            "note": "Le détail commence à s'effacer."
+          },
+          {
+            "word": "maison",
+            "message": "référent : maison ??",
+            "kind": "changed",
+            "note": "Un mot voisin contamine le message."
+          },
+          {
+            "word": "annonce",
+            "message": "réf. : ann… / prop…",
+            "kind": "lost",
+            "note": "Plus d'étapes, plus de perte."
+          },
+          {
+            "word": "visite",
+            "message": "réf. : ???",
+            "kind": "lost",
+            "note": "Le référent a presque disparu."
+          },
+          {
+            "word": "soir",
+            "message": "quelque chose était… maison ?",
+            "kind": "changed",
+            "note": "Le message dérive encore."
+          },
+          {
+            "word": "parce",
+            "message": "maison ? visite ? propriétaire ?",
+            "kind": "changed",
+            "note": "La confusion s'accumule."
+          },
+          {
+            "word": "qu'elle",
+            "message": "??? (brouillé)",
+            "kind": "lost",
+            "note": "Arrive — mais brouillé après toutes les étapes intermédiaires."
+          }
+        ]
+      },
+      "lookupQuery": "Qu'est-ce qui aide à expliquer ce que désigne « elle » ?",
+      "lookupDrawers": [
+        {
+          "id": "animal",
+          "keyLabel": "propriétaire",
+          "valueLabel": "nom du début · référent possible",
+          "match": 0.82
+        },
+        {
+          "id": "road",
+          "keyLabel": "maison",
+          "valueLabel": "bien mis en vente",
+          "match": 0.41
+        },
+        {
+          "id": "busy",
+          "keyLabel": "vieille",
+          "valueLabel": "propriété évoquée plus tard",
+          "match": 0.09
+        }
+      ],
+      "orderOriginal": "Le chien a mordu l'homme.",
+      "orderShuffled": "L'homme a mordu le chien.",
+      "hideContextSentence": "La propriétaire a vendu sa maison parce",
+      "hideFutureWord": "qu'elle",
+      "nextTokenRounds": [
+        {
+          "id": "r1",
+          "context": "La propriétaire a vendu sa maison parce",
+          "candidates": [
+            {
+              "token": "qu'elle",
+              "p": 0.34
+            },
+            {
+              "token": "que",
+              "p": 0.18
+            },
+            {
+              "token": "qu'il",
+              "p": 0.11
+            },
+            {
+              "token": "qu'on",
+              "p": 0.09
+            },
+            {
+              "token": "qu'ils",
+              "p": 0.07
+            }
+          ]
+        },
+        {
+          "id": "r2",
+          "context": "La propriétaire a vendu sa maison parce qu'elle",
+          "candidates": [
+            {
+              "token": "était",
+              "p": 0.41
+            },
+            {
+              "token": "est",
+              "p": 0.12
+            },
+            {
+              "token": "avait",
+              "p": 0.1
+            },
+            {
+              "token": "semblait",
+              "p": 0.08
+            },
+            {
+              "token": "fut",
+              "p": 0.06
+            }
+          ]
+        }
+      ],
+      "challengeQuestions": [
+        {
+          "id": "q1",
+          "prompt": "Un Transformer se distingue d'un modèle récurrent pas à pas surtout parce que :",
+          "options": [
+            {
+              "id": "A",
+              "text": "Il mémorise toutes les phrases qu'il a déjà vues."
+            },
+            {
+              "id": "B",
+              "text": "Il permet aux positions d'échanger directement de l'information grâce à l'attention."
+            },
+            {
+              "id": "C",
+              "text": "Il n'utilise aucun paramètre appris."
+            },
+            {
+              "id": "D",
+              "text": "Il ne lit qu'un mot par phrase."
+            }
+          ],
+          "correctId": "B",
+          "correctFeedback": "Un Transformer permet aux positions d'échanger directement de l'information grâce à l'attention, au lieu de la transporter pas à pas à travers chaque mot intermédiaire.",
+          "wrongFeedback": "Pas tout à fait. L'avantage d'un Transformer est de relier directement les positions : il ne mémorise pas toutes les phrases, il utilise bien des paramètres appris, et il travaille sur toute la séquence, pas sur un seul mot."
+        },
+        {
+          "id": "q2",
+          "prompt": "Que fait l'attention ?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Elle donne à chaque mot la même quantité d'information."
+            },
+            {
+              "id": "B",
+              "text": "Elle choisit un mot et ignore le reste."
+            },
+            {
+              "id": "C",
+              "text": "Elle pondère l'information provenant d'autres positions et la combine."
+            },
+            {
+              "id": "D",
+              "text": "Elle convertit directement les mots en faits."
+            }
+          ],
+          "correctId": "C",
+          "correctFeedback": "L'attention attribue des poids différents à l'information provenant d'autres positions et combine ces contributions.",
+          "wrongFeedback": "Pas tout à fait. L'attention ne se contente pas de choisir un mot. Elle attribue des poids à l'information provenant de plusieurs positions et la combine."
+        },
+        {
+          "id": "q3",
+          "prompt": "Pourquoi un Transformer a-t-il besoin d'information positionnelle ?",
+          "options": [
+            {
+              "id": "A",
+              "text": "L'attention seule n'indique pas au modèle où se situe une position dans la séquence."
+            },
+            {
+              "id": "B",
+              "text": "Elle empêche le modèle d'apprendre des poids."
+            },
+            {
+              "id": "C",
+              "text": "Elle remplace le besoin de données d'entraînement."
+            },
+            {
+              "id": "D",
+              "text": "Elle fait que tous les tokens ont le même sens."
+            }
+          ],
+          "correctId": "A",
+          "correctFeedback": "L'attention saisit les relations entre positions, mais pas la place de chacune dans la séquence — l'information positionnelle fournit cet ordre.",
+          "wrongFeedback": "Pas tout à fait. L'information positionnelle existe parce que l'attention seule est aveugle à l'ordre ; elle n'empêche pas d'apprendre des poids et ne remplace pas les données d'entraînement."
+        },
+        {
+          "id": "q4",
+          "prompt": "Lors de la prédiction du token suivant, à quoi une position peut-elle prêter attention ?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Uniquement aux tokens futurs."
+            },
+            {
+              "id": "B",
+              "text": "Aux tokens précédents disponibles, pas à ceux qui ne sont pas encore apparus."
+            },
+            {
+              "id": "C",
+              "text": "À tous les tokens de la réponse complète."
+            },
+            {
+              "id": "D",
+              "text": "Uniquement au token immédiatement précédent."
+            }
+          ],
+          "correctId": "B",
+          "correctFeedback": "Lors de la prédiction du token suivant, une position peut utiliser les tokens précédents disponibles, pas ceux qui ne sont pas encore apparus. L'avenir est masqué pour que le modèle ne puisse pas utiliser la réponse qu'il est censé prédire.",
+          "wrongFeedback": "Pas tout à fait. Un modèle de prédiction du token suivant ne peut pas utiliser des tokens qui ne sont pas encore apparus. Son attention est masquée de façon causale."
+        },
+        {
+          "id": "q5",
+          "prompt": "Quelle est l'idée principale derrière l'attention multi-têtes ?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Plusieurs motifs d'attention appris peuvent opérer sur la même séquence."
+            },
+            {
+              "id": "B",
+              "text": "Le modèle utilise plusieurs modèles sans lien et sans entrée commune."
+            },
+            {
+              "id": "C",
+              "text": "Chaque tête se voit attribuer manuellement une règle de grammaire."
+            },
+            {
+              "id": "D",
+              "text": "Avec plus de têtes, l'information positionnelle devient inutile."
+            }
+          ],
+          "correctId": "A",
+          "correctFeedback": "Plusieurs têtes d'attention permettent au modèle d'apprendre plusieurs motifs d'attention sur la même séquence. Les têtes sont apprises, plutôt que de recevoir à la main des tâches précises.",
+          "wrongFeedback": "Pas tout à fait. Les têtes ne reçoivent pas de tâches attribuées à la main. Elles peuvent apprendre différentes relations à partir des données."
+        }
+      ]
+    },
+    "chrome": {
+      "connections": {
+        "focusIt": "focus · elle",
+        "tapAWord": "Touchez un mot"
+      },
+      "telephone": {
+        "seeLonger": "Voir la phrase plus longue →",
+        "showGarble": "Voir le brouillage →",
+        "tryLonger": "Essayer une phrase plus longue →",
+        "seeWhatArrived": "Voir ce qui est arrivé →",
+        "pressToAdvance": "Appuyez pour avancer",
+        "wordChain": "Chaîne de mots",
+        "message": "Message",
+        "kept": "conservé",
+        "lost": "perdu",
+        "changed": "modifié",
+        "handoff": "Relais",
+        "atWord": "À « {word} » : message « {message} ». {note} Relais : {kind}."
+      },
+      "paper": {
+        "compareRoutes": "Comparer les deux chemins →",
+        "stepSentence": "La propriétaire a vendu sa maison",
+        "optionAPrefix": "A · {label}",
+        "optionBPrefix": "B · {label}",
+        "chainCaption": "mot → mot → mot → mot",
+        "markChain": "chaîne",
+        "markDirect": "direct"
+      },
+      "softLookup": {
+        "referenceDesk": "bureau des renseignements",
+        "inspectOrNudge": "Examiner ou ajuster un score",
+        "tableCaption": "Correspondances requête-clé et contenu des tiroirs",
+        "gateHint": "Examinez un tiroir ou ajustez un score de correspondance pour continuer.",
+        "matchScoreFor": "Score de correspondance pour {label}"
+      },
+      "order": {
+        "shuffledOrder": "ordre mélangé",
+        "originalOrder": "ordre d'origine",
+        "shuffleOnce": "Mélangez une fois pour débloquer la suite de cette étape.",
+        "pressToReorder": "Appuyez pour réordonner",
+        "positions": "Positions",
+        "linearOrder": "Ordre linéaire : {orderText}",
+        "posN": "pos. {n}"
+      },
+      "stack": {
+        "layer1": "Couche 1 — rassembler depuis la séquence",
+        "layer2": "Couche 2 — échanger à nouveau, transformer davantage",
+        "layer3": "Couche 3 — transmettre des représentations plus riches",
+        "stackedMark": "transformations empilées"
+      },
+      "hideFuture": {
+        "availableContextOnly": "contexte disponible uniquement",
+        "shownForTeaching": "Affiché pour l'explication — n'était pas disponible pendant la prédiction",
+        "notAvailable": "Non disponible pendant la prédiction",
+        "pressToReveal": "Appuyez pour révéler",
+        "tapContextWord": "Touchez un mot du contexte",
+        "position": "Position",
+        "mayAttendTo": "Peut prêter attention à",
+        "futureSuffix": "(futur)",
+        "background": "Contexte",
+        "none": "(aucun)"
+      },
+      "multiHead": {
+        "attentionHead": "Tête d'attention",
+        "headAPattern": "tête A · un motif",
+        "headBPattern": "tête B · un autre motif",
+        "tapAHead": "Touchez une tête",
+        "headA": "Tête A",
+        "headB": "Tête B"
+      },
+      "whyMattered": {
+        "laterLines": "Évolutions ultérieures du Transformer",
+        "encoderStyle": "Type encodeur",
+        "decoderOnly": "Décodeur seul",
+        "scale": "Échelle"
+      },
+      "nextToken": {
+        "chooseAtLeastOne": "Choisissez au moins un token suivant pour continuer.",
+        "tapNextToken": "Touchez un token suivant",
+        "pressToContinueGenerating": "Appuyez pour continuer à générer",
+        "reviewMode": "Mode révision : chaque choix était délibéré — pas d'échantillonnage automatique.",
+        "historyStep": "Étape {n} : ajout de « {token} » · le contexte était « {context} »",
+        "percentAria": "{token}, {pct} pour cent"
+      },
+      "challenge": {
+        "pressForNext": "Appuyez pour passer à la suite",
+        "nextQuestion": "Question suivante →",
+        "progress": "{scoreLabel} : {score} / {total} · Question {n} sur {total}",
+        "correctMark": "(correcte)"
+      },
+      "closing": {
+        "pressToContinue": "Appuyez pour continuer",
+        "oneMoreThing": "Une dernière chose →",
+        "comingSoon": "Bientôt disponible"
+      },
+      "attention": {
+        "strong": "forte",
+        "medium": "moyenne",
+        "weak": "faible",
+        "attendsMostTo": "{label} prête le plus attention à : {parts}.",
+        "connections": "Connexions : {parts}."
+      },
+      "stepStub": {
+        "stubNote": "Étape provisoire — l'interaction arrivera dans une phase ultérieure."
+      }
+    },
+    "seoSpine": {
+      "h1": "Qu'est-ce qu'un Transformer ? Comment fonctionne l'attention",
+      "lead": "Un Transformer est une architecture qui permet à chaque position d'une séquence de puiser directement de l'information dans d'autres positions — avec une force variable — au lieu de simplement transporter un message pas à pas. L'attention est le mécanisme qui rend ces liens directs possibles.",
+      "sections": [
+        {
+          "heading": "Comment fonctionne l'attention ?",
+          "body": "L'attention permet à une position d'en observer d'autres et d'y intégrer ce dont elle a besoin. Des connexions plus fortes exercent plus d'influence ; les plus faibles comptent moins. On parle de self-attention lorsque des positions d'une même séquence prêtent attention les unes aux autres."
+        },
+        {
+          "heading": "Pourquoi les Transformers ont-ils été inventés ?",
+          "body": "Les modèles antérieurs faisaient souvent circuler l'information pas à pas à travers une séquence, ce qui compliquait les liens à longue portée et limitait le parallélisme. Les Transformers ont été conçus pour que les positions puissent se relier plus directement — idée popularisée par l'article « Attention Is All You Need »."
+        },
+        {
+          "heading": "Prédire ce qui vient ensuite",
+          "body": "Muni de l'attention et d'informations sur l'ordre, le modèle construit des représentations contextualisées et peut prédire ce qui vient ensuite dans la séquence — la même famille d'idées qui sous-tend les modèles de langage modernes."
+        }
+      ]
+    }
+  }
+}

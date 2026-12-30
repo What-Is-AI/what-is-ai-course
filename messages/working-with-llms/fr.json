@@ -1,0 +1,348 @@
+{
+  "workingWithLlms": {
+    "meta": {
+      "badge": "Pratique 1",
+      "title": "Travailler avec les LLM",
+      "shortTitle": "Travailler avec les LLM",
+      "mystery": "Pourquoi les utilisateurs expérimentés de l'IA obtiennent-ils des résultats nettement meilleurs avec le même modèle ?"
+    },
+    "shared": {
+      "continue": "Continuer →"
+    },
+    "shell": {
+      "eyebrow": "Studio IA",
+      "wordmark": "Travailler avec les LLM"
+    },
+    "hook": {
+      "arrive": {
+        "plaque": "Studio IA · 09 h 00",
+        "title": "Deux designers. Un modèle.",
+        "subhead": "La même IA. La même demande. Regardez ce qui se passe.",
+        "cta": "Rencontrez-les →"
+      },
+      "predict": {
+        "plaque": "Le brief",
+        "title": "« Concevez notre nouvelle page de destination. »",
+        "subhead": "Le designer A ouvre une conversation toute neuve. Le designer B ouvre un projet organisé – notes de marque, exemple de style, décisions passées, instructions épinglées. Tous deux saisissent exactement la même phrase.",
+        "predictionPrompt": "À quel point les deux résultats seront-ils différents ?",
+        "cta": "Confirmez votre pronostic →"
+      },
+      "slider": {
+        "identical": "Identiques",
+        "slightly": "Légèrement différents",
+        "dramatically": "Complètement différents"
+      },
+      "reveal": {
+        "plaque": "Côte à côte",
+        "title": "Même modèle. Même phrase. Pas le même résultat.",
+        "designerA": {
+          "eyebrow": "Nouvelle conversation",
+          "body": "Une page générique. « Bienvenue dans notre entreprise. » Une structure standard. Elle pourrait appartenir à n'importe qui."
+        },
+        "designerB": {
+          "eyebrow": "Projet organisé",
+          "body": "Une voix fidèle à la marque. Le public visé. Une mise en page qui fait écho aux décisions déjà prises par l'équipe. On a l'impression qu'un collègue l'a écrit."
+        },
+        "surpriseLine": "Le modèle était identique. Seul ce qui entourait la demande a changé.",
+        "cta": "Alors, qu'est-ce qui a changé ? →"
+      }
+    },
+    "diagnose": {
+      "inspect": {
+        "plaque": "Deux espaces de travail",
+        "title": "Regardez de plus près.",
+        "subhead": "Le projet du designer B n'est pas une meilleure IA. C'est la même IA, avec plus de choses autour.",
+        "workspaceAEyebrow": "Espace de travail A",
+        "workspaceA": "Conversation vide – une phrase, rien de plus.",
+        "workspaceBEyebrow": "Espace de travail B",
+        "workspaceB": "La même phrase + notes de marque, public, exemple de style, décisions passées, règles épinglées sur ce qu'il faut faire et ne pas faire.",
+        "cta": "Qu'est-ce qui a fait la différence ? →"
+      },
+      "pick": {
+        "plaque": "Votre théorie",
+        "title": "Qu'est-ce qui a réellement produit la meilleure page ?",
+        "subhead": "Sélectionnez tout ce qui, selon vous, a contribué au résultat.",
+        "cta": "Vérifier ma théorie →"
+      },
+      "causes": {
+        "model-smarter": "Le modèle est devenu plus intelligent",
+        "brand-document": "Le document de marque",
+        "longer-prompt": "Le prompt plus long",
+        "luck": "La chance",
+        "style-sample": "L'exemple de style",
+        "pinned-instructions": "Les instructions épinglées"
+      },
+      "reveal": {
+        "plaque": "Le schéma",
+        "title": "Ce n'était pas le modèle. Ce n'était pas une formulation astucieuse.",
+        "body1": "Le modèle n'a jamais changé. Le designer B n'a pas écrit une phrase plus longue – il a écrit la même.",
+        "body2": "Ce qui a changé, c'est le contexte : tout ce que le modèle pouvait voir au moment de répondre. Notes de marque, public, exemples, décisions passées. C'est la différence entre « la page de n'importe qui » et « votre page ».",
+        "punchline": "Les débutants peaufinent le prompt. Les utilisateurs expérimentés construisent le contexte.",
+        "cta": "Mais pourquoi ça marche ? →"
+      }
+    },
+    "whyContext": {
+      "recall": {
+        "plaque": "Retour à la machine",
+        "title": "Rappelez-vous ce que le modèle fait réellement.",
+        "subhead": "Dans la salle d'entraînement : il prédit les mots suivants – un par un – en s'appuyant sur tout ce qui se trouve devant lui.",
+        "body": "Le contexte, c'est précisément ce « tout ce qui se trouve devant lui ». Changez ce qu'il peut voir, et vous changez ce qu'il prédit. Vous ne le rendez pas plus intelligent. Vous le dirigez.",
+        "cta": "Montrez-moi →"
+      },
+      "toggle": {
+        "plaque": "En direct",
+        "title": "La même demande. Activez ou désactivez un élément à la fois.",
+        "subhead": "Activez ou désactivez chaque élément de contexte et observez la réponse évoluer.",
+        "requestEyebrow": "Demande",
+        "request": "Concevez notre nouvelle page de destination.",
+        "answerEyebrow": "Réponse",
+        "helperAllOff": "Sans rien sur quoi s'appuyer, le modèle retombe sur la moyenne de tout ce qu'il a appris. C'est pour cela que le résultat paraît générique.",
+        "helperAllOn": "Désormais, chaque prédiction est guidée par votre univers – pas par la moyenne d'Internet.",
+        "genericAnswer": "Bienvenue dans notre entreprise. Nous proposons des solutions innovantes pour les entreprises modernes.",
+        "cta": "Continuer →"
+      },
+      "chips": {
+        "audience": {
+          "label": "Public",
+          "effect": "S'adresse aux personnes que vous avez nommées – pas à « tout le monde »."
+        },
+        "brand-voice": {
+          "label": "Voix de marque",
+          "effect": "Sonne comme votre marque, pas comme un modèle standard."
+        },
+        "past-decision": {
+          "label": "Décision passée",
+          "effect": "Respecte un choix que l'équipe a déjà fait."
+        },
+        "worked-example": {
+          "label": "Exemple de référence",
+          "effect": "Reprend la forme d'un travail qui a déjà réussi."
+        }
+      }
+    },
+    "build": {
+      "scenario": {
+        "plaque": "À vous",
+        "title": "Vous tenez une petite boulangerie.",
+        "subhead": "Vous utilisez l'IA presque toutes les semaines – légendes de publications, réponses, textes de menu. Pour l'instant, vous devez vous réexpliquer à chaque fois. Réglons cela une bonne fois pour toutes.",
+        "cta": "Ouvrir le studio →"
+      },
+      "assemble": {
+        "plaque": "Construire le contexte",
+        "title": "Épinglez ce que l'IA devrait toujours savoir.",
+        "subhead": "Faites glisser chaque carte sur le panneau. C'est la configuration que les utilisateurs expérimentés mettent en place une fois et réutilisent pendant des mois.",
+        "boardHeader": "Toujours savoir",
+        "pinned": "{count} épinglées",
+        "cta": "Lancer deux fois la même demande →"
+      },
+      "cards": {
+        "business": {
+          "label": "Entreprise",
+          "body": "Petite boulangerie de quartier, six ans d'existence, connue pour son pain au levain."
+        },
+        "audience": {
+          "label": "Public",
+          "body": "Les habitués du quartier et les passants du week-end. Chaleureux, pas corporate."
+        },
+        "tone-sample": {
+          "label": "Exemple de ton",
+          "body": "Le matin est calme jusqu'à ce que la première miche craque. Passez prendre votre pain au levain – nous vous garderons la place du coin si possible."
+        },
+        "past-decision": {
+          "label": "Décision passée",
+          "body": "Nous ne faisons pas de remises. Nous ajoutons de la valeur à la place."
+        },
+        "do-dont": {
+          "label": "À faire / à éviter",
+          "body": "Mentionnez les spécialités du jour. N'abusez pas des points d'exclamation."
+        }
+      },
+      "compare": {
+        "plaque": "Sans contexte vs contexte construit",
+        "title": "« Écris la légende Instagram de cette semaine. »",
+        "bare": {
+          "eyebrow": "Sans contexte",
+          "body": "« Découvrez nos produits frais du jour ! 🥐 Venez nous voir ! » – générique, tapageur, pourrait être celui de n'importe quelle boulangerie."
+        },
+        "built": {
+          "eyebrow": "Votre contexte épinglé",
+          "body": "Nomme le pain au levain, s'adresse aux habitués, évite le tapage, mentionne la spécialité du jour – dans votre voix."
+        },
+        "surpriseLine": "La même demande. Vous n'avez simplement pas eu besoin de vous réexpliquer pour y arriver.",
+        "cta": "Continuer →"
+      }
+    },
+    "oneShot": {
+      "habit": {
+        "plaque": "Une seule fois, terminé",
+        "title": "« Écris mon e-mail de lancement. » Envoyer. Copier. Coller. Terminé.",
+        "subhead": "La plupart des gens acceptent le premier brouillon. Les utilisateurs expérimentés ne le font presque jamais.",
+        "cta": "Essayez les deux méthodes →"
+      },
+      "choose": {
+        "plaque": "À la croisée des chemins",
+        "title": "Le premier brouillon arrive. Et maintenant ?",
+        "cta": "Voir la différence →"
+      },
+      "approaches": {
+        "accept": "Accepter le premier brouillon",
+        "critique": "Lui demander de se critiquer lui-même – « Quelles sont les parties les plus faibles de ce texte ? »"
+      },
+      "reveal": {
+        "plaque": "Deuxième passe",
+        "title": "La passe de critique a modifié l'e-mail.",
+        "body1": "Invité à repérer ses propres points faibles, le modèle a signalé un appel à l'action peu visible et une ouverture vague – puis les a corrigés.",
+        "body2": "Rien de mystique ne s'est produit. Votre message de suivi est devenu du nouveau contexte, et la prédiction suivante a été guidée par lui. Chaque passe ajoute de l'information ; chaque réponse s'affine.",
+        "punchline": "Vous ne discutez pas avec un collègue. Vous dirigez un moteur de prédiction – et diriger vaut mieux qu'accepter.",
+        "cta": "Continuer →"
+      }
+    },
+    "transfer": {
+      "plaque": "Décision à prendre · {index}/{total}",
+      "title": "Construire du contexte ou simplement demander ?",
+      "nextCta": "Suivant",
+      "lastCta": "Voir votre score",
+      "choices": {
+        "reusable": "Construire un contexte réutilisable",
+        "quick": "Lancer un prompt rapide"
+      },
+      "feedback": {
+        "match": "Correspond au schéma",
+        "rethink": "À revoir"
+      },
+      "status": {
+        "matched": "Correspond",
+        "missed": "Ne correspond pas"
+      },
+      "resultLine": "Vous : {picked} · Choix habituel : {usual}",
+      "scenarios": {
+        "street-sign": {
+          "scenario": "Traduire un panneau de rue en voyage",
+          "note": "Une seule fois, aucun usage futur. Le contexte est un surcoût que vous ne réutiliserez jamais."
+        },
+        "company-style": {
+          "scenario": "Garder le style de votre entreprise cohérent toute une année de publications",
+          "note": "La même voix, encore et encore – épinglez-la une fois."
+        },
+        "movie-year": {
+          "scenario": "Demander en quelle année un film est sorti",
+          "note": "Un fait, pas une relation. Rien à réutiliser."
+        },
+        "weekly-reports": {
+          "scenario": "Rédiger les rapports hebdomadaires du même projet pendant des mois",
+          "note": "Tâche récurrente, contexte stable – idéal pour un projet."
+        },
+        "word-meaning": {
+          "scenario": "Trancher rapidement un désaccord sur le sens d'un mot",
+          "note": "Par nature, c'est une tâche ponctuelle."
+        },
+        "personal-voice": {
+          "scenario": "Écrire avec votre voix personnelle dans tout ce que vous faites",
+          "note": "Votre voix est un contexte stable qui mérite d'être sauvegardé une fois."
+        },
+        "random-article": {
+          "scenario": "Résumer un article quelconque que vous ne relirez jamais",
+          "note": "Aucun suivi ; un projet ajoute de la friction, pas de la valeur."
+        }
+      },
+      "score": {
+        "plaque": "Schéma",
+        "title": "{score} sur {total} correspondent au choix habituel.",
+        "subhead": "Tout ne mérite pas un projet. La compétence consiste à savoir distinguer les cas.",
+        "cta": "Continuer →"
+      }
+    },
+    "altitude": {
+      "task": {
+        "plaque": "Vérification du niveau de détail",
+        "title": "Jusqu'où faut-il détailler ?",
+        "subhead": "La tâche : « Aide-moi à écrire une lettre de motivation pour un poste en marketing. » Trois personnes formulent le prompt de trois façons.",
+        "cta": "Comparer les trois →"
+      },
+      "pick": {
+        "plaque": "Trois prompts",
+        "title": "Lequel donne le meilleur résultat ?",
+        "cta": "Révéler →"
+      },
+      "choices": {
+        "vague": {
+          "label": "Trop vague",
+          "detail": "« Écris-moi une lettre de motivation. »"
+        },
+        "sweet-spot": {
+          "label": "Objectif + contraintes + critères de réussite",
+          "detail": "« Lettre de motivation pour un poste junior en marketing dans une petite agence. Chaleureuse mais professionnelle, moins de 300 mots, mets en avant mon expérience de l'événementiel. Réussite = qu'ils puissent m'imaginer dans l'équipe. »"
+        },
+        "micromanaged": {
+          "label": "Trop détaillé",
+          "detail": "un script en 20 étapes qui dicte chaque phrase, chaque transition et le nombre de mots par paragraphe."
+        }
+      },
+      "reveal": {
+        "plaque": "Le juste milieu",
+        "title": "Les deux extrêmes perdent. Le milieu l'emporte.",
+        "body1": "Trop vague, et le modèle comble les trous avec la moyenne d'Internet – générique. Trop détaillé, et vous avez fait le travail de réflexion vous-même en l'enfermant dans un cadre – vous obtenez une version moins bonne de votre propre plan.",
+        "body2": "La bonne réponse nomme la destination et les contraintes – poste, ton, longueur, éléments à mettre en avant, ce à quoi ressemble un « bon » résultat – et laisse au modèle le soin de choisir le comment.",
+        "punchline": "Soyez précis sur la destination. Ne scriptez pas chaque étape du chemin.",
+        "cta": "Continuer →"
+      }
+    },
+    "reflection": {
+      "plaque": "Journal du studio",
+      "title": "Complétez la phrase.",
+      "subhead": "Pas de quiz. Remarquez simplement comment votre définition de « bien utiliser l'IA » a évolué.",
+      "beforeLabel": "Avant aujourd'hui, je pensais que de meilleurs résultats venaient de…",
+      "beforePlaceholder": "de meilleurs prompts… des mots magiques… le bon modèle…",
+      "afterLabel": "Maintenant, je pense que de meilleurs résultats viennent de…",
+      "afterPlaceholder": "un meilleur contexte… de l'itération… une configuration que je réutilise…",
+      "cta": "Enregistrer dans le journal →"
+    },
+    "closing": {
+      "line": {
+        "plaque": "Mur du studio",
+        "title": "Les débutants optimisent les prompts. Les experts optimisent les environnements.",
+        "subhead": "Le même modèle, dans les mains de chacun. La différence, c'est ce que vous construisez autour.",
+        "oldHabit": {
+          "eyebrow": "Ancienne habitude",
+          "body": "Perfectionner la formulation d'un seul message."
+        },
+        "newHabit": {
+          "eyebrow": "Nouvelle habitude",
+          "body": "Construire le contexte une fois. Le réutiliser. Itérer sur la réponse."
+        },
+        "cta": "Une dernière chose →"
+      },
+      "principle": {
+        "plaque": "Ce qui dure",
+        "title": "Les boutons continueront de changer.",
+        "body": "Les projets, la mémoire, les espaces de travail, tout ce qui sortira le trimestre prochain – ce sont des implémentations. Le principe sous-jacent ne change pas : le contexte que vous construisez avec le modèle vaut mieux que la formulation que vous peaufinez seul. C'est vrai dans ChatGPT, Claude, Gemini et dans ce qui viendra après eux.",
+        "cta": "Continuer →"
+      },
+      "mystery": {
+        "headline": "Si le contexte est aussi puissant…",
+        "followUp": "que se passe-t-il quand il y en a trop – le modèle accorde-t-il le même poids à chaque mot ?",
+        "toCoworker": "Aller à « Le collègue »",
+        "comingSoon": "Bientôt : l'attention",
+        "backHome": "Retour à l'accueil"
+      }
+    },
+    "seoSpine": {
+      "h1": "Comment fonctionnent réellement les grands modèles de langage ?",
+      "lead": "Un grand modèle de langage génère du texte en prédisant les tokens suivants probables à partir du contexte. C'est le mécanisme commun aux outils que l'on appelle assistants de type ChatGPT – et la raison pour laquelle un contexte clair change ce que vous obtenez.",
+      "sections": [
+        {
+          "heading": "Que sont les tokens en IA ?",
+          "body": "Les modèles ne lisent pas toujours des mots entiers comme les humains. Le texte est découpé en tokens – des morceaux de mots ou des caractères – et le modèle parcourt cette séquence lorsqu'il prédit ce qui devrait venir ensuite."
+        },
+        {
+          "heading": "Comment un LLM génère-t-il du texte ?",
+          "body": "La génération consiste en une prédiction répétée du token suivant : à partir des tokens déjà présents, le modèle choisit une suite probable, l'ajoute à la séquence et recommence. La façon dont vous formulez la tâche – objectifs, contraintes et contexte – oriente ces prédictions."
+        },
+        {
+          "heading": "Le même modèle, des résultats différents",
+          "body": "Les utilisateurs expérimentés obtiennent souvent de meilleurs résultats du même LLM en précisant clairement le travail à accomplir et en itérant – pas en supposant que le modèle sait déjà ce qu'ils veulent dire."
+        }
+      ]
+    }
+  }
+}

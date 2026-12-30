@@ -1,0 +1,390 @@
+{
+  "lesson5": {
+    "meta": {
+      "badge": "Leçon {number}",
+      "title": "Les réseaux neuronaux",
+      "shortTitle": "Au cœur de la machine qui apprend",
+      "mystery": "Comment un ensemble d'unités simples peut-il apprendre quelque chose d'aussi compliqué que reconnaître un visage ?"
+    },
+    "shared": {
+      "continue": "Continuer →",
+      "chooseOne": "Choisissez une option",
+      "separated": "Séparés",
+      "notSeparated": "Non séparés",
+      "cat": "Chat",
+      "dog": "Chien"
+    },
+    "shell": {
+      "eyebrow": "Le réseau",
+      "wordmark": "Les réseaux neuronaux"
+    },
+    "arrive": {
+      "plaque": "Les réseaux neuronaux",
+      "title": "Qu'est-ce qu'un réseau neuronal ?",
+      "body1": "Un réseau neuronal est composé de nombreuses unités de calcul simples reliées entre elles. Chaque unité reçoit des informations, effectue un petit calcul et transmet le résultat à d'autres unités.",
+      "body2": "En reliant un grand nombre de ces unités, un réseau peut apprendre à reconnaître des motifs dans des images, des sons ou du langage.",
+      "image": "IMAGE",
+      "cat": "CHAT",
+      "visualAria": "Une image traverse des couches d'unités et devient Chat",
+      "support": "L'idée s'inspire de la façon dont les neurones du cerveau se connectent et échangent des informations. Mais un réseau neuronal est un modèle mathématique, pas un cerveau miniature.",
+      "cta": "Regardons à l'intérieur."
+    },
+    "opening": {
+      "plaque": "À l'intérieur de la machine",
+      "title": "Qu'est-ce qui change quand l'IA apprend ?",
+      "body1": "Un réseau neuronal apprend en ajustant les connexions entre ses unités.",
+      "body2": "Chaque connexion possède un nombre qui contrôle son degré d'influence sur le résultat. Quand le réseau se trompe, il ajuste un peu ces nombres. Après avoir vu de nombreux exemples, il devient meilleur dans sa tâche.",
+      "tryChanging": "Essayez d'en modifier un",
+      "tinyExample": "Un exemple minuscule",
+      "input": "Entrée",
+      "prediction": "Prédiction",
+      "ask": "Le réseau a prédit chien, mais la réponse était chat. Que devrait-il faire ensuite ?",
+      "askAria": "Le réseau a prédit chien, mais la réponse était chat. Que devrait-il faire ensuite ?",
+      "choices": {
+        "same": "Garder les nombres tels quels",
+        "adjust": "Ajuster certains des poids",
+        "rule": "Ajouter une nouvelle règle"
+      },
+      "exactly": "Exactement. Le réseau ajuste ses poids pour que, la prochaine fois, cet exemple produise plus probablement la bonne réponse.",
+      "nudgeHint": "Augmentez ou diminuez légèrement le nombre d'une connexion et regardez la prédiction changer.",
+      "up": "Augmenter la connexion {n}",
+      "down": "Diminuer la connexion {n}",
+      "nameIt": "Ces nombres sont appelés des poids.",
+      "scale": "Un vrai réseau neuronal peut en avoir des milliers, des millions, voire des milliards.",
+      "nextAsk": "Alors, que peut réellement faire l'une de ces unités ?",
+      "cta": "Continuer →",
+      "tryAgain": "Pas tout à fait — réfléchissez à ce qui doit changer pour que le prochain essai soit meilleur.",
+      "diagramAria": "Deux entrées reliées à une prédiction, chaque connexion affichant un nombre"
+    },
+    "prediction": {
+      "plaque": "Prédiction",
+      "title": "Si vous vouliez qu'une machine dise si une photo contient un chat, comment la construiriez-vous ?",
+      "aria": "Comment construiriez-vous un détecteur de chats",
+      "choices": {
+        "rules": "Écrire une règle pour chaque chat possible",
+        "memorize": "Stocker toutes les photos de chats et comparer",
+        "detectors": "Construire beaucoup de minuscules détecteurs et les relier",
+        "giant-rule": "Donner à la machine une seule règle géante"
+      },
+      "cta": "Continuer →"
+    },
+    "impossibleSplit": {
+      "plaque": "Une unité",
+      "titleA": "Une unité. Une ligne droite.",
+      "subheadA": "Les photos deviennent quelques mesures — comme le côté pointu des oreilles et la longueur du museau. Une seule unité utilise ces nombres pour tracer une ligne droite et décider : chat d'un côté, chien de l'autre.",
+      "feedbackA": "C'est fait. Une seule ligne a suffi.",
+      "solvedNote": "Une unité peut résoudre cette version simple du problème — en traçant une ligne droite.",
+      "notYetNote": "Pas encore — faites pivoter ou déplacez la ligne pour que les chats et les chiens se retrouvent de part et d'autre.",
+      "footerHint": "Une unité peut résoudre cette version simple du problème en traçant une ligne droite.",
+      "check": "Vérifier ma réponse →",
+      "yourTurn": "À vous",
+      "turnAsk": "Pouvez-vous tracer une ligne qui sépare les chats des chiens ?",
+      "tip": "Astuce : faites pivoter la ligne jusqu'à ce qu'elle passe entre les deux groupes, puis déplacez-la si nécessaire.",
+      "photo": "Photo",
+      "findFeatures": "Trouver des caractéristiques",
+      "twoNumbers": "Deux nombres",
+      "ear": "Pointes des oreilles",
+      "snout": "Longueur du museau",
+      "axisEar": "Pointes des oreilles",
+      "axisSnout": "Longueur du museau",
+      "high": "Élevé",
+      "low": "Faible",
+      "short": "Court",
+      "long": "Long",
+      "rotateMinus": "Pivoter −",
+      "rotatePlus": "Pivoter +",
+      "shiftLeft": "Déplacer −",
+      "shiftRight": "Déplacer +",
+      "titleB": "Une unité. Une ligne droite.",
+      "bodyB1": "Mais les motifs du monde réel sont rarement aussi simples.",
+      "bodyB2": "Une seule unité ne peut tracer qu'une frontière droite. Si les données ne peuvent pas être séparées par une seule ligne, une unité ne suffit pas.",
+      "hardSideAsk": "Essayez ce motif. Une seule ligne droite peut-elle séparer les deux groupes ?",
+      "frustration": "Aucune ligne n'y parvient. Essayez aussi longtemps que vous voulez — celui-ci ne peut vraiment pas être coupé en deux d'un seul trait droit.",
+      "reveal1": "Ce n'est pas vous qui avez manqué quelque chose. C'est la limite d'une seule unité. Une unité trace une ligne droite, et certains motifs ne se séparent tout simplement pas ainsi.",
+      "titleC": "Ajoutez une deuxième unité",
+      "bodyC1": "Une unité ne peut tracer qu'une seule frontière simple. Mais certains motifs sont trop complexes pour une frontière unique.",
+      "bodyC2": "Dans un réseau neuronal, on résout cela en reliant plusieurs unités. Chaque unité effectue son propre calcul simple et, ensemble, elles peuvent représenter des motifs plus complexes.",
+      "plaqueC": "D'une à plusieurs",
+      "sideCTitle": "D'une unité à plusieurs",
+      "sideCBody1": "En termes techniques, ces unités sont souvent appelées nœuds ou neurones artificiels. Lorsqu'ils conçoivent un réseau neuronal, les ingénieurs choisissent combien d'unités utiliser et comment les relier.",
+      "sideCBody2": "Plus d'unités offrent au réseau davantage de façons de représenter des motifs — même si le simple fait d'en ajouter ne rend pas automatiquement un réseau meilleur.",
+      "sideCFinal": "Une unité est simple. Reliées, les unités peuvent faire bien plus.",
+      "twoLineTip": "Ajustez les deux lignes jusqu'à ce que chaque chat et chaque chien se trouve du bon côté de la frontière combinée.",
+      "cta": "Alors, qu'est-ce qu'une unité, exactement ?",
+      "statusAria": "État de la séparation",
+      "lineAria": "Frontière de décision. Les flèches font pivoter et déplacent la ligne.",
+      "fallbackAsk": "Une ligne droite peut-elle séparer ces points ?",
+      "fallbackYes": "Oui",
+      "fallbackNo": "Non — c'est impossible →",
+      "tryAdjusting": "Essayez d'abord de faire pivoter ou de déplacer la ligne une ou deux fois.",
+      "unlockSecond": "Débloquer la deuxième unité →",
+      "tryNext": "Essayer l'ensemble plus difficile →",
+      "counts": "Chats corrects {redOk}/{redTotal} · Chiens corrects {blueOk}/{blueTotal}"
+    },
+    "oneUnit": {
+      "plaque": "Une unité",
+      "title": "Alors, qu'est-ce que l'une de ces unités ?",
+      "body1": "Une unité reçoit plusieurs entrées et les combine à l'aide de poids. Les poids déterminent l'importance de chaque entrée.",
+      "body2": "Le résultat passe ensuite par une fonction d'activation, qui détermine la force de la réponse de l'unité.",
+      "flowAria": "Les entrées passent par les poids, un résultat combiné, l'activation, puis la sortie",
+      "anatomyAria": "Une unité combine des entrées pondérées, puis applique une fonction d'activation pour produire une sortie",
+      "flow": {
+        "inputs": "Entrées",
+        "weights": "Poids",
+        "combined": "Résultat combiné",
+        "activation": "Activation",
+        "output": "Sortie"
+      },
+      "anatomySum": "Somme pondérée",
+      "anatomyAct": "Activation f(·)",
+      "anatomyOut": "Sortie",
+      "anatomyEq": "z = w₁x₁ + w₂x₂ + w₃x₃",
+      "anatomyEq2": "sortie = f(z)",
+      "buildingBlock": "C'est la brique de base d'un réseau neuronal. Une unité seule est simple, mais en relier beaucoup permet au réseau de représenter des motifs bien plus complexes.",
+      "terms": "« Unité » est le nom simple que nous utiliserons ici. Vous les verrez aussi appelées neurones ou nœuds.",
+      "beforeLabel": "Sans activation",
+      "beforeFlow": "somme pondérée uniquement → réponse linéaire",
+      "afterLabel": "Avec activation",
+      "afterFlow": "somme pondérée → f(z) → réponse non linéaire",
+      "activationCaption": "La fonction d'activation ajoute une étape non linéaire. Elle permet aux unités reliées de représenter des motifs qu'une seule ligne droite ne peut pas représenter.",
+      "cta": "Continuer →"
+    },
+    "tuneWeights": {
+      "plaque": "Force de la connexion",
+      "titleA": "Bougez une connexion",
+      "askA": "Si vous renforcez cette connexion, que devient la confiance ?",
+      "confidence": "Chat : {value} %",
+      "weightLabel": "Force de la connexion",
+      "nameIt": "Cette force que vous déplaciez a un nom : un poids. Il détermine à quel point une entrée compte pour l'unité suivante. Un réseau en est rempli.",
+      "titleB": "Réglez un petit classifieur",
+      "body1": "Un réseau neuronal fait des prédictions en combinant de nombreuses entrées, chacune dotée de son propre poids. Un poids plus élevé donne à une entrée plus d'influence sur le résultat ; un poids plus faible lui en donne moins.",
+      "body2": "Ici, nous avons donné aux entrées des noms simples comme oreilles pointues, moustaches et forme des pattes, pour que vous voyiez ce que fait chacune.",
+      "prompt": "À vous : déplacez chaque curseur pour modifier un poids. Observez la mise à jour des scores Chat et Chien sous les photos.",
+      "features": {
+        "ears": "Oreilles pointues",
+        "whiskers": "Moustaches",
+        "legs": "Forme des pattes"
+      },
+      "photoCat": "Photo de chat",
+      "photoDog": "Photo de chien",
+      "debrief": "Vous venez d'ajuster les poids à la main. Si l'augmentation du poids des oreilles pointues fait monter le score de chat, vous avez donné plus de poids à cette entrée dans la prédiction.",
+      "training": "L'entraînement fait quelque chose de similaire automatiquement : il ajuste les poids à partir d'exemples et d'erreurs, et trouve progressivement des valeurs qui rendent le réseau meilleur dans sa tâche.",
+      "clarify": "Cet exemple est simplifié. Les vrais réseaux neuronaux ne partent pas de caractéristiques étiquetées par des humains comme « moustaches ». Ils apprennent eux-mêmes des motifs utiles à partir des données.",
+      "takeaway": "Personne n'a besoin d'écrire une règle disant « cherche des moustaches ». Le réseau apprend à partir d'exemples l'importance que doivent avoir les différents motifs.",
+      "ctaNext": "Continuer →",
+      "ctaToB": "Essayer un petit classifieur →"
+    },
+    "firstReveal": {
+      "plaque": "Révélation",
+      "title": "Alors, qu'est-ce qui changeait réellement ?",
+      "body1": "Les nombres que vous venez d'ajuster sont des poids — les paramètres appris du réseau neuronal. Chaque poids contrôle l'intensité de l'influence d'une unité sur une autre.",
+      "body2": "Pendant l'entraînement, le réseau fait des prédictions sur des exemples et les compare aux bonnes réponses. Il mesure l'erreur, puis ajuste ses poids pour la réduire. Répéter ce processus sur de nombreux exemples modifie progressivement la façon dont le réseau répond.",
+      "body3": "Ce sont les nombres que vous avez vus changer à la fin de la leçon 4 — +0,02, −0,01, etc. Vous regardiez les paramètres du réseau s'ajuster pendant qu'il apprenait.",
+      "clarify": "Dans notre exemple, nous avons donné aux entrées des noms comme « oreilles pointues » et « moustaches » pour rendre le processus plus visible. Les vrais réseaux neuronaux peuvent apprendre des représentations utiles à partir des données elles-mêmes, sans dépendre d'une personne pour définir des caractéristiques comme « cherche des moustaches ».",
+      "takeaway": "Personne n'écrit une règle pour chaque motif. Le réseau apprend en ajustant ses paramètres à partir d'exemples.",
+      "cta": "Continuer →"
+    },
+    "overfit": {
+      "plaque": "Surprise",
+      "title": "Il a appris les exemples.",
+      "ask": "Mais a-t-il appris le motif ?",
+      "body1": "Le réseau a ajusté ses poids à l'aide de ces 12 exemples d'entraînement — et a réussi les 12.",
+      "body2": "Mais il y a un piège : réussir ces exemples ne dit pas si le réseau a appris le motif ou s'il a simplement trop bien appris ces exemples.",
+      "visualIntro": "Voici deux frontières de décision possibles pour les mêmes 12 exemples.",
+      "boundaryDef": "Une frontière de décision est la ligne qu'utilise le modèle pour séparer une classe d'une autre.",
+      "fitsLabel": "S'ajuste aux exemples d'entraînement",
+      "learnsLabel": "Suit le motif d'ensemble",
+      "badgePerfect": "12 / 12 corrects",
+      "badgeGeneral": "11 / 12 corrects",
+      "prompt": "Maintenant, testez les deux. Déplacez le nouvel exemple et voyez comment chaque frontière le classe.",
+      "newTag": "nouveau",
+      "newAria": "Nouvel exemple jamais vu à l'entraînement. Utilisez les flèches ou faites-le glisser sur les graphiques.",
+      "dropHint": "Déplacez le nouvel exemple sur le graphique",
+      "predDog": "Prédiction : Chien",
+      "predCat": "Prédiction : Chat",
+      "actualCat": "Réel : Chat",
+      "flagCorrect": "Correct",
+      "flagMiss": "Raté",
+      "debrief1": "La première frontière se courbe et se tord pour réussir chaque exemple d'entraînement. La seconde est plus simple : elle suit le motif d'ensemble des deux groupes.",
+      "debrief2": "La première est parfaite sur les exemples qu'elle a déjà vus. La seconde l'est moins — mais peut mieux fonctionner sur des exemples qu'elle n'a jamais vus.",
+      "takeaway": "C'est la différence entre coller aux exemples d'entraînement et apprendre un motif qui fonctionne sur de nouveaux exemples.",
+      "cta": "Continuer →"
+    },
+    "layers": {
+      "plaque": "Couches",
+      "title": "Ce que font les couches",
+      "bridge": "Les chats étaient pratiques pour une seule unité. Pour voir ce que font les couches, passons à quelque chose dont les parties sont plus claires : les chiffres écrits à la main.",
+      "layer1": "Couche 1",
+      "layer2": "Couche 2",
+      "layer3": "Couche 3",
+      "layer1Desc": "Parties simples — bords, lignes, courbes.",
+      "layer2Desc": "Angles, boucles et jonctions.",
+      "layer3Desc": "Formes de chiffres entiers.",
+      "layerOn": "Couche {n} : activée",
+      "layerOff": "Couche {n} : désactivée",
+      "togglePrompt": "Appuyez sur Couche 1, 2 ou 3 pour l'activer ou la désactiver.",
+      "stateOn": "Activée",
+      "stateOff": "Désactivée",
+      "guess": "Meilleure estimation : {digit}",
+      "guessWeak": "Meilleure estimation : incertaine",
+      "hedge": "Les premières couches ont tendance à répondre à des motifs plus simples ; les dernières peuvent les combiner en motifs plus complexes. On ne donne pas au réseau des règles comme « la couche 1 cherche des bords ». Ces motifs émergent pendant l'entraînement.",
+      "capacity": "Plus de couches donnent à un réseau davantage de façons de représenter des motifs complexes — mais plus ne veut pas automatiquement dire mieux.",
+      "cta": "Continuer →",
+      "summaryAll": "Avec les trois couches activées, des caractéristiques simples peuvent se combiner en d'autres plus complexes — les bords et les courbes peuvent aider à former des boucles, qui peuvent aider à former un 8.",
+      "summaryWeak": "Avec une couche désactivée, le motif du chiffre le plus difficile se désagrège."
+    },
+    "vocabulary": {
+      "plaque": "Vocabulaire",
+      "title": "Maintenant, les mots simples pour ce que vous avez déjà fait.",
+      "hint": "Survolez ou touchez un terme pour voir comment il est apparu plus tôt dans cette leçon.",
+      "listAria": "Termes du vocabulaire",
+      "previews": {
+        "input": "Un signal d'image qui entre dans le réseau",
+        "neuron": "Une unité qui combine plusieurs entrées en une seule sortie",
+        "weight": "Une connexion qui se renforce ou s'affaiblit",
+        "activation": "Une courbe de réponse infléchie au lieu d'une ligne droite",
+        "layer": "Des groupes d'unités empilés qui s'activent par étapes",
+        "output": "Le réseau qui aboutit à une prédiction de Chat",
+        "parameters": "De nombreux petits ajustements de poids pendant l'entraînement"
+      },
+      "terms": {
+        "input": {
+          "label": "Entrée",
+          "body": "ce qui entre dans le réseau."
+        },
+        "neuron": {
+          "label": "Neurone / unité",
+          "body": "un petit calcul mathématique qui pondère ses entrées, les additionne et infléchit le résultat."
+        },
+        "weight": {
+          "label": "Poids",
+          "body": "à quel point une entrée compte pour une unité. C'est ce que l'entraînement ajuste principalement."
+        },
+        "activation": {
+          "label": "Activation",
+          "body": "la « courbure » qu'applique chaque unité, pour que des unités reliées puissent représenter plus que des motifs linéaires."
+        },
+        "layer": {
+          "label": "Couche",
+          "body": "un groupe d'unités qui travaillent à la même étape."
+        },
+        "output": {
+          "label": "Sortie",
+          "body": "ce que produit le réseau."
+        },
+        "parameters": {
+          "label": "Paramètres",
+          "body": "toutes les valeurs ajustables apprises pendant l'entraînement (les poids, mais aussi les biais)."
+        }
+      },
+      "cta": "Continuer →"
+    },
+    "watchLearning": {
+      "plaque": "La boucle",
+      "title": "Regardez l'apprentissage se produire",
+      "loop": "Prédiction → Erreur → Ajustement → Répétition",
+      "train": "ENTRAÎNER",
+      "pause": "Pause",
+      "resume": "Reprendre",
+      "body1": "Le réseau fait une prédiction.",
+      "body2": "Son erreur fournit un signal d'apprentissage — une direction pour ajuster légèrement les poids.",
+      "body3": "L'entraînement ajuste un peu les poids.",
+      "body4": "Puis il essaie à nouveau.",
+      "punchline": "Des millions de petits ajustements, additionnés, changent ce que fait tout le réseau. Aucun ajustement isolé ne lui apprend quelque chose — l'apprentissage réside dans l'accumulation.",
+      "summary": "Après 1 000 exemples, précision {from} % → {to} %",
+      "cta": "Continuer →"
+    },
+    "scale": {
+      "plaque": "Échelle",
+      "title": "Jusqu'à quelle taille un réseau peut-il grandir ?",
+      "levels": {
+        "10": "10 unités",
+        "100": "100",
+        "10000": "10 000",
+        "1000000": "1 000 000",
+        "billion": "1 000 000 000+ paramètres"
+      },
+      "body": "Les réseaux derrière l'IA moderne contiennent d'énormes quantités de paramètres ajustables. Et lorsqu'ils deviennent assez grands, quelque chose de nouveau commence à se produire. L'échelle commence à compter — pas seulement un peu plus de précision, mais de nouveaux types de capacités.",
+      "ctaZoom": "Dézoomer →",
+      "cta": "Continuer →"
+    },
+    "history": {
+      "plaque": "Histoire",
+      "title": "Les réseaux neuronaux ne sont pas nouveaux.",
+      "beats": {
+        "1940s": "Premiers modèles mathématiques d'un neurone artificiel : une unité vue comme un petit calcul mathématique, pas comme de la biologie.",
+        "1957": "Le perceptron : une machine qui s'ajuste elle-même pour distinguer des motifs simples — le même point de départ que vous avez utilisé dans La séparation impossible.",
+        "1969": "Un résultat célèbre montre qu'un perceptron à une seule couche ne peut résoudre certains problèmes simples — exactement le genre de cas « impossible à séparer avec une seule ligne » que vous venez de rencontrer. L'intérêt et les financements s'effondrent pendant des années.",
+        "1980s": "Une méthode d'entraînement appelée rétropropagation (backpropagation) rend pratique l'entraînement de réseaux à plusieurs couches. Les problèmes qu'une seule unité ne pouvait pas aborder deviennent solubles.",
+        "2000s": "Plus de données et des ordinateurs plus rapides.",
+        "2010s": "Les réseaux profonds réalisent des avancées majeures en reconnaissance d'images, en traitement de la parole et bien plus.",
+        "2020s": "Les très grands réseaux deviennent le fondement de l'IA générative moderne."
+      },
+      "point": "L'idée de base est ancienne. Deux choses l'ont débloquée : une façon d'entraîner de nombreuses couches, et l'échelle (données et puissance de calcul) nécessaire pour les faire tourner. Pas une idée plus intelligente. Un monde prêt.",
+      "cta": "Continuer →"
+    },
+    "reflection": {
+      "plaque": "Réflexion",
+      "ask": "Avant cette leçon, qu'imaginiez-vous qu'il se passait à l'intérieur d'un réseau neuronal ?",
+      "beforePlaceholder": "Ce que vous imaginiez avant…",
+      "prompt": "Un réseau neuronal apprend…",
+      "placeholder": "en ajustant ses poids, petit à petit…",
+      "cta": "Continuer →"
+    },
+    "finalChallenge": {
+      "plaque": "Défi final",
+      "title": "Quelle est la meilleure description d'un réseau neuronal ?",
+      "aria": "Meilleure description d'un réseau neuronal",
+      "choices": {
+        "a": "Une copie numérique d'un cerveau humain.",
+        "b": "Un ensemble d'unités de calcul reliées entre elles dont les poids sont ajustés par l'entraînement.",
+        "c": "Un système qui apprend en stockant chaque exemple d'entraînement.",
+        "d": "Un ensemble d'unités où chacune, à elle seule, comprend tout un concept."
+      },
+      "explain": "Les réseaux neuronaux empruntent certains mots et une partie de leur inspiration à la biologie, mais leurs unités sont des mathématiques, pas des cellules du cerveau (ce qui élimine A). Apprendre change les poids plutôt que d'archiver des exemples — et un réseau peut même réussir parfaitement ses photos d'entraînement tout en échouant sur une nouvelle, ce que la mémorisation n'expliquerait pas (ce qui élimine C). Et aucune unité ne porte à elle seule tout un concept ; cette capacité vient de nombreuses unités reliées entre elles, comme l'a montré La séparation impossible (ce qui élimine D).",
+      "tryAgain": "Réessayez — cherchez la description qui mentionne les unités et l'entraînement.",
+      "cta": "Continuer →"
+    },
+    "closing": {
+      "takeawaysPlaque": "Points clés à retenir",
+      "takeawaysTitle": "Ce qu'il faut retenir",
+      "takeaways": {
+        "1": "Les réseaux sont des unités de calcul reliées entre elles. Ils font circuler l'information à travers des étapes connectées.",
+        "2": "Chaque unité pondère ses entrées et infléchit le résultat. Cette inflexion permet aux unités de se combiner en courbes et en formes, et pas seulement en lignes droites.",
+        "3": "Les connexions possèdent des poids ajustables, et l'entraînement les modifie. Ces poids sont les boutons de réglage de la leçon 4.",
+        "4": "Les couches construisent de la complexité. Des parties simples peuvent se combiner en parties plus riches.",
+        "5": "Apprendre un motif général, ce n'est pas mémoriser les exemples. Un réseau peut être parfait sur ses photos d'entraînement et néanmoins échouer sur du nouveau.",
+        "6": "Plus de paramètres et de couches apportent de la capacité, pas automatiquement de la compétence. L'entraînement, les données et la conception décident toujours du résultat."
+      },
+      "finalPlaque": "À l'intérieur du réseau",
+      "finalTitle": "Vous venez de regarder à l'intérieur de l'un des fondements de l'IA moderne.",
+      "finalBody1": "Mais il y a un problème.",
+      "finalBody2": "Que se passe-t-il quand le réseau atteint des millions, des milliards, voire des milliers de milliards de paramètres ? Et que se passe-t-il quand on en entraîne un sur une quantité énorme de texte ?",
+      "sequence": "Le → chat → s'est → assis → sur → le → …",
+      "nextWorld": "La profondeur",
+      "nextLabel": "Suivant : Apprentissage profond",
+      "nextHint": "Quand les réseaux neuronaux deviennent profonds — et que l'échelle change ce qu'ils peuvent faire.",
+      "home": "Retour à l'accueil →",
+      "ctaTakeaways": "Continuer →",
+      "ctaFinal": "Continuer →"
+    },
+    "seoSpine": {
+      "h1": "Qu'est-ce qu'un réseau neuronal ?",
+      "lead": "Un réseau neuronal est un ensemble d'unités de calcul reliées entre elles dont les paramètres ajustables — les poids — transforment les entrées en sorties utiles. C'est l'idée centrale qui explique comment les réseaux neuronaux apprennent.",
+      "sections": [
+        {
+          "heading": "Que sont les poids d'un réseau neuronal ?",
+          "body": "Les poids contrôlent l'intensité de l'influence d'une unité sur une autre. Pendant l'apprentissage, le réseau renforce certaines connexions et en affaiblit d'autres pour que les signaux qui le traversent produisent de meilleures prédictions."
+        },
+        {
+          "heading": "À quoi servent les couches ?",
+          "body": "Les couches empilent des unités simples. Les premières peuvent répondre à des motifs plus simples ; les combinaisons plus profondes aident le réseau à reconnaître des formes et des relations plus complexes qu'une seule unité n'en est capable."
+        },
+        {
+          "heading": "Comment les réseaux neuronaux reconnaissent des motifs",
+          "body": "La reconnaissance de motifs émerge de nombreux ajustements conjoints de connexions pondérées — pas d'une règle écrite à la main pour chaque cas. On peut suivre l'idée sans faire de calcul différentiel ; la leçon interactive montre ces ajustements en action."
+        }
+      ]
+    }
+  }
+}

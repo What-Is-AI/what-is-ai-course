@@ -1,33 +1,43 @@
 import enCore from "../../messages/en.json";
 import esCore from "../../messages/es.json";
 import ltCore from "../../messages/lt.json";
+import frCore from "../../messages/fr.json";
 import enWorkingWithLlms from "../../messages/working-with-llms/en.json";
 import esWorkingWithLlms from "../../messages/working-with-llms/es.json";
 import ltWorkingWithLlms from "../../messages/working-with-llms/lt.json";
+import frWorkingWithLlms from "../../messages/working-with-llms/fr.json";
 import enDelegateRealWork from "../../messages/delegate-real-work/en.json";
 import esDelegateRealWork from "../../messages/delegate-real-work/es.json";
 import ltDelegateRealWork from "../../messages/delegate-real-work/lt.json";
+import frDelegateRealWork from "../../messages/delegate-real-work/fr.json";
 import enPractical1 from "../../messages/practical-1/en.json";
 import esPractical1 from "../../messages/practical-1/es.json";
 import ltPractical1 from "../../messages/practical-1/lt.json";
+import frPractical1 from "../../messages/practical-1/fr.json";
 import enLesson5 from "../../messages/lesson5/en.json";
 import esLesson5 from "../../messages/lesson5/es.json";
 import ltLesson5 from "../../messages/lesson5/lt.json";
+import frLesson5 from "../../messages/lesson5/fr.json";
 import enLesson6 from "../../messages/lesson6/en.json";
 import esLesson6 from "../../messages/lesson6/es.json";
 import ltLesson6 from "../../messages/lesson6/lt.json";
+import frLesson6 from "../../messages/lesson6/fr.json";
 import enLesson7 from "../../messages/lesson7/en.json";
 import esLesson7 from "../../messages/lesson7/es.json";
 import ltLesson7 from "../../messages/lesson7/lt.json";
+import frLesson7 from "../../messages/lesson7/fr.json";
 import enLesson8 from "../../messages/lesson8/en.json";
 import esLesson8 from "../../messages/lesson8/es.json";
 import ltLesson8 from "../../messages/lesson8/lt.json";
+import frLesson8 from "../../messages/lesson8/fr.json";
 import enLesson9 from "../../messages/lesson9/en.json";
 import esLesson9 from "../../messages/lesson9/es.json";
 import ltLesson9 from "../../messages/lesson9/lt.json";
+import frLesson9 from "../../messages/lesson9/fr.json";
 import enWhenItGoesLooking from "../../messages/when-it-goes-looking/en.json";
 import esWhenItGoesLooking from "../../messages/when-it-goes-looking/es.json";
 import ltWhenItGoesLooking from "../../messages/when-it-goes-looking/lt.json";
+import frWhenItGoesLooking from "../../messages/when-it-goes-looking/fr.json";
 import { DEFAULT_LOCALE, type Locale } from "@/i18n/config";
 
 // Message trees include nested objects and arrays (challenge options, hops, …).
@@ -78,6 +88,18 @@ const MESSAGES: Record<Locale, Dict> = {
     asDict(ltLesson8),
     asDict(ltLesson9),
     asDict(ltWhenItGoesLooking),
+  ),
+  fr: mergeMessages(
+    asDict(frCore),
+    asDict(frWorkingWithLlms),
+    asDict(frDelegateRealWork),
+    asDict(frPractical1),
+    asDict(frLesson5),
+    asDict(frLesson6),
+    asDict(frLesson7),
+    asDict(frLesson8),
+    asDict(frLesson9),
+    asDict(frWhenItGoesLooking),
   ),
 };
 

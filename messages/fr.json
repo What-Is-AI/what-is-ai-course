@@ -1,0 +1,2056 @@
+{
+  "common": {
+    "continue": "Continuer →",
+    "language": "Langue",
+    "enShort": "EN",
+    "esShort": "ES",
+    "ltShort": "LT",
+    "stepOf": "Étape {step} sur {total}",
+    "progressAria": "Progression de la leçon : étape {step} sur {total}",
+    "stepsNavAria": "Étapes de la leçon : {step} sur {total}",
+    "prevStep": "Étape précédente",
+    "nextStep": "Étape suivante",
+    "copyright": "© {year} Pro Technologies, MB",
+    "footerCreatedBy": "Créé par",
+    "footerSupportedBy": "Avec les contributions de",
+    "footerCodeLicense": "Code : AGPL-3.0",
+    "footerLessonsLicense": "Leçons : CC BY-NC-SA 4.0",
+    "footerSource": "Source",
+    "footerWarrantyNote": "fourni sans garantie",
+    "breadcrumbAria": "Fil d’Ariane",
+    "lessonOverviewAria": "Aperçu de la leçon"
+  },
+  "nav": {
+    "brand": "Qu’est-ce que l’IA ?",
+    "lessons": "Leçons",
+    "practiceSection": "Pratique",
+    "close": "Fermer",
+    "closeMenuAria": "Fermer le menu",
+    "expand": "Déplier le menu",
+    "collapse": "Replier le menu",
+    "about": "À propos",
+    "aboutShort": "À",
+    "home": "Accueil",
+    "collapsed": {
+      "practice1": "P1",
+      "practice2": "P2",
+      "practice3": "P3",
+      "workshop": "W",
+      "placeholder": "P"
+    },
+    "feedback": {
+      "trigger": "Commentaires et demandes",
+      "kicker": "Privé · anonyme",
+      "title": "Commentaires et demandes",
+      "titleShort": "Commentaires",
+      "closeAria": "Fermer",
+      "thanks": "Merci — c’est bien reçu.",
+      "note": "Aucun e-mail n’est envoyé. Votre message est enregistré de façon anonyme pour que nous puissions le consulter plus tard.",
+      "close": "Fermer",
+      "type": "Type",
+      "kindFeedback": "Commentaire",
+      "kindRequest": "Demande",
+      "messageLabel": "Votre message",
+      "placeholderFeedback": "Qu’est-ce qui a fonctionné, qu’est-ce qui vous a confus, ou qu’est-ce qui vous a semblé bizarre ?",
+      "placeholderRequest": "Qu’aimeriez-vous que nous ajoutions ou expliquions ?",
+      "cancel": "Annuler",
+      "send": "Envoyer",
+      "sending": "Envoi…",
+      "sendFailed": "Impossible d’envoyer votre message. Réessayez dans un instant.",
+      "unavailable": "Les commentaires ne sont pas disponibles pour le moment.",
+      "cooldown": "Veuillez patienter un instant avant d’envoyer un autre message.",
+      "tooShort": "Veuillez saisir au moins {min} caractères."
+    },
+    "cookies": "Cookies"
+  },
+  "consent": {
+    "ga": {
+      "title": "Cookies d’analyse",
+      "body": "Nous utilisons Google Analytics pour comprendre comment le cours est utilisé. Vous pouvez modifier ce choix à tout moment via « Cookies » dans le menu.",
+      "accept": "Accepter",
+      "reject": "Refuser"
+    }
+  },
+  "about": {
+    "eyebrow": "À propos",
+    "title": "Qu’est-ce que l’IA ?",
+    "lead": "Comprendre l’IA en l’expérimentant, pas seulement en lisant à son sujet.",
+    "intro": "Nous avons développé <strong>Qu’est-ce que l’IA</strong> pour les personnes curieuses qui veulent comprendre ce qui se passe réellement derrière l’IA qu’elles utilisent au quotidien.",
+    "who": {
+      "title": "Qui est derrière ce projet",
+      "before": "Créé par",
+      "mid": ", avec les contributions de",
+      "after": ".",
+      "proAi": "Pro AI Assistant",
+      "malagaAi": "Malaga AI"
+    },
+    "how": {
+      "title": "Comment nous enseignons",
+      "start": {
+        "title": "Nous partons de ce que vous pensez déjà, pas de la réponse finale",
+        "body": "Si nous vous donnons directement l’explication, il est facile d’acquiescer et de croire avoir compris – jusqu’au moment où vous essayez de l’appliquer. Nous préférons donc commencer par vous demander ce que vous pensez qu’il va se passer, et vous laisser le découvrir par vous-même. Parfois, vous aurez raison, mais les moments où vous vous trompez complètement sont généralement ceux où l’on apprend vraiment. L’IA regorge de choses qui semblent évidentes jusqu’à ce qu’on les teste. Aussi, dès que possible, nous vous laissons jouer avec le système avant d’expliquer pourquoi il se comporte ainsi. Faites une prédiction, cassez le système, observez ce qui se passe, puis nous vous expliquerons les mécanismes à l’œuvre."
+      },
+      "using": {
+        "title": "Utiliser l’IA n’est pas la même chose que la comprendre",
+        "body": "Vous pouvez utiliser un grand modèle de langage tous les jours et garder des idées étonnamment fausses sur ce qui se passe sous le capot, comme vous tapotez des dizaines de fois par heure sur un écran de verre sans savoir comment les capteurs capacitifs lisent la charge électrique du bout de vos doigts. Mais si vous êtes ici pour vraiment comprendre l’IA, il faudra bien, à un moment, regarder sous la surface. Cela implique aussi de reconnaître que l’IA n’a pas commencé avec ChatGPT. Les LLM modernes sont fascinants, mais ils ne sont qu’un chapitre d’une histoire bien plus vaste, qui englobe le raisonnement symbolique, les systèmes experts, les réseaux de neurones, l’apprentissage par renforcement et quelques célèbres impasses. Nous étudierons les outils que vous utilisez aujourd’hui, mais aussi ce qui les a précédés, pourquoi les premières approches ont échoué et ce que tout le monde a raté en chemin."
+      },
+      "patterns": {
+        "title": "Nous ne voulons pas que vous mémorisiez des concepts – nous voulons que vous remarquiez des schémas",
+        "body1": "Notre objectif n’est pas de vous aider à réussir un examen, mais de changer votre regard sur la technologie. Une fois ces leçons parcourues, vous commencerez à voir les schémas communs aux moteurs de recommandation, aux modèles de vision, aux IA jouant aux échecs et aux agents autonomes. Ils ont tous des histoires et des modes de défaillance différents, mais, soudain, ils prennent un sens intuitif ensemble.",
+        "body2": "Pas besoin d’apprendre le calcul différentiel, de mémoriser des équations complexes ou de vous appeler « ingénieur de prompts » pour tirer quelque chose de tout cela. Il vous suffit d’assez de curiosité pour regarder un système et demander : « Attendez, c’est vraiment comme ça que ça marche ? » C’est là que nous commençons."
+      }
+    },
+    "meta": {
+      "title": "À propos · Qu’est-ce que l’IA ?",
+      "description": "Comprendre l’IA en l’expérimentant, pas seulement en lisant à son sujet."
+    },
+    "music": {
+      "title": "Musique de la leçon 7",
+      "body": "Les courts extraits audio de la leçon 7 (Des caractéristiques aux représentations) ne sont pas couverts par la licence CC BY-NC-SA 4.0 des leçons. Ce sont des œuvres de Kevin MacLeod (incompetech.com), utilisées sous licence Creative Commons Attribution 3.0.",
+      "artistLine": "Musique de Kevin MacLeod (incompetech.com).",
+      "licenseLabel": "Licence :"
+    }
+  },
+  "home": {
+    "tagline": "Une enquête interactive – pas un manuel. Une série de mystères, une idée reçue à la fois.",
+    "startCta": "Commencer par la leçon {number}"
+  },
+  "lesson1": {
+    "meta": {
+      "badge": "Leçon {number}",
+      "title": "Qu’est-ce qui est de l’IA ?",
+      "shortTitle": "Qu’est-ce qui est de l’IA ?",
+      "mystery": "ChatGPT, c’est toute l’histoire – ou juste un chapitre ?"
+    },
+    "shared": {
+      "continue": "Continuer →",
+      "chooseOne": "Choisissez une option",
+      "empty": "—",
+      "buckets": {
+        "definitely": "Certainement de l’IA",
+        "could": "Peut-être de l’IA",
+        "probably-not": "Probablement pas de l’IA"
+      },
+      "domains": {
+        "language": "Langage",
+        "vision": "Vision",
+        "audio": "Audio",
+        "planning": "Planification",
+        "ranking": "Classement",
+        "multiple": "Multiple",
+        "none": "Pas de l’IA"
+      },
+      "origins": {
+        "learned": "Appris",
+        "specified": "Spécifié",
+        "both": "Les deux",
+        "depends": "Cela dépend"
+      },
+      "domainBlurbs": {
+        "language": "Texte, parole, traduction, chat.",
+        "vision": "Images, visages, scènes, vidéo.",
+        "audio": "Son, parole, musique – ce que vous entendez et la façon dont c’est traité.",
+        "planning": "Explorer à l’avance les actions possibles.",
+        "ranking": "Ordonner des options – quoi montrer ensuite.",
+        "multiple": "Plusieurs problèmes intégrés dans un même système.",
+        "none": "C’est du vrai calcul – mais de l’arithmétique, pas de la recherche ni du calcul d’itinéraire – donc il n’y a aucun domaine à nommer."
+      },
+      "originBlurbs": {
+        "learned": "Le comportement provient d’exemples ou de données.",
+        "specified": "Le comportement provient de règles ou d’une recherche écrites par quelqu’un.",
+        "both": "Une partie apprise, une partie spécifiée – dans le même objet.",
+        "depends": "Le nom du produit ne suffit pas – l’époque et la mise en œuvre comptent."
+      },
+      "status": {
+        "aligned": {
+          "visible": "Aligné",
+          "sr": ", correct"
+        },
+        "rethink": {
+          "visible": "À revoir",
+          "sr": ", mérite un second coup d’œil"
+        },
+        "skipped": {
+          "visible": "Passé",
+          "sr": ", vous n’avez pas répondu à celui-ci"
+        },
+        "rightPlace": {
+          "visible": "Au bon endroit",
+          "sr": ", correct"
+        }
+      },
+      "scenarioKinds": {
+        "learned": "Appris",
+        "specified": "Spécifié (recherche)",
+        "hybrid": "Les deux"
+      }
+    },
+    "shell": {
+      "stepOf": "Étape {step} sur {total}",
+      "progressAria": "Progression de la leçon : étape {step} sur {total}",
+      "stepsNavAria": "Étapes de la leçon : {step} sur {total}",
+      "prevStep": "Étape précédente",
+      "nextStep": "Étape suivante"
+    },
+    "hook": {
+      "ask": {
+        "title": "Vous utilisez déjà de l’IA tous les jours. En êtes-vous sûr ?",
+        "subhead": "Avant de commencer – qu’est-ce qui est de l’IA ?",
+        "cta": "Découvrons-le →"
+      },
+      "sort": {
+        "eyebrow": "Manche 1 · Triez à l’instinct",
+        "title": "Qu’est-ce qui est de l’IA ?",
+        "subhead": "Ne réfléchissez pas trop.",
+        "prompt": "Où le placer ?",
+        "hint": "Suivez votre premier réflexe. Il n’y a pas de bonne réponse.",
+        "outputLabel": "Sa place",
+        "outputNote": "Se remplit au fur et à mesure.",
+        "waiting": "En attente…",
+        "completeTitle": "Collection terminée.",
+        "completeSub": "Découvrez ce que vos choix révèlent.",
+        "cta": "Voir les résultats →",
+        "objectOf": "Objet {index} sur {total} : {label}",
+        "sortedInto": "{label} rejoint « {bucket} ».",
+        "sortAria": "Classer {label} dans « {bucket} »",
+        "binAria": "{bucket}, {count} classés"
+      }
+    },
+    "reveal": {
+      "locked": {
+        "plaque": "Résultats verrouillés",
+        "title": "Triez d’abord pour voir vos résultats.",
+        "body1": "Cette étape compare les choix que vous avez faits à l’instinct dans l’activité de tri. Terminez d’abord cette étape pour débloquer votre bilan.",
+        "body2": "Vous pouvez revenir en arrière pour trier, ou continuer sans résultats.",
+        "back": "Revenir au tri",
+        "skip": "Continuer sans résultats →"
+      },
+      "plaque": "Idée clé",
+      "title": "Deux questions. Pas un seul verdict.",
+      "lede": "Au lieu de demander « Est-ce de l’IA ? », regardez deux choses :",
+      "domain": {
+        "title": "01 · Domaine",
+        "name": "Domaine",
+        "question": "De quel type de problème s’agit-il ?",
+        "sub": "S’agit-il d’un problème d’IA ? Et si oui, de quel type ?",
+        "body": "Pour déterminer le Domaine, demandez-vous : cette tâche implique-t-elle de reconnaître, d’interpréter, de classer ou d’explorer des possibilités – sans une seule réponse mécaniquement « correcte » ? Si oui, c’est un problème d’IA (Langage, Vision, Audio, Planification ou Classement), quelle que soit la façon dont c’est construit. Si la tâche est un calcul direct et exact, avec une seule bonne réponse garantie et sans interprétation – arithmétique, redimensionnement d’image, compression de fichier, décodage de code-barres –, c’est du calcul classique, pas de l’IA, aussi compliquées que soient les mathématiques.",
+        "openAria": "Ouvrir Domaine en note adhésive",
+        "bringToFrontAria": "Mettre la note Domaine au premier plan"
+      },
+      "origin": {
+        "title": "02 · Origine",
+        "name": "Origine",
+        "question": "D’où vient le comportement ?",
+        "sub": "Appris, spécifié ou une combinaison ?",
+        "openAria": "Ouvrir Origine en note adhésive",
+        "bringToFrontAria": "Mettre la note Origine au premier plan"
+      },
+      "insightLabel": "Vue d’ensemble",
+      "insightBody": "<strong>Les LLM</strong> sont un chapitre – pas tout le domaine.",
+      "instinctLabel": "Où votre instinct vous a mené",
+      "instinctBody": "Pas de score ici – la manche 1 ne fait que capter votre intuition, et il n’y a pas de bonne ou de mauvaise intuition. Dans la manche 2, vous appliquerez la règle et verrez ce qu’elle donne.",
+      "reviewTitle": "Examinez vos résultats",
+      "reviewSub": "Touchez un objet pour voir son Domaine et son Origine, puis comparez-les avec l’endroit où votre instinct l’avait d’abord placé.",
+      "detailLabel": "Détail",
+      "selectObject": "Sélectionner un objet",
+      "emptyDetail": "Choisissez un objet dans la liste pour voir son Domaine, son Origine et ce que votre instinct avait répondu.",
+      "youSaid": "Vous avez dit",
+      "closeNoteAria": "Fermer la note {title}",
+      "vanishing": {
+        "eyebrow": "Pourquoi les choses ennuyeuses sont aussi de l’IA",
+        "wordmark": "Le tour de disparition",
+        "p1": "Remarquez quelque chose d’étrange : les filtres anti-spam, le GPS et l’autocomplétion comptent comme de l’IA – pourtant aucun d’eux ne <em>donne l’impression</em> d’être de l’IA.",
+        "p2": "Cela porte un nom. Dès qu’une machine fait quelque chose de façon fiable, on arrête d’appeler ça de l’IA et on se met à dire « du simple logiciel ». L’étiquette se déplace toujours vers ce qui n’est pas encore résolu.",
+        "p3": "Le domaine paraît donc plus petit qu’il ne l’est. Une grande partie de l’IA est déjà cachée dans des outils que vous utilisez sans y penser. C’est pourquoi « est-ce de l’IA ? » est plus difficile à répondre qu’il n’y paraît – et pourquoi la réponse est souvent « ça dépend »."
+      },
+      "cta": "Essayez la règle sur de nouveaux objets →"
+    },
+    "round2": {
+      "eyebrow": "Manche 2 · Triez selon la règle",
+      "title": "Vous avez maintenant la règle.",
+      "ledeDomain": "<strong>Domaine</strong> : est-ce un problème d’IA et, si oui, de quel type ?",
+      "ledeOrigin": "<strong>Origine</strong> : d’où vient le comportement ?",
+      "domainLegend": "Domaine – est-ce un problème d’IA, et de quel type ?",
+      "originLegend": "Origine – d’où cela vient",
+      "domainGroupAria": "Domaine",
+      "originGroupAria": "Origine",
+      "nextCue": "Suivant",
+      "pickDomain": "Choisissez un Domaine",
+      "pickOrigin": "Choisissez une Origine",
+      "check": "Vérifier ma réponse →",
+      "nextObject": "Objet suivant →",
+      "seeScore": "Voir votre score →",
+      "objectOf": "Objet {index} sur {total} : {label}",
+      "whatIsAria": "Qu’est-ce que {label} ?",
+      "matchedSr": ", correspond",
+      "missedSr": ", ne correspond pas à votre choix",
+      "announce": "{label}. Domaine correct : {domain}{domainDiff}. Origine correcte : {origin}{originDiff}. {note}",
+      "differentChoice": " (différent de votre choix)",
+      "score": {
+        "plaque": "Transfert",
+        "title": "Résultat : {score} sur {total} bonnes réponses.",
+        "sub": "La manche 1 a montré ce que vous pensiez. La manche 2 montre si la règle a été retenue.",
+        "correctAnswer": " – bonne réponse : {domain} · {origin}",
+        "cta": "Continuer →"
+      }
+    },
+    "depends": {
+      "plaque": "Cela dépend… de quoi ?",
+      "intro": {
+        "title": "Pourquoi la réponse est souvent « ça dépend »",
+        "body": "Nous avons dit plus tôt qu’une chose peut être considérée comme de l’IA ou non selon l’époque. Voici une raison majeure : certains outils sont conçus d’une façon aujourd’hui et l’étaient autrement il y a quelques années. Même fonction – mais le contenu a changé. Regardons.",
+        "cta": "Montrez-moi →"
+      },
+      "toggle": {
+        "objectOf": "Objet {index} sur {total}",
+        "sub": "Faites glisser le curseur entre les deux époques. Regardez l’Origine basculer – le Domaine, lui, ne bouge pas.",
+        "domainBadge": "Domaine · {domain}",
+        "originBadge": "Origine · {origin}",
+        "stays": "Reste",
+        "flips": "Bascule",
+        "then": "Avant",
+        "now": "Maintenant",
+        "sliderAria": "Époque : avant ou maintenant",
+        "eraKicker": "{era} · Origine {origin}",
+        "next": "Suivant →",
+        "seePoint": "Voir la conclusion →",
+        "announceChange": "Domaine : {domain}, inchangé. Origine : maintenant {origin}.",
+        "announceObject": "Objet {index} sur {total} : {label}. Domaine : {domain}, inchangé. Origine : maintenant {origin}."
+      },
+      "point": {
+        "title": "Vous savez maintenant de quoi dépend « ça dépend ».",
+        "p1": "Le <strong>Domaine n’a jamais bougé</strong> – le problème est le même à toutes les époques.",
+        "p2": "L’<strong>Origine a basculé</strong> – le comportement est passé de règles écrites à un apprentissage à partir de données.",
+        "p3": "Ainsi, « ça dépend » a un sens précis : le nom du produit ne suffit pas. Il faut savoir <em>quand</em> il a été conçu et <em>comment</em>.",
+        "cta": "Continuer →"
+      }
+    },
+    "timeline": {
+      "plaque": "Chronologie",
+      "title": "Qu’est-ce qui est venu en premier ?",
+      "sub": "Classez les étapes de la plus ancienne à la plus récente – cliquez, touchez, faites glisser ou utilisez le clavier. Touchez à nouveau ou appuyez sur Entrée pour remettre un élément dans la liste.",
+      "yourOrder": "Votre ordre",
+      "oldest": "Le plus ancien",
+      "newest": "Le plus récent",
+      "pool": "Étapes à placer",
+      "correctOrder": "Ordre correct",
+      "emptySlot": "Emplacement vide",
+      "tapToReturn": "Touchez pour remettre · faites glisser pour réordonner",
+      "allPlaced": "Tout est placé. Touchez un élément à gauche pour le remettre, ou faites-le glisser ici.",
+      "clickOrDrag": "Cliquez pour placer le suivant – ou faites-le glisser sur un emplacement.",
+      "eitherOrder": "dans n’importe quel ordre",
+      "check": "Vérifier l’ordre →",
+      "score": "{count} sur {total} au bon endroit.",
+      "scoreHint": "La plupart des gens trouvent cela plus difficile que prévu – le véritable ordre n’est pas celui que les actualités récentes pourraient suggérer.",
+      "punchline": "L’apprentissage n’est pas la nouveauté. Les machines apprenaient déjà en 1959. Ce qui a changé récemment, c’est l’échelle – la quantité de données, la puissance de calcul, et une conception capable d’exploiter enfin les deux.",
+      "tieNote": "Les deux ont été publiés la même année – un programme qui raisonnait par recherche (GPS) et un programme qui apprenait par l’expérience (le jeu de dames de Samuel). Le raisonnement et l’apprentissage ont grandi côte à côte dans les premières années de l’IA, et non à des décennies d’écart.",
+      "sourcesEyebrow": "Facultatif",
+      "sourcesTitle": "Pour aller plus loin",
+      "placedAnnounce": "{label} : position {position}. Appuyez sur Entrée pour le remettre, ou faites-le glisser pour réordonner.",
+      "returnedAnnounce": "{label} : de retour dans les étapes à placer.",
+      "placeAria": "Placer {label}. Cliquez ou faites-le glisser sur la chronologie.",
+      "placedAria": "{label}, position {position}, touchez ou appuyez sur Entrée pour le remettre, ou faites-le glisser pour réordonner",
+      "slotAria": "{label}, position {position}. {feedback}",
+      "positionAria": "{label}, position {position}",
+      "emptySlotAria": "Emplacement vide, position {position}",
+      "rightPlace": "Au bon endroit.",
+      "offBy": "Position choisie : {placed} ; position correcte : {belongs} – décalage de {offBy}.",
+      "lineAnnounce": "{label}, position {position} : {feedback}",
+      "scoreAnnounce": "{count} sur {total} au bon endroit. {lines}",
+      "ordinal": "{n, selectordinal, one {#er} two {#e} few {#e} other {#e}}",
+      "ordinalRange": "{from}–{to}"
+    },
+    "cases": {
+      "plaque": "Étude de cas · {index}/{total}",
+      "title": "Comment ça marche ?",
+      "progressAnnounce": "Étude de cas {index} sur {total} : {prompt}",
+      "youChose": "Vous avez choisi : {choice}.",
+      "correct": "C’est correct.",
+      "incorrect": "La bonne réponse est : {correct}.",
+      "next": "Suivant →",
+      "seePattern": "Voir le schéma →",
+      "finish": {
+        "plaque": "Un schéma se dessine",
+        "title": "Certains apprennent. D’autres cherchent. Certains font les deux.",
+        "sub": "Voilà la carte. La leçon 2 pose la question plus difficile : pourquoi ne pourrions-nous pas simplement écrire les règles ?"
+      },
+      "labels": {
+        "faceid": "Face ID",
+        "spam": "Filtre anti-spam",
+        "spotify": "Recommandations Spotify",
+        "chess": "Moteur d’échecs classique",
+        "gps": "Navigation GPS",
+        "siri": "Siri"
+      }
+    },
+    "consolidation": {
+      "plaque": "La règle, en un seul endroit",
+      "title": "Deux questions à se poser sur n’importe quoi.",
+      "p1": "Vous avez commencé par trier à l’instinct. Vous disposez maintenant d’une règle qui fonctionne sur des objets que vous n’avez jamais vus :",
+      "p2": "<strong>1. Domaine – est-ce un problème d’IA et, si oui, de quel type ?</strong> Langage, Vision, Audio, Planification, Classement, Multiple – ou Pas de l’IA quand il s’agit de calcul classique.",
+      "p3": "<strong>2. Origine – d’où vient le comportement ?</strong> Appris à partir de données, Spécifié par des règles écrites ou une recherche, Les deux, ou Cela dépend de l’époque.",
+      "p4": "Deux choses à retenir : <strong>l’IA est plus vaste que les chatbots</strong> – la recherche, la planification et le classement sont aussi de l’IA. Et <strong>appris ne veut pas dire nouveau</strong> – les machines apprennent depuis les années 1950 ; ce qui a changé, c’est l’échelle.",
+      "cta": "Une dernière chose →"
+    },
+    "reflection": {
+      "plaque": "Livre des visiteurs",
+      "title": "Complétez la phrase.",
+      "sub": "Pas de quiz. Remarquez simplement comment votre définition de l’IA a changé.",
+      "beforeLabel": "Avant aujourd’hui, je pensais que l’IA était…",
+      "beforePlaceholder": "ChatGPT… les robots… autre chose…",
+      "afterLabel": "Maintenant, je pense que l’IA est…",
+      "afterPlaceholder": "Un domaine… un terme générique… une histoire…",
+      "cta": "Laissez un mot →"
+    },
+    "closing": {
+      "rule": {
+        "plaque": "Avant de partir",
+        "title": "Une règle, c’est facile.",
+        "body": "Vous avez vu qu’une partie de l’IA est construite à partir de règles écrites par une personne. Essayons : voici une règle pour repérer le spam, le genre d’instruction écrite à la main que vous avez rencontré plus tôt dans la leçon.",
+        "eyebrow": "Une règle anti-spam",
+        "ruleLine1": "SI le message contient « argent gratuit »",
+        "ruleLine2": "→ marquer comme spam",
+        "plain": "En clair : si un e-mail dit « argent gratuit », traitez-le comme du spam.",
+        "hold": "Simple en apparence. Mais gardez-la en tête – sur l’écran suivant, nous verrons jusqu’où une règle comme celle-ci peut vraiment vous mener.",
+        "cta": "Suivant →"
+      },
+      "ask": {
+        "title": "Pouvez-vous écrire assez de règles pour attraper chaque e-mail de spam ?",
+        "sub": "La plupart des gens répondent : bien sûr.",
+        "groupAria": "Pouvez-vous écrire assez de règles pour attraper chaque e-mail de spam ?",
+        "sure": "Bien sûr",
+        "probablyNot": "Probablement pas"
+      },
+      "reveal": {
+        "title": "Il y a des milliards de façons d’écrire du spam.",
+        "body": "Les règles écrites ont merveilleusement résolu le calcul d’itinéraires et les échecs – mais les problèmes désordonnés comme le spam passent à travers toutes les règles qu’on écrit. Ce qui soulève une question plus précise encore…",
+        "cta": "La poser →"
+      },
+      "mystery": {
+        "title": "Alors si nous ne pouvons pas écrire les règles pour chaque problème…",
+        "italic": "comment un ordinateur peut-il apprendre ce que nous ne savons pas formuler ?",
+        "toLesson2": "Aller à la leçon 2 →",
+        "backHome": "Retour à l’accueil",
+        "terminal": "TERMINAL DE BELL LABS",
+        "ready": "prêt."
+      }
+    },
+    "items": {
+      "chatgpt": {
+        "label": "ChatGPT",
+        "note": "L’IA que la plupart des gens imaginent d’abord – vous tapez, et elle répond. Un cas évident de « certainement de l’IA »."
+      },
+      "calculator": {
+        "label": "Calculatrice",
+        "note": "Elle fait juste du calcul : la même somme donne toujours le même résultat, sans supposition ni jugement. C’est du calcul classique, pas de l’IA – il n’y a donc ici aucun problème d’IA à nommer."
+      },
+      "gen-fill": {
+        "label": "Remplissage génératif de Photoshop",
+        "note": "Vous effacez une partie d’une photo et elle comble le vide avec des pixels tout nouveaux – du contenu d’image qui n’a jamais existé. Elle les crée en prédisant ce qui s’intègre le plus probablement. C’est ça, l’IA."
+      },
+      "crop": {
+        "label": "Outil de recadrage de Photoshop",
+        "note": "Même application, mais cet outil se contente de rogner les bords selon des étapes fixes. Rien n’est appris ni inventé, donc ce n’est pas de l’IA."
+      },
+      "spam": {
+        "label": "Filtre anti-spam",
+        "note": "Il trie chaque jour les courriers indésirables du courrier légitime – une tâche que la plupart des gens ne considèrent jamais comme de l’IA. L’un des exemples les plus anciens et les plus quotidiens qui soient."
+      },
+      "gps": {
+        "label": "Navigation GPS",
+        "note": "Quand vous demandez un itinéraire, le GPS vérifie des millions de trajets possibles et trouve vite le moyen le plus rapide d’arriver à destination. Trouver le meilleur itinéraire parmi un nombre immense de possibilités est un type de problème que l’IA aide à résoudre depuis ses débuts."
+      },
+      "chess": {
+        "label": "Moteur d’échecs",
+        "note": "Les moteurs d’échecs modernes comme AlphaZero apprennent à reconnaître les positions fortes et faibles en jouant contre eux-mêmes, puis utilisent ce savoir pour anticiper et choisir un coup. Les moteurs plus anciens comme Deep Blue reposaient davantage sur l’exploration de nombreux coups possibles à l’aide de règles et de stratégies écrites par des humains.",
+        "refs": {
+          "alphazero": {
+            "term": "AlphaZero",
+            "tip": "En savoir plus sur Wikipédia"
+          },
+          "deepBlue": {
+            "term": "Deep Blue",
+            "tip": "En savoir plus sur Wikipédia"
+          }
+        }
+      },
+      "faceid": {
+        "label": "Face ID",
+        "note": "Il reconnaît votre visage en analysant des motifs visuels qu’il a appris à partir de nombreux exemples. Cela montre que l’IA peut travailler avec des images et d’autres types d’informations – pas seulement avec le langage ou les chatbots."
+      },
+      "spotify": {
+        "label": "Recommandations Spotify",
+        "note": "Il suggère des morceaux en cherchant des motifs dans ce qu’écoutent des millions de personnes. Si d’autres auditeurs aux goûts similaires apprécient une chanson, Spotify peut vous la recommander aussi. Il utilise aussi des playlists créées par des éditeurs humains. Ces recommandations sont apprises à partir de données plutôt que selon un ensemble fixe de règles."
+      },
+      "autocomplete": {
+        "label": "Autocomplétion du téléphone",
+        "note": "Elle prédit le mot suivant que vous pourriez taper. Les anciennes versions devinaient à partir des mots qui se suivent habituellement, tandis que les plus récentes utilisent l’IA pour tenir compte d’une plus grande partie de ce que vous avez déjà écrit et faire une meilleure prédiction. Savoir si l’autocomplétion compte comme de l’IA dépend donc de la façon dont elle a été conçue."
+      },
+      "translate": {
+        "label": "Google Traduction",
+        "note": "Elle a commencé en 2006 en utilisant des règles écrites par des humains pour traduire entre les langues. Plus tard, elle a appris à partir de millions d’exemples de textes traduits, et en 2016 elle est passée à une approche d’IA plus récente. Aujourd’hui, elle utilise une IA qui apprend des motifs à partir de données, ce qui montre comment la technologie derrière un même outil peut changer avec le temps."
+      },
+      "selfdrive": {
+        "label": "Voiture autonome",
+        "note": "Elle utilise l’IA pour gérer plusieurs tâches différentes à la fois. Elle apprend à reconnaître des éléments sur la route, comme les voitures, les personnes et les panneaux, et elle cherche le meilleur moyen de circuler en sécurité dans la circulation. Autrement dit, elle utilise l’apprentissage pour interpréter ce qu’elle voit et la planification pour décider quoi faire ensuite."
+      }
+    },
+    "round2Items": {
+      "qr": {
+        "label": "Lecteur de codes QR",
+        "note": "Un code QR se lit selon des étapes fixes. Le motif de carrés correspond toujours aux mêmes caractères. Il n’y a rien à interpréter et une seule bonne réponse, donc c’est du calcul classique, pas de l’IA.",
+        "whatIs": "Le lecteur qui lit ces codes carrés noirs et blancs vers lesquels vous pointez votre téléphone – comme le code du menu d’un restaurant – et ouvre un lien ou affiche des informations."
+      },
+      "captcha": {
+        "label": "CAPTCHA",
+        "note": "L’énigme – comme des lettres déformées ou « sélectionnez les feux tricolores » – suit des règles écrites par des humains. Les CAPTCHA plus récents peuvent aussi utiliser l’IA pour observer votre comportement et repérer les bots, mais l’énigme elle-même est fabriquée à la main.",
+        "whatIs": "La vérification « prouvez que vous n’êtes pas un robot » sur les sites web – comme taper des lettres ondulées ou cliquer sur chaque case contenant un feu tricolore."
+      },
+      "search": {
+        "label": "Recherche Google",
+        "note": "Son rôle est de placer les résultats les plus utiles en premier. Les anciennes versions utilisaient des formules conçues par des humains ; les plus récentes utilisent l’IA et peuvent même rédiger des réponses pour vous. Tout dépend donc de la partie et de l’époque.",
+        "whatIs": "Le champ de recherche où vous tapez ce que vous cherchez et obtenez une liste de sites web, d’informations et de réponses."
+      },
+      "ocr": {
+        "label": "OCR (lecteur de texte)",
+        "note": "Il transforme l’image d’un texte en texte modifiable. Les anciennes versions comparaient la forme des lettres à l’aide de règles fixes ; les plus récentes utilisent une IA entraînée sur de nombreuses images. Savoir s’il s’agit d’IA dépend de la façon dont il a été conçu.",
+        "whatIs": "Un outil qui transforme la photo ou le scan d’un texte imprimé – comme un reçu ou une page – en texte que vous pouvez copier et modifier."
+      },
+      "grammar": {
+        "label": "Correcteur grammatical",
+        "note": "Il repère les erreurs dans ce que vous écrivez. Les anciens outils comparaient votre texte à une liste de règles de grammaire ; les plus récents utilisent une IA qui a appris à partir d’énormes quantités de textes. Tout dépend donc de l’outil et de l’époque.",
+        "whatIs": "Un assistant d’écriture qui repère les fautes d’orthographe et de grammaire et propose des corrections."
+      },
+      "siri": {
+        "label": "Siri",
+        "note": "Siri effectue plusieurs tâches à la fois. Une IA qui a appris à partir de l’audio transforme votre voix en mots, une autre IA détermine ce que vous demandez, et des commandes écrites à la main accomplissent la tâche, comme régler un minuteur. Elle combine donc plusieurs types de problèmes – une partie apprise, une partie écrite par des humains.",
+        "whatIs": "L’assistant vocal d’Apple. Vous pouvez lui demander de faire des choses comme régler un minuteur ou appeler quelqu’un, ou lui poser une question."
+      },
+      "fingerprint": {
+        "label": "Lecteur d’empreintes digitales",
+        "note": "Il vérifie si une empreinte digitale correspond à la vôtre. Certains lecteurs comparent des mesures fixes ; d’autres utilisent une IA entraînée sur de nombreuses empreintes. Savoir si cela compte comme de l’IA dépend du système à l’intérieur.",
+        "whatIs": "Un capteur sur lequel vous posez le doigt pour déverrouiller un téléphone ou un ordinateur portable, au lieu de saisir un code."
+      },
+      "excel-formula": {
+        "label": "Formule Excel",
+        "note": "Une formule fait exactement ce que vous lui demandez : additionner ces cellules, multiplier par cela. La même entrée donne le même résultat, sans interprétation. C’est donc du calcul classique, pas de l’IA.",
+        "whatIs": "Une instruction que vous placez dans une cellule de feuille de calcul pour calculer quelque chose automatiquement – comme additionner une colonne."
+      },
+      "excel-copilot": {
+        "label": "Excel Copilot",
+        "note": "C’est l’assistant IA intégré à la feuille de calcul. Vous demandez en langage courant, et il peut écrire des formules ou expliquer vos données. Il utilise une IA qui a appris à partir d’énormes quantités de texte et de code.",
+        "whatIs": "Un assistant intégré à Excel à qui vous pouvez demander, en langage courant, de créer des formules, de nettoyer une feuille ou d’expliquer vos chiffres."
+      },
+      "lens": {
+        "label": "Google Lens",
+        "note": "Pointez l’appareil photo vers une plante, un monument ou un texte, et il vous dit ce que c’est. Il utilise une IA qui a appris à reconnaître les choses à partir de millions d’images.",
+        "whatIs": "Un outil qui utilise l’appareil photo de votre téléphone pour vous renseigner sur ce que vous regardez – comme une plante, un monument ou un menu en langue étrangère."
+      },
+      "compression": {
+        "label": "Compression d’images",
+        "note": "Réduire un fichier pour gagner de la place suit une recette mathématique fixe. La même image est toujours compressée de la même façon. Cela peut faire appel à des mathématiques compliquées, mais il n’y a aucune interprétation : ce n’est donc pas de l’IA.",
+        "whatIs": "Un moyen de rendre le fichier d’une image plus petit pour qu’il occupe moins de place ou se charge plus vite, tout en gardant un aspect presque identique."
+      },
+      "noise": {
+        "label": "Suppression du bruit",
+        "note": "Il élimine le bruit de fond pour que vous entendiez ce qui compte. Les anciennes versions utilisaient des mathématiques fixes de filtrage du son ; les plus récentes utilisent une IA entraînée à distinguer les voix du bruit. Tout dépend donc de la mise en œuvre.",
+        "whatIs": "Une fonction des casques et des appels qui réduit les sons d’arrière-plan – comme la circulation ou les conversations – pour que vous entendiez ce qui compte."
+      },
+      "deepfake": {
+        "label": "Vidéo deepfake",
+        "note": "Il crée une fausse vidéo d’une personne réelle en générant de nouvelles images de son visage et de ses mouvements. Cela vient d’une IA qui a appris à quoi ressemblent les visages à partir de nombreuses images réelles.",
+        "whatIs": "Une fausse vidéo qui amène une personne réelle à sembler dire ou faire quelque chose qu’elle n’a jamais dit ni fait."
+      }
+    },
+    "dependsItems": {
+      "autocomplete": {
+        "label": "Autocomplétion",
+        "eraThen": "Les premiers téléphones devinaient votre mot suivant à partir d’une liste fixe de mots qui se suivent habituellement. Tapez « bon » et il propose « jour ». (Spécifié)",
+        "eraNow": "Les téléphones plus récents utilisent une IA qui examine toute la phrase que vous écrivez pour prédire ce qui vient ensuite. (Appris)",
+        "note": "Même fonction – terminer votre phrase. Mécanisme interne différent."
+      },
+      "ocr": {
+        "label": "Extraire le texte d’une photo",
+        "eraThen": "Quand les applications ont commencé à extraire du texte d’une photo, elles comparaient chaque forme à des modèles enregistrés de chaque lettre. Le texte imprimé net ressortait bien ; un texte confus ou incliné était souvent mal reconnu. (Spécifié)",
+        "eraNow": "Aujourd’hui, une IA qui a appris à partir d’énormes quantités d’images réelles lit le texte pour vous – elle gère donc les polices bizarres, l’écriture manuscrite et les photos prises de biais. (Appris)",
+        "note": "Même fonction – transformer l’image d’un texte en texte modifiable. Mécanisme interne différent."
+      },
+      "search-ranking": {
+        "label": "Classement des résultats Google",
+        "eraThen": "Il y a quelques années, une recherche vous donnait une liste de liens à parcourir. Google décidait de l’ordre grâce à une formule conçue par ses créateurs – grosso modo, une page était jugée plus digne de confiance quand beaucoup d’autres pages renvoyaient vers elle, et apparaissait donc plus haut. (Spécifié)",
+        "eraNow": "Aujourd’hui, l’IA aide à ordonner les résultats et peut même rédiger une réponse directe pour vous, en s’appuyant sur ce qu’elle a appris à partir d’énormes quantités de texte. (Appris)",
+        "note": "Même fonction – placer les résultats les plus utiles en premier. Mécanisme interne différent."
+      }
+    },
+    "timelineItems": {
+      "ai-coined": {
+        "label": "Naissance du terme IA",
+        "blurb": "L’atelier de Dartmouth donne un nom au domaine. La proposition mentionne à peine l’apprentissage à partir de données."
+      },
+      "planning": {
+        "label": "Planification",
+        "blurb": "Le General Problem Solver de Newell, Shaw et Simon – le raisonnement comme recherche parmi des actions possibles. Développé à partir de 1957 ; article fondateur en 1959."
+      },
+      "ml": {
+        "label": "Apprentissage automatique",
+        "blurb": "Le programme de dames de Samuel s’améliore en jouant contre lui-même et apprend à battre de forts joueurs humains. Son article forge le terme « machine learning » (apprentissage automatique)."
+      },
+      "search": {
+        "label": "Recherche",
+        "blurb": "L’algorithme A* trouve le meilleur itinéraire dans un réseau. Inventé au SRI pour permettre au robot Shakey de planifier son trajet – et il équipe aujourd’hui votre application de cartes."
+      },
+      "robotics": {
+        "label": "Robotique",
+        "blurb": "Shakey au SRI (construit entre 1966 et 1972) : le premier robot capable de percevoir, planifier et agir dans une vraie pièce. Pour se déplacer, il devait planifier un trajet – c’est pourquoi la même équipe du SRI a inventé A*, une ligne plus haut."
+      },
+      "rl": {
+        "label": "Apprentissage par renforcement",
+        "blurb": "Le Q-learning de Watkins formalise essai, récompense, ajustement – un jalon de l’apprentissage par renforcement et la base des systèmes de jeu ultérieurs. (Introduit en 1989 ; convergence démontrée par Watkins et Dayan, 1992.)"
+      },
+      "dl": {
+        "label": "Apprentissage profond",
+        "blurb": "AlexNet remporte ImageNet avec une large avance. Du jour au lendemain, les réseaux multicouches cessent d’être une niche."
+      },
+      "transformers": {
+        "label": "Transformers",
+        "blurb": "« Attention Is All You Need » – une nouvelle architecture pour le langage, puis pour tout le reste."
+      },
+      "llms": {
+        "label": "Les LLM arrivent auprès du grand public",
+        "blurb": "Une interface de chat les met entre toutes les mains. Les modèles existaient depuis des années (GPT-2 en 2019, GPT-3 en 2020) ; 2022 est l’année où ils ont touché tout le monde – l’étape la plus récente de cette chronologie, et non le début de l’IA."
+      }
+    },
+    "timelineSources": {
+      "dartmouth": {
+        "cite": "McCarthy, Minsky, Rochester et Shannon (1955) – la proposition de nommage",
+        "note": "Gratuit, trois pages."
+      },
+      "samuel": {
+        "cite": "Samuel (1959) – dames",
+        "note": "Le résumé à lui seul est éloquent."
+      },
+      "astar": {
+        "cite": "Hart, Nilsson et Raphael (1968) – A*"
+      },
+      "qlearn": {
+        "cite": "Watkins et Dayan (1992) – Q-learning"
+      },
+      "alexnet": {
+        "cite": "Krizhevsky, Sutskever et Hinton (2012) – AlexNet",
+        "note": "Gratuit."
+      },
+      "attention": {
+        "cite": "Vaswani et al. (2017) – Attention Is All You Need",
+        "note": "Gratuit.",
+        "flag": "Revenez après la leçon 5."
+      }
+    },
+    "scenarios": {
+      "faceid": {
+        "prompt": "Votre téléphone se déverrouille avec Face ID. Comment ça marche ?",
+        "options": {
+          "pixels": "Il enregistre une carte 3D de votre visage lors de la configuration et vérifie si chaque nouveau scan correspond exactement à ces mesures.",
+          "learn": "Il a appris ce qui rend deux visages identiques ou différents – puis l’a appliqué au vôtre."
+        },
+        "reveal": "Le plus difficile n’est pas de stocker votre visage – c’est de savoir ce que signifie « même visage » sous un nouvel éclairage, un autre angle ou une autre coiffure. Cette similarité a été apprise à partir de millions de paires de visages ; l’enregistrement de votre visage n’est qu’une application de ce savoir."
+      },
+      "spam": {
+        "prompt": "Votre boîte de réception filtre le spam. Comment ?",
+        "options": {
+          "phrases": "Il attribue une réputation à chaque expéditeur et bloque les messages provenant d’adresses signalées comme spam par d’autres utilisateurs.",
+          "learn": "Il a appris à quoi ressemble le spam à partir de millions d’exemples – puis a évalué le vôtre."
+        },
+        "reveal": "Les listes de phrases étaient l’ancienne approche – et les spammeurs les contournaient en réécrivant leurs messages. Les filtres modernes apprennent des motifs à partir de courriers étiquetés, si bien que « argent gratuit » n’est pas un mot-clé magique : c’est un signal parmi beaucoup d’autres."
+      },
+      "spotify": {
+        "prompt": "Spotify suggère votre chanson suivante. Comment ?",
+        "options": {
+          "genre": "Il analyse l’audio de chaque morceau – tempo, tonalité, énergie – et met en file d’attente les chansons dont le profil acoustique est le plus proche de celles que vous préférez.",
+          "learn": "Il a appris les habitudes d’écoute de millions de personnes – y compris des personnes comme vous."
+        },
+        "reveal": "L’appariement par genre fait partie de l’histoire qu’on se raconte. Le système classe ce que vous écouterez ensuite grâce au filtrage collaboratif – des motifs tirés de millions d’auditeurs, des playlists éditoriales et de votre propre historique –, et non grâce à une carte écrite à la main du type « si rock, alors rock »."
+      },
+      "chess": {
+        "prompt": "Un moteur d’échecs classique choisit un coup. Comment ?",
+        "options": {
+          "search": "Il explore à l’avance les coups possibles et choisit la variante la plus forte.",
+          "learn": "Il a appris à évaluer les positions par l’expérience, comme l’a fait AlphaZero."
+        },
+        "reveal": "Cela décrit AlphaZero, qui a appris à évaluer en jouant contre lui-même – mais pas un moteur classique comme Deep Blue, qui cherchait et évaluait avec des règles écrites à la main. L’évaluation apprise est venue plus tard. Même échiquier, autre origine."
+      },
+      "gps": {
+        "prompt": "La navigation GPS choisit un itinéraire. Comment ?",
+        "options": {
+          "learn": "Il a appris les meilleurs itinéraires en s’entraînant sur des millions de trajets déjà effectués par des conducteurs dans la ville.",
+          "search": "Il parcourt une carte de routes pour trouver le meilleur chemin – à l’aide d’algorithmes écrits à l’avance."
+        },
+        "reveal": "La prédiction du trafic peut s’apprendre – mais le cœur de « m’y emmener » est une recherche dans un graphe de routes (pensez à A*). De la vraie IA, au comportement spécifié. La même idée que vous avez placée sur la chronologie."
+      },
+      "siri": {
+        "prompt": "Siri règle un minuteur quand vous le lui demandez. Comment ?",
+        "options": {
+          "all-learned": "Il a appris de bout en bout – vous entendre et décider quoi faire, le tout à partir de données.",
+          "hybrid": "Vous entendre est appris ; « régler un minuteur » reste une action codée en dur."
+        },
+        "reveal": "La reconnaissance vocale a appris à partir de l’audio. Beaucoup de compétences – minuteurs, alarmes, « appeler maman » – restent des règles écrites, branchées sur ce qu’il a entendu. Hybride : une partie apprise, une partie spécifiée."
+      }
+    },
+    "seoSpine": {
+      "h1": "Qu’est-ce que l’intelligence artificielle ? Une introduction interactive",
+      "lead": "L’intelligence artificielle est une famille de systèmes capables d’accomplir des tâches que l’on associe souvent à l’intelligence : reconnaître des motifs, classer des options, planifier des étapes ou générer du langage. Tout programme à l’air malin n’est pas de l’IA, et ChatGPT n’est qu’un chapitre d’une histoire plus longue.",
+      "sections": [
+        {
+          "heading": "Qu’est-ce qui est de l’IA",
+          "body": "Certains systèmes suivent des règles fixes écrites par des humains. D’autres apprennent des motifs à partir d’exemples. Beaucoup d’outils du quotidien se situent entre les deux. Cette leçon vous invite à trier des produits familiers et à repérer là où l’étiquette « IA » convient – et là où elle ne convient pas."
+        },
+        {
+          "heading": "Pourquoi la distinction compte",
+          "body": "Si vous ne rencontrez l’IA que sous la forme d’une fenêtre de chat, il est facile de passer à côté des systèmes de vision, des moteurs de recommandation, des planificateurs et des approches plus anciennes qui ont façonné les outils d’aujourd’hui. Nommer ce que fait un système – et comment il a été construit – est le premier pas pour le comprendre."
+        }
+      ]
+    }
+  },
+  "lesson2": {
+    "meta": {
+      "badge": "Leçon {number}",
+      "title": "Le jour où l’IA a cessé de suivre des règles",
+      "shortTitle": "Règles ou apprentissage",
+      "mystery": "Pourquoi ne pouvons-nous pas simplement écrire les règles ?"
+    },
+    "shared": {
+      "continue": "Continuer →",
+      "chooseOne": "Choisissez une option",
+      "next": "Suivant →",
+      "and": "{a} et {b}",
+      "listMany": "{items} et {last}",
+      "approaches": {
+        "rules": "Règles",
+        "learning": "Apprentissage",
+        "hybrid": "Surtout des règles + recherche"
+      },
+      "feedback": {
+        "correct": "Correct",
+        "partly": "Partiellement correct",
+        "notQuite": "Pas tout à fait"
+      },
+      "results": {
+        "false-positive": "Faux positif",
+        "false-negative": "Faux négatif",
+        "ambiguous": "Ambigu"
+      }
+    },
+    "shell": {
+      "eyebrow": "Bell Labs · Terminal 02",
+      "wordmark": "LABORATOIRE D’IA DE 1985"
+    },
+    "mission": {
+      "plaque": "Relève · 03:14",
+      "title": "Vous êtes maintenant ingénieur en IA.",
+      "subhead": "Votre mission s’affiche sur un terminal clignotant.",
+      "open": "Ouvrir la mission →",
+      "fileLabel": "MISSION_BRIEF.txt",
+      "briefTitle": "Apprenez à un ordinateur à reconnaître un chat.",
+      "line1": "> Pas de caméras. Pas de jeux de données. Juste de la logique.",
+      "line2": "> Écrivez les règles.",
+      "coreQuestion": "Question centrale : pourquoi ne pouvons-nous pas simplement écrire les règles ?",
+      "cta": "Commencer à écrire des règles →"
+    },
+    "rules": {
+      "plaque": "Tableau blanc · Découverte 1",
+      "title": "Écrivez les règles pour « chat ».",
+      "subhead": "Épinglez des règles au tableau. N’hésitez pas à inventer les vôtres.",
+      "boardHeader": "SI … ALORS chat · {count} règles",
+      "empty": "Aucune règle pour l’instant.",
+      "sticky": "SI {rule}",
+      "remove": "[supprimer]",
+      "placeholder": "Ajouter une règle personnalisée…",
+      "add": "Ajouter",
+      "suggestionsEyebrow": "Suggestions de notes adhésives",
+      "cta": "Tester les règles →",
+      "suggestions": {
+        "fourLegs": "A quatre pattes",
+        "fur": "A des poils",
+        "whiskers": "A des moustaches",
+        "tail": "A une queue",
+        "pointyEars": "Oreilles pointues",
+        "meows": "Miaule",
+        "claws": "A des griffes",
+        "smallBody": "Petit corps"
+      },
+      "break": {
+        "plaque": "Contre-exemples",
+        "title": "Vos règles rattrapées par la réalité.",
+        "subInProgress": "L’ordinateur tombe-t-il juste ?",
+        "subDone": "Chaque exception fait mal. Les règles semblent précises – jusqu’à ce que le monde devienne chaotique.",
+        "activeRules": "RÈGLES_ACTIVES := {rules}",
+        "none": "aucune",
+        "andJoin": " ET ",
+        "gloss": "En termes simples : ce n’est un chat que si <em>toutes</em> les règles que vous avez épinglées sont vraies en même temps.",
+        "next": "Contre-exemple suivant →",
+        "seePattern": "Voir le schéma →",
+        "frustration": "Ne passez pas trop vite sur la frustration. C’est ce que l’on ressentait en faisant de l’IA à ses débuts.",
+        "keepGoing": "Continuer →"
+      },
+      "coda": {
+        "ruleOne": "règle inventée",
+        "ruleMany": "règles inventées",
+        "falsePositive": " Avec {noun} – {list} –, impossible de l’écarter non plus.",
+        "falseNegative": " Avec {noun} – {list} –, impossible de reconnaître ce chat non plus.",
+        "ambiguous": " Avec {noun} – {list} –, impossible de trancher quand le signal est aussi faible."
+      },
+      "counterexamples": {
+        "tiger": {
+          "label": "Tigre",
+          "note": "Un tigre <em>est</em> un chat – mais pas celui que vous vouliez dire. Et « celui que vous vouliez dire » est précisément ce qu’on ne peut pas écrire sous forme de règle."
+        },
+        "dog": {
+          "label": "Chien",
+          "note": "Quatre pattes, du poil, une queue – il correspond parfaitement à vos règles. Vos règles décrivent bien plus que les chats.",
+          "noteShared": "{list} – il correspond parfaitement à vos règles. Vos règles décrivent bien plus que les chats.",
+          "noteFallback": "Il correspond parfaitement à vos règles. Vos règles décrivent bien plus que les chats."
+        },
+        "hairless": {
+          "label": "Chat sans poils",
+          "note": "Un vrai chat que vos propres règles rejettent. « A des poils » est généralement vrai – mais ça n’a jamais été une obligation."
+        },
+        "lion-cub": {
+          "label": "Lionceau",
+          "note": "Petit, avec des moustaches et quatre pattes. Ajoutez « petit corps » pour exclure le tigre, et celui-ci revient tranquillement par la porte.",
+          "noteSmallBody": "Vous avez ajouté « petit corps » pour exclure le tigre – et celui-ci revient tranquillement par la porte."
+        },
+        "dark": {
+          "label": "Chat noir dans le noir",
+          "note": "Vos règles supposent que vous voyez clair. La réalité ne le permet pas toujours."
+        },
+        "upside-down": {
+          "label": "Chat endormi à l’envers",
+          "note": "Oreilles, posture, forme – tout est bouleversé. Vos règles s’attendaient à ce que le chat reste immobile."
+        }
+      }
+    },
+    "explosion": {
+      "locked": {
+        "plaque": "Découverte 2 · Verrouillé",
+        "title": "L’explosion des règles",
+        "body": "Pour voir comment vos règles explosent en exceptions, écrivez-les d’abord au tableau.",
+        "hint": "Revenez en arrière et épinglez quelques règles pour « chat », ou continuez sans cet ensemble de départ.",
+        "back": "Retour aux règles",
+        "skip": "Continuer sans règles →"
+      },
+      "plaque": "Découverte 2 · Débordement du bureau",
+      "title": "L’explosion des règles",
+      "subhead": "Chaque fois que vous ajoutez une règle, de nouvelles exceptions apparaissent.",
+      "startingRules": "Règles de départ",
+      "needRule": "Il faut une règle pour {exception}",
+      "multiplying": "Les exceptions se multiplient",
+      "prompt": "Avant de vous l’expliquer – pourquoi <em>ajouter</em> des règles a-t-il aggravé les choses au lieu de les améliorer ?",
+      "revealTitle": "Vous n’apprenez pas à l’ordinateur ce qu’est un chat.",
+      "revealLine1": "Vous essayez de prévoir toutes les situations.",
+      "revealLine2": "L’IA des débuts croyait que l’intelligence pouvait s’écrire sous forme de règles. Ça marchait – jusqu’à ce que la réalité devienne désordonnée.",
+      "exceptions": {
+        "breeds": "Races différentes",
+        "lighting": "Éclairage",
+        "angles": "Angles",
+        "occlusion": "Occlusion",
+        "backgrounds": "Arrière-plans",
+        "kittens": "Chatons",
+        "cartoons": "Dessins animés",
+        "statues": "Statues",
+        "halfVisible": "Chats à moitié visibles",
+        "rain": "Pluie",
+        "snow": "Neige",
+        "motionBlur": "Flou de mouvement"
+      }
+    },
+    "train": {
+      "compare": {
+        "plaque": "Découverte 3",
+        "title": "Le jeu change",
+        "subhead": "Au lieu d’écrire des règles… vous fournissez des exemples.",
+        "ruleBased": "Fondé sur des règles",
+        "code": "SI queue\nET moustaches\nET poils\nALORS chat",
+        "mlEyebrow": "Apprentissage automatique",
+        "mlBody": "Des milliers de photos de chats.\nDes milliers de photos de chiens.\n↓ Algorithme → Modèle → Nouvelle photo → Chat (97 %)",
+        "cta": "Essayer le processus →"
+      },
+      "workflow": {
+        "aria": "Progression du processus",
+        "label": "Étiqueter",
+        "train": "Entraîner",
+        "test": "Tester",
+        "done": "terminé",
+        "now": "maintenant",
+        "later": "plus tard"
+      },
+      "label": {
+        "plaque": "Station d’étiquetage",
+        "title": "Entraînez un petit modèle",
+        "subhead": "Pas d’équations. Juste le processus : étiqueter → entraîner → tester.",
+        "progress": "Photos étiquetées : {count} / {total}",
+        "photo": "Photo {n}",
+        "cat": "Chat",
+        "dog": "Chien",
+        "labelCat": "Étiqueter comme chat",
+        "labelDog": "Étiqueter comme chien",
+        "after": "Vous avez étiqueté les exemples. Le modèle peut maintenant apprendre de vos étiquettes.",
+        "cta": "Entraîner →"
+      },
+      "samples": {
+        "c1": "Chat roux duveteux qui se prélasse",
+        "d1": "Golden retriever en extérieur",
+        "c2": "Chat tigré qui fixe l’objectif",
+        "d2": "Husky dans la neige",
+        "c3": "Chat noir sur un rebord de fenêtre",
+        "d3": "Chiot beagle dans la neige",
+        "c4": "Siamois assis",
+        "d4": "Corgi sur l’herbe"
+      },
+      "trainPhase": {
+        "plaque": "Entraîner",
+        "title": "Le modèle apprend…",
+        "status": "Recherche de motifs dans vos exemples étiquetés"
+      },
+      "test": {
+        "plaque": "Tester",
+        "title": "Nouvelle photo. Qu’est-ce que c’est ?",
+        "hint": "Animal flou sur un canapé",
+        "predictionEyebrow": "Prédiction du modèle",
+        "prediction": "Chat · {confidence} %",
+        "youGuessed": "Vous avez deviné {guess}. Le modèle n’a pas eu besoin de vos règles – il a utilisé des motifs tirés d’exemples. Il gère les photos réelles et désordonnées bien mieux que des règles ne pourraient jamais le faire – mais pas parfaitement, comme vous allez le voir.",
+        "whyNot100": "Pourquoi pas 100 % ? Les modèles produisent un score de confiance, pas une certitude. Une nouvelle photo peut toujours sembler un peu différente des exemples à partir desquels il a appris – alors 97 % signifie « très probablement un chat », pas « prouvé ». Et ce chiffre est l’estimation <em>personnelle</em> du modèle quant à sa certitude – elle peut être trop haute ou trop basse, alors lisez-la comme un signal, pas comme une garantie.",
+        "cta": "Un test de plus →"
+      },
+      "trap": {
+        "plaque": "Un test de plus",
+        "title": "Même modèle. Nouvelle photo.",
+        "setup": "Votre modèle a réussi avec brio la photo piège du canapé. En voici une qui devrait être encore plus facile – un chat touffu, clair comme de l’eau de roche, assis dehors dans la neige.",
+        "hint": "Chat touffu assis dans la neige – un chat évident, sans ambiguïté",
+        "alt": "Un chat touffu à poils longs, assis bien droit dans la neige fraîche, tout le corps visible, manifestement un chat",
+        "prediction": "Chien · {confidence} %",
+        "reaction": "Un chat. Classé chien. Avec assurance.",
+        "whyCta": "Pourquoi a-t-il échoué ? →",
+        "revealTitle": "Il n’a jamais appris « chat ». Il a appris ce que vos photos avaient en commun.",
+        "body1": "Repensez aux photos que vous avez étiquetées. Quels animaux étaient dehors – dans la neige, sur l’herbe, en plein air ? Vos chiens. Lesquels étaient à l’intérieur – sur des canapés, des sols, des rebords de fenêtre ? Vos chats.",
+        "body2": "Le modèle a donc trouvé le motif le plus simple qui séparait vos exemples – et une partie de ce motif était le <em>cadre</em>, pas l’animal. La neige et le sol dégagé en sont venus à signifier « chien ». Un chat dans la neige tombe droit dans le piège.",
+        "punchline": "C’est le piège dont personne ne parle. L’apprentissage ne découvre pas ce qu’<em>est</em> un chat. Il trouve n’importe quel motif qui sépare les exemples qu’on lui donne – même le mauvais. Donnez-lui des exemples biaisés, et il apprend votre biais, avec une confiance totale.",
+        "close": "De meilleurs exemples, de meilleurs motifs. Ce qui soulève la question sur laquelle le reste du cours ne cesse de revenir : d’où viennent les exemples – et que cachent-ils ?"
+      }
+    },
+    "approach": {
+      "plaque": "Classification",
+      "title": "Règles ou apprentissage ?",
+      "objectOf": "Objet {index} sur {total} : {label}",
+      "next": "Suivant →",
+      "seeSummary": "Voir le résumé →",
+      "summary": {
+        "plaque": "Schéma",
+        "title": "Approche habituelle : {score} sur {total}.",
+        "sub": "Certains problèmes veulent des règles précises. Les problèmes désordonnés veulent un apprentissage à partir d’exemples."
+      },
+      "problems": {
+        "traffic": {
+          "label": "Cadencement des feux tricolores",
+          "note": "Contrôler le cycle des feux – signaux fixes, états clairs – donc les règles fonctionnent. (Ce n’est pas la même chose que <em>reconnaître</em> un feu tricolore sur une photo, ce qui relève de l’apprentissage.)"
+        },
+        "speech": {
+          "label": "Reconnaissance vocale",
+          "note": "Les voix varient à l’infini – il faut apprendre à partir d’exemples."
+        },
+        "calculator": {
+          "label": "Calculatrice",
+          "note": "Des mathématiques déterministes. Aucun apprentissage nécessaire."
+        },
+        "medical": {
+          "label": "Diagnostic d’images médicales",
+          "note": "Des motifs dans les images médicales – trop désordonnés pour des règles écrites à la main."
+        },
+        "sorting": {
+          "label": "Tri de nombres",
+          "note": "Des algorithmes que nous pouvons écrire précisément."
+        },
+        "spam": {
+          "label": "Détection du spam",
+          "note": "Les attaquants ne cessent d’inventer de nouvelles formulations."
+        },
+        "chess-classic": {
+          "label": "Moteur d’échecs (classique)",
+          "note": "Surtout des règles + recherche."
+        },
+        "chess-modern": {
+          "label": "IA d’échecs moderne",
+          "note": "Apprend à bien jouer par l’expérience – mais <em>cherche</em> toujours à l’avance. Le changement par rapport aux moteurs classiques n’est pas « recherche → apprentissage » ; c’est une évaluation <em>conçue à la main</em> qui devient une évaluation <em>apprise</em>, au sein d’une même recherche."
+        }
+      }
+    },
+    "chair": {
+      "plaque": "Découverte 4",
+      "title": "Comment avez-vous appris ce qu’est une chaise ?",
+      "subhead": "Quelqu’un a-t-il défini « exactement quatre pieds » ?",
+      "no": "Non",
+      "notReally": "Pas vraiment",
+      "rulesTitle": "A-t-on écrit des règles ?",
+      "probablyNot": "Probablement pas.",
+      "thenHow": "Alors comment ? →",
+      "thousands": "Vous en avez vu des milliers.",
+      "punchline": "Vous avez appris un concept. Pas des règles.",
+      "followUp": "L’apprentissage automatique apprend d’une manière vaguement similaire – d’abord des exemples, puis des motifs – même s’il a besoin de bien plus d’exemples que vous. (Et remarquez le rocher : « chaise » tient en partie à son <em>usage</em>, pas seulement à son apparence – un indice que certains concepts sont plus difficiles à apprendre à partir de simples images.)",
+      "examples": {
+        "kitchen": "Chaise de cuisine",
+        "office": "Chaise de bureau",
+        "beanBag": "Pouf",
+        "wheelchair": "Fauteuil roulant",
+        "rock": "Rocher utilisé comme chaise"
+      }
+    },
+    "twist": {
+      "plaque": "Découverte 5",
+      "title": "Le retournement",
+      "subhead": "Si l’apprentissage automatique est si génial… pourquoi les chercheurs ne l’ont-ils pas fait en 1960 ?",
+      "guesses": {
+        "idea": "Personne n’y avait encore pensé",
+        "math": "Les mathématiques et les algorithmes n’étaient pas prêts",
+        "ready": "Ils manquaient de données et de puissance de calcul",
+        "rules": "Les règles fonctionnaient déjà bien"
+      },
+      "headline": "L’idée n’était pas nouvelle. Trois choses devaient arriver ensemble.",
+      "bullet1": "> Assez de données pour apprendre",
+      "bullet2": "> Des ordinateurs et du matériel assez rapides",
+      "bullet3": "> De meilleures façons d’entraîner les modèles",
+      "close": "Les données et la puissance de calcul étaient les pièces manquantes les plus importantes – mais « il suffit d’ajouter du matériel » ne raconte pas toute l’histoire. Les méthodes d’entraînement devaient aussi progresser."
+    },
+    "closing": {
+      "wow": {
+        "plaque": "Le basculement",
+        "title": "L’apprentissage automatique n’a pas été adopté parce que les chercheurs sont devenus plus intelligents.",
+        "sub": "Il a été adopté parce que <em>certains</em> problèmes – les problèmes désordonnés du monde réel – se sont révélés trop complexes à décrire avec des règles.",
+        "unchangedEyebrow": "Une chose qui n’a pas changé",
+        "unchangedBody": "Les règles n’ont pas perdu partout. Pour les problèmes à structure claire et stable – arithmétique, tri, cadencement des feux tricolores, exploration d’un arbre de jeu – écrire les règles reste le bon outil, et c’est toujours de la vraie IA. Ce que l’apprentissage a remplacé, c’est l’écriture de règles pour les catégories floues et pleines d’exceptions du monde réel.",
+        "oldEyebrow": "Ancienne question",
+        "oldQuestion": "Comment dire à l’ordinateur quoi faire ?",
+        "newEyebrow": "Nouvelle question",
+        "newQuestion": "Comment l’ordinateur peut-il le découvrir par l’expérience ?",
+        "cta": "Une dernière réflexion →"
+      },
+      "internet": {
+        "plaque": "Mystère final",
+        "title": "Et si on lui donnait tout Internet ?",
+        "sub": "Vous venez de voir à quel point les exemples comptent – une douzaine biaisée a appris la mauvaise chose à votre modèle. Imaginez maintenant que les exemples soient tout : des livres, Wikipédia, GitHub, des actualités, des conversations, des millions de sites web.",
+        "cta": "Poser la question →",
+        "stickies": {
+          "books": "Livres",
+          "wikipedia": "Wikipédia",
+          "github": "GitHub",
+          "news": "Actualités",
+          "conversations": "Conversations",
+          "websites": "Sites web"
+        }
+      },
+      "mystery": {
+        "line1": "Apprendrait-il le langage ?",
+        "line2": "Ou se contenterait-il de mémoriser ?",
+        "toLesson3": "Aller à la leçon 3 →",
+        "backHome": "Retour à l’accueil",
+        "alt": "La bibliothèque infinie"
+      }
+    },
+    "seoSpine": {
+      "h1": "Pourquoi les règles ne suffisent pas à l’IA",
+      "lead": "Pendant des décennies, une approche courante de l’IA consistait à écrire des règles explicites : si telle condition, alors telle action. Les règles peuvent fonctionner dans des univers étroits. Elles peinent quand la réalité comporte trop d’exceptions.",
+      "sections": [
+        {
+          "heading": "La limite d’une intelligence codée en dur",
+          "body": "À mesure que vous ajoutez des règles pour chaque cas limite, le système devient fragile. Les notes adhésives s’accumulent. Les cas particuliers se contredisent. L’approche qui semblait claire au départ devient impossible à maintenir."
+        },
+        {
+          "heading": "Pourquoi l’apprentissage est devenu nécessaire",
+          "body": "Quand le monde est trop désordonné pour être spécifié à la main, les systèmes ont besoin d’un autre moyen de progresser : apprendre à partir d’exemples au lieu d’énumérer toutes les règles à l’avance."
+        }
+      ]
+    }
+  },
+  "lesson3": {
+    "meta": {
+      "badge": "Leçon {number}",
+      "title": "Pourquoi les données ont tout changé",
+      "shortTitle": "Pourquoi les données ont tout changé",
+      "mystery": "Si les ordinateurs pouvaient apprendre dans les années 1980… pourquoi l’IA n’a-t-elle explosé que récemment ?"
+    },
+    "shared": {
+      "continue": "Continuer →",
+      "chooseOne": "Choisissez une option",
+      "next": "Suivant →",
+      "yes": "Oui",
+      "no": "Non",
+      "maybe": "Peut-être",
+      "matched": "Correspond",
+      "missed": "Ne correspond pas",
+      "feedback": {
+        "correct": "Correct",
+        "notQuite": "Pas tout à fait"
+      }
+    },
+    "shell": {
+      "eyebrow": "Rayonnages · Aile III",
+      "wordmark": "La bibliothèque infinie"
+    },
+    "doctors": {
+      "plaque": "Volume I · Expérience",
+      "title": "À qui feriez-vous confiance ?",
+      "subhead": "Trois médecins, même patient. Choisissez-en un – puis nous verrons ce qui a motivé votre choix.",
+      "hasTreated": "A traité",
+      "patients": "patients",
+      "patientsWithTagline": "patients – {tagline}",
+      "reveal": "Révéler →",
+      "whyTitle": "Pourquoi ce choix ?",
+      "whySub": "Pas les chiffres – la raison derrière. Qu’apporte réellement à un médecin le fait de traiter plus de patients ?",
+      "whyAria": "Pourquoi ce choix",
+      "cta": "Continuer →",
+      "experienceTitle": "L’expérience compte.",
+      "machinesLine": "Ne devrait-il pas en être de même pour les machines ?",
+      "dataName": "En IA, cette expérience porte un nom simple : les <strong>données</strong>.",
+      "pocket": "Mais gardez une question en tête : est-ce le nombre de patients – ou le nombre de types de cas ? Gardez cette idée.",
+      "doctors": {
+        "a": {
+          "label": "Médecin A"
+        },
+        "b": {
+          "label": "Médecin B"
+        },
+        "c": {
+          "label": "Médecin C",
+          "tagline": "tous types de cas, courants et rares"
+        }
+      },
+      "reasons": {
+        "practice": "Plus de pratique",
+        "experience": "Plus d’expérience",
+        "cases": "A vu plus de cas",
+        "judgment": "Meilleur jugement"
+      }
+    },
+    "sameBrain": {
+      "intro": {
+        "plaque": "Volume II · Deux étagères",
+        "title": "La même IA",
+        "subhead": "Souvenez-vous des médecins – plus de patients vus, meilleur jugement. Même idée, cette fois avec une machine. Deux copies d’un même programme : l’une a appris à partir de 100 photos de chats, l’autre de 10 millions.",
+        "cta": "Afficher la première photo →",
+        "modelA": "Modèle A – 100 photos",
+        "modelACaption": "photos – qu’on peut compter d’un coup d’œil",
+        "modelB": "Modèle B – 10 millions",
+        "modelBCaption": "– impossible même de commencer à compter"
+      },
+      "play": {
+        "plaque": "Image difficile · {index}/{total}",
+        "title": "Quel modèle réussit ?",
+        "subhead": "Même IA. Entraînement différent. Lequel gère ce cas ?",
+        "chooseAria": "Quel modèle réussit",
+        "optionA": "Modèle A · 100 photos",
+        "optionB": "Modèle B · 10 millions de photos",
+        "reveal": "Révéler →",
+        "next": "Image suivante →",
+        "seePoint": "Voir la conclusion →"
+      },
+      "done": {
+        "plaque": "Révélation",
+        "title": "L’algorithme n’a pas changé – seul ce qu’il avait vu a changé.",
+        "body1": "Vous avez choisi le modèle entraîné sur 10 millions de photos dans {bWins} cas sur {total}. C’est généralement le bon choix : plus de photos de plus de types de chats l’aident à en reconnaître de nouveaux.",
+        "body2": "Sauf pour le chat robot. Celui-là a dérouté les deux.",
+        "body3": "Plus d’exemples aident un modèle à gérer plus de situations. Mais aucun jeu de données ne couvre tout. Certaines choses resteront toujours hors de ce qu’il a appris."
+      },
+      "images": {
+        "cartoon": {
+          "label": "Chat de dessin animé",
+          "note": "Changement de style – un entraînement plus varié aide."
+        },
+        "sleeping": {
+          "label": "Chat endormi",
+          "note": "Un chat endormi en boule ne ressemble pas aux photos habituelles de « chat face à l’objectif ». L’ensemble restreint du modèle A n’a souvent jamais vu cette posture, il peut donc la manquer. Le modèle B a vu bien plus de variations – y compris des angles bizarres – et reconnaît donc encore « chat »."
+        },
+        "black": {
+          "label": "Chat noir",
+          "note": "Dans une faible lumière, un chat noir peut ressembler à une tache sombre – les yeux et le contour sont difficiles à distinguer. Le petit ensemble du modèle A ne contient peut-être que des chats lumineux et nets. Le modèle B a vu de nombreux cas limites d’éclairage et de couleur, il trouve donc encore « chat »."
+        },
+        "blurry": {
+          "label": "Chat flou",
+          "note": "Le flou de mouvement et le manque de netteté masquent les détails habituels d’un chat. Le modèle A ne connaît peut-être que des photos nettes, dignes d’un studio. Le modèle B a vu des images bruitées et imparfaites, il peut donc encore reconnaître « chat »."
+        },
+        "statue": {
+          "label": "Statue de chat",
+          "note": "Ce n’est pas un animal vivant – c’est de la pierre en forme de chat. Le minuscule ensemble de chats réels du modèle A l’empêche peut-être de faire ce saut. Le modèle B inclut souvent l’art, les statues et les jouets dans son expérience, il peut donc encore associer la forme à « chat »."
+        },
+        "robot": {
+          "label": "Chat robot",
+          "note": "Les articulations en métal et les pièces lumineuses ne sont pas celles d’un vrai chat – cela peut dérouter les deux modèles. Le modèle B a tout de même de meilleures chances si son immense ensemble contient des jouets, des robots ou de l’art de science-fiction, mais aucun des deux n’est garanti."
+        }
+      }
+    },
+    "data": {
+      "plaque": "Fiche de catalogue · {index}/{total}",
+      "title": "Qu’est-ce qui compte comme données ?",
+      "subhead": "Cela aiderait-il à entraîner un grand modèle de langage ?",
+      "document": "Document",
+      "chooseAria": "Cela aiderait-il à entraîner un grand modèle de langage ?",
+      "next": "Fiche suivante →",
+      "seePattern": "Voir le schéma →",
+      "insight": {
+        "plaque": "Idée clé",
+        "title": "Les données ne sont pas que des nombres.",
+        "subhead": "Le langage est une donnée. Les livres sont des données. Le code est une donnée. Les conversations sont des données.",
+        "aside": "(Les assistants modernes apprennent aussi à partir d’images et d’audio – mais ces données entraînent les parties vision et parole, pas la partie langage qui nous intéresse ici.)",
+        "score": "Vous avez fait correspondre {matched} sur {total} fiches.",
+        "you": "Vous : {choice}",
+        "youAndAnswer": "Vous : {choice} · Réponse : {answer}"
+      },
+      "cards": {
+        "wikipedia": {
+          "label": "Wikipédia",
+          "note": "Langage, faits, structure – le carburant classique de l’entraînement."
+        },
+        "github": {
+          "label": "GitHub",
+          "note": "Le code est aussi du langage."
+        },
+        "reddit": {
+          "label": "Reddit",
+          "note": "Les conversations sont des données – désordonnées, humaines, utiles."
+        },
+        "dictionary": {
+          "label": "Dictionnaire",
+          "note": "Étonnamment faible à lui seul – les définitions sont des entrées isolées, pas une prose continue qui apprend à s’exprimer avec aisance."
+        },
+        "scripts": {
+          "label": "Scénarios de films",
+          "note": "Les dialogues sont un texte conversationnel riche."
+        },
+        "excel": {
+          "label": "Feuille de calcul Excel",
+          "note": "Les tableaux peuvent aider un peu – souvent pas assez à eux seuls."
+        },
+        "dna": {
+          "label": "Séquences d’ADN",
+          "note": "C’est un langage – mais pas humain. Cela n’aidera pas un chatbot à converser."
+        },
+        "contacts": {
+          "label": "Contacts du téléphone",
+          "note": "Des noms et des numéros privés n’apprennent pas grand-chose sur le langage."
+        },
+        "gps": {
+          "label": "Coordonnées GPS",
+          "note": "Surtout des nombres sans signification linguistique."
+        }
+      }
+    },
+    "quality": {
+      "plaque": "Volume IV · Sélection",
+      "title": "Plus grand n’est pas toujours mieux",
+      "trainSub": "Construisez un petit ensemble d’entraînement. Observez ce qui fait bouger la précision – et ce qui ne le fait pas.",
+      "pickSub": "Quel jeu de données crée un modèle plus intelligent ?",
+      "pickAria": "Quel jeu de données crée un modèle plus intelligent ?",
+      "punchline": "La qualité compte. La diversité compte. Les doublons nuisent. Les biais comptent.",
+      "followUp": "Un mélange équilibré gagne généralement – la qualité et la diversité battent le volume brut. Vous vous souvenez des médecins ? Ce n’était jamais seulement combien de cas – c’était combien de types. Il en va de même pour les données.",
+      "datasets": {
+        "tweets": {
+          "label": "100 millions de tweets identiques",
+          "note": "De la quantité sans diversité. Les doublons nuisent."
+        },
+        "books": {
+          "label": "20 millions de livres",
+          "note": "Solide, mais toujours un seul type d’écrit."
+        },
+        "wiki": {
+          "label": "Wikipédia",
+          "note": "Haute qualité – une couverture plus étroite qu’un mélange."
+        },
+        "mix": {
+          "label": "Un mélange équilibré",
+          "note": "Qualité + diversité battent le volume brut."
+        }
+      },
+      "trainer": {
+        "empty": "Votre ensemble est vide. Ajoutez une photo pour commencer l’entraînement.",
+        "newKind": "Un nouveau type de photo. Le modèle n’avait jamais vu de cas de type {kind} auparavant.",
+        "mono": "De la quantité sans diversité. {total} photos, mais toujours 1 type sur 6 – la précision reste bloquée autour de {accuracy} %.",
+        "duplicate": "Quasiment aucun gain : des pixels différents, le même type – le modèle connaissait déjà ce cas.",
+        "ceiling": "~97 % – quelques cas sont tout simplement ambigus. Aucune quantité de données ne règle cela.",
+        "accuracyLabel": "précision sur 6 cas de test difficiles",
+        "kindsCovered": "types couverts :",
+        "addCue": "Ajoutez une photo à l’ensemble d’entraînement :",
+        "addAria": "Ajouter une photo de {alt}. {n} ajoutée(s).",
+        "setCountOne": "Votre ensemble d’entraînement – {count} photo",
+        "setCountMany": "Votre ensemble d’entraînement – {count} photos",
+        "kindsOne": " · {count} type",
+        "kindsMany": " · {count} types",
+        "reset": "Réinitialiser",
+        "disclaimer": "Un modèle simplifié, pour montrer la forme de l’idée",
+        "srSummary": "Précision {accuracy} pour cent sur 6 cas de test difficiles. Types couverts : {kinds} sur 6. L’ensemble d’entraînement contient {photos} photos. {feedback}",
+        "cases": {
+          "front": {
+            "label": "Chat de face",
+            "short": "de face",
+            "alt": "chat de face"
+          },
+          "black": {
+            "label": "Chat noir, faible luminosité",
+            "short": "noir / faible luminosité",
+            "alt": "chat noir dans une faible lumière"
+          },
+          "blurry": {
+            "label": "Chat flou",
+            "short": "flou",
+            "alt": "chat flou"
+          },
+          "cartoon": {
+            "label": "Chat de dessin animé",
+            "short": "dessin animé",
+            "alt": "chat de dessin animé"
+          },
+          "statue": {
+            "label": "Statue de chat",
+            "short": "statue",
+            "alt": "statue de chat"
+          },
+          "sleeping": {
+            "label": "Chat endormi",
+            "short": "endormi",
+            "alt": "chat endormi"
+          }
+        }
+      }
+    },
+    "internet": {
+      "plaque": "Volume V · Le déluge",
+      "title": "Internet a changé l’IA",
+      "subhead": "L’IA n’est pas soudainement devenue plus intelligente. L’humanité a produit assez de savoir numérique pour que les machines apprennent – et, en même temps, les ordinateurs sont devenus assez rapides et une nouvelle architecture (le Transformer, de la chronologie de la leçon 1) est arrivée pour l’exploiter. Les données étaient l’ingrédient manquant, mais il fallait les deux autres pour qu’elles comptent.",
+      "eras": {
+        "1985": {
+          "label": "Quelques Mo",
+          "blurb": "De minuscules fichiers locaux. Presque aucun savoir numérique partagé."
+        },
+        "1995": {
+          "label": "Des millions de pages web",
+          "blurb": "Le web commence à devenir une bibliothèque publique."
+        },
+        "2001": {
+          "label": "Wikipédia",
+          "blurb": "Des connaissances humaines structurées, modifiables à grande échelle."
+        },
+        "2015": {
+          "label": "Réseaux sociaux",
+          "blurb": "Les conversations explosent en texte lisible par machine."
+        },
+        "2024": {
+          "label": "Presque tout en ligne",
+          "blurb": "Presque chaque sujet est documenté quelque part."
+        }
+      }
+    },
+    "detective": {
+      "plaque": "Bureau des acquisitions",
+      "title": "Construisez la bibliothèque d’un LLM",
+      "subhead": "Vous n’avez de la place que pour six jeux de données. Lesquels gardez-vous ? Il n’y a pas une seule bonne réponse.",
+      "selected": "Sélection : {count} / {limit}",
+      "lock": "Valider vos six →",
+      "revealTitle": "Construire un jeu de données, ce n’est pas seulement collecter plus – c’est choisir le bon mélange.",
+      "youKept": "Vous avez gardé : {list}.",
+      "questions": {
+        "q1": "Qualité ou quantité ?",
+        "q2": "Savoir d’expert ou conversation quotidienne ?",
+        "q3": "Le code vaut-il plus que la fiction ?",
+        "q4": "Les publications sur les réseaux sociaux : utiles, bruyantes ou les deux ?"
+      },
+      "cta": "Continuer →",
+      "buckets": {
+        "broad": "large/factuel",
+        "everyday": "quotidien/conversationnel",
+        "expert": "expert/spécifique",
+        "code": "code",
+        "narrative": "narratif",
+        "weak": "faible pour le texte"
+      },
+      "feedback": {
+        "weak": "Deux de vos choix ou plus contiennent surtout des nombres ou des images – peu de langage, la matière dont un chatbot apprend réellement.",
+        "noEveryday": "Solide en écriture formelle, mais vous n’avez gardé aucune conversation quotidienne – le modèle risque de paraître rigide et d’avoir du mal avec les questions informelles.",
+        "heavy": "Forte proportion de {bucket} – une grande profondeur dans un domaine, mais un régime étroit. Les vrais corpus sont plus variés.",
+        "balanced": "Un mélange équilibré – large, conversationnel, expert et du code. Ce mélange est plus proche de la façon dont les modèles solides sont réellement entraînés.",
+        "workable": "Un mélange viable – remarquez quels types de langage vous avez gardés, et lesquels vous avez laissés sur l’étagère."
+      },
+      "datasets": {
+        "wikipedia": {
+          "label": "Wikipédia",
+          "note": "Une écriture factuelle et large."
+        },
+        "tiktok": {
+          "label": "Commentaires TikTok",
+          "note": "Conversation quotidienne – bruyante, argotique, humaine."
+        },
+        "medical": {
+          "label": "Revues médicales",
+          "note": "Expertise approfondie, domaine étroit."
+        },
+        "stackoverflow": {
+          "label": "Stack Overflow",
+          "note": "Résolution de problèmes + explications de code."
+        },
+        "harry": {
+          "label": "Harry Potter",
+          "note": "Style narratif et imagination."
+        },
+        "weather": {
+          "label": "Données météorologiques",
+          "note": "Surtout des nombres – peu utile pour discuter."
+        },
+        "court": {
+          "label": "Décisions de justice",
+          "note": "Raisonnement formel et longues argumentations."
+        },
+        "menus": {
+          "label": "Menus de restaurant",
+          "note": "Langage étroit et répétitif."
+        },
+        "github": {
+          "label": "GitHub",
+          "note": "Code source à l’échelle d’Internet."
+        },
+        "reddit": {
+          "label": "Reddit",
+          "note": "Opinions, débats, langage familier."
+        },
+        "finance": {
+          "label": "Rapports financiers",
+          "note": "Prose professionnelle dense."
+        },
+        "satellite": {
+          "label": "Images satellite",
+          "note": "Données de vision – pas du texte pour ChatGPT."
+        }
+      }
+    },
+    "closing": {
+      "library": {
+        "plaque": "Idée fausse",
+        "title": "Le modèle cherche-t-il sur Internet pendant qu’il répond ?",
+        "notByDefault": "Pas par défaut.",
+        "metaphor": "Internet ressemble plutôt à la bibliothèque où l’étudiant a révisé avant l’examen.",
+        "exam": "Pendant l’examen, il ne relit pas toute la bibliothèque. Il répond à partir de ce qu’il a appris.",
+        "searchTool": "Certains produits peuvent ajouter un outil de recherche – comme permettre à l’étudiant de jeter un œil à son téléphone pour les actualités du jour. Cette étape de navigation est un plus. Le modèle lui-même génère toujours la réponse à partir des motifs qu’il a déjà appris.",
+        "cta": "Une vérification de plus →"
+      },
+      "corpus": {
+        "plaque": "Moment de surprise",
+        "title": "Lequel contient le plus de texte ?",
+        "chooseAria": "Lequel contient le plus de texte ?",
+        "cta": "Poser le mystère →",
+        "body": "Surpris que ce ne soient pas les données d’entraînement ? Même les plus grands ensembles d’entraînement ne sont qu’une tranche sélectionnée d’Internet – les modèles ne s’entraînent pas sur tout, seulement sur du texte filtré, autorisé et dédoublonné. Internet est donc plus grand. Et pourtant, cette tranche représente encore des ordres de grandeur de plus que ce qu’un humain pourrait lire en mille vies.",
+        "options": {
+          "britannica": "Encyclopedia Britannica",
+          "wikipedia": "Wikipédia",
+          "internet": "L’Internet public",
+          "llm": "Données d’entraînement d’un LLM moderne"
+        },
+        "chart": {
+          "ariaTitle": "Quantité relative de texte dans quatre corpus sur une échelle logarithmique",
+          "ariaDesc": "Graphique à barres horizontales sur une échelle logarithmique, où chaque pas correspond environ à cent fois plus de texte. Encyclopedia Britannica est une barre courte pour des dizaines de millions de mots. Wikipédia est plus longue, avec des milliards de mots. Les données d’entraînement d’un LLM moderne sont plus longues encore – une tranche sélectionnée, filtrée et dédoublonnée d’Internet. L’Internet public est la barre la plus longue, étiquetée comme tout ce qui est en ligne – bien plus que ce sur quoi un modèle est entraîné. Les données d’entraînement se situent sous Internet, pas au-delà.",
+          "axis": "quantité relative de texte – chaque pas correspond environ à 100 fois plus",
+          "logScale": "échelle logarithmique",
+          "britannica": {
+            "label": "Encyclopedia Britannica",
+            "note": "des dizaines de millions de mots"
+          },
+          "wikipedia": {
+            "label": "Wikipédia",
+            "note": "des milliards de mots"
+          },
+          "llm": {
+            "label": "Données d’entraînement d’un LLM moderne",
+            "note": "une tranche sélectionnée, filtrée et dédoublonnée d’Internet"
+          },
+          "internet": {
+            "label": "L’Internet public",
+            "inside": "tout ce qui est en ligne – bien plus que ce sur quoi un modèle est entraîné"
+          }
+        }
+      },
+      "mystery": {
+        "line1": "Imaginez lire chaque article de Wikipédia, chaque réponse de Stack Overflow, des millions de livres…",
+        "line2": "Alors comment une machine apprend-elle réellement de tout cela ?",
+        "toLesson4": "Suivant : comment les machines apprennent",
+        "backHome": "Retour à l’accueil",
+        "wallEyebrow": "Centre d’entraînement · Simulation #01",
+        "status": "Statut",
+        "statusValue": "Modèle créé",
+        "experience": "Expérience",
+        "experienceValue": "0 exemple",
+        "accuracy": "Précision",
+        "accuracyValue": "– (non entraîné)"
+      }
+    },
+    "seoSpine": {
+      "h1": "Comment les données ont changé l’intelligence artificielle",
+      "lead": "Les machines pouvaient apprendre à partir de données bien avant le récent essor de l’IA. Ce qui a changé, c’est l’échelle : plus d’exemples, de meilleures façons de les exploiter, et assez de puissance de calcul pour entraîner de plus grands systèmes.",
+      "sections": [
+        {
+          "heading": "Apprendre demande des exemples",
+          "body": "Un système d’apprentissage progresse en voyant de nombreux cas – textes, images, étiquettes, résultats – et en ajustant sa façon de répondre. Sans assez de données utiles, l’apprentissage stagne."
+        },
+        {
+          "heading": "Pourquoi l’IA s’est accélérée récemment",
+          "body": "Des méthodes d’apprentissage existaient déjà, mais de grandes collections de données et le matériel pour les traiter ont rendu possibles les percées modernes. Les données n’ont pas inventé l’apprentissage ; elles ont libéré jusqu’où il pouvait aller."
+        }
+      ]
+    }
+  },
+  "lesson4": {
+    "meta": {
+      "badge": "Leçon {number}",
+      "title": "Comment une machine apprend-elle réellement ?",
+      "shortTitle": "Comment apprennent les machines",
+      "mystery": "Si personne n’écrit les règles, qu’est-ce qui change réellement pendant qu’une machine apprend ?"
+    },
+    "shared": {
+      "continue": "Continuer →",
+      "chooseOne": "Choisissez une option",
+      "next": "Suivant →",
+      "cat": "Chat",
+      "dog": "Chien",
+      "yes": "Oui",
+      "no": "Non",
+      "slightly": "Seulement un peu",
+      "prediction": "{label} · {confidence} %"
+    },
+    "shell": {
+      "eyebrow": "Centre d’entraînement d’IA",
+      "wordmark": "La salle d’entraînement"
+    },
+    "facility": {
+      "plaque": "Centre d’entraînement · Simulation #01",
+      "title": "Bienvenue dans la salle d’entraînement.",
+      "subhead": "Un modèle sans expérience pour l’instant. Donnez-lui des exemples et observez ce qu’il apprend.",
+      "aCat": "Un chat",
+      "wall": "Affichage mural",
+      "thinking": "Euh",
+      "guess": "Euh… Chien ? · 52 %",
+      "waiting": "Modèle tout neuf. Aucun entraînement pour l’instant.",
+      "status": "Statut",
+      "statusCreated": "Modèle créé",
+      "statusGuessed": "Première prédiction effectuée",
+      "experience": "Expérience",
+      "experienceValue": "0 exemple",
+      "accuracy": "Précision",
+      "accuracyUntrained": "– (non entraîné)",
+      "accuracyCoin": "pas mieux qu’un tirage à pile ou face",
+      "ask": "Interroger le tout nouveau modèle →",
+      "mystery": "Il ne sait rien. Comment peut-il alors devenir plus intelligent ?",
+      "cta": "Le découvrir →"
+    },
+    "assumption": {
+      "plaque": "Avant de commencer",
+      "title": "Vous avez créé un tout nouveau modèle.",
+      "subhead": "Vous allez le voir apprendre. Faites votre pari : qu’est-ce qui change réellement en lui ?",
+      "aria": "Qu’est-ce qui change réellement dans le modèle ?",
+      "note": "C’est noté – voyons si vous avez raison.",
+      "cta": "Commencer l’entraînement →",
+      "choices": {
+        "rules": {
+          "label": "Quelqu’un ajoute de nouvelles règles",
+          "getsSmarterBy": "que quelqu’un ajoute de nouvelles règles"
+        },
+        "memorize": {
+          "label": "Il mémorise chaque image",
+          "getsSmarterBy": "mémoriser chaque image"
+        },
+        "adjust": {
+          "label": "Il se modifie après ses erreurs",
+          "getsSmarterBy": "se modifier après ses erreurs"
+        },
+        "unsure": {
+          "label": "Je ne suis pas sûr"
+        }
+      }
+    },
+    "firstPrediction": {
+      "plaque": "Exemple 1",
+      "title": "Il s’est trompé sur le premier. Que fait-on d’une prédiction erronée ?",
+      "subhead": "Essayez chaque réflexe. Observez ce qui se passe.",
+      "tryEach": "Essayer chacun",
+      "survived": "Survit",
+      "broke": "Échoue",
+      "sameCat": "Le même chat · d’avant",
+      "was": "C’était : Chien · 52 %",
+      "now": "Maintenant : {prediction}",
+      "shifted": "Prédiction modifiée",
+      "counterexample": "Contre-exemple",
+      "idle": "Choisissez un réflexe. La prédiction se met à jour ici.",
+      "tryAll": "Essayez les trois réflexes pour continuer",
+      "cta": "Continuer →",
+      "revealBody": "Une machine n’ajoute généralement pas de règles et ne mémorise pas la photo. Elle apporte un petit changement à ses propres valeurs internes – pour que, la fois suivante, elle penche un peu plus vers la bonne réponse.",
+      "raise": "Mais cela soulève la vraie question – celle dont traite cette leçon :",
+      "question": "Quelles valeurs change-t-elle, et dans quel sens ?",
+      "showMe": "Montrez-moi →",
+      "instincts": {
+        "rule": {
+          "label": "Ajouter une règle (si oreilles pointues → chat)",
+          "failureCaption": "Oreilles pointues – mais c’est un renard",
+          "failureLine": "Nouvelle exception. Ajouter une autre règle ?"
+        },
+        "memorize": {
+          "label": "Mémoriser cette photo",
+          "failureCaption": "Le même chat · autre lumière / angle",
+          "failureLine": "Jamais vu celui-ci. Mémoriser n’a pas aidé."
+        },
+        "adjust": {
+          "label": "Ajuster un peu le modèle",
+          "successFrom": "Chien · 52 %",
+          "successTo": "Chien · 48 %",
+          "successLine": "Il a penché vers « chat ». Cela a eu un effet."
+        }
+      }
+    },
+    "whichWay": {
+      "plaqueFirst": "À vous",
+      "plaqueN": "Ajustement {index} sur {total}",
+      "title": "Vous tournez le cadran.",
+      "subhead": "Un cadran. Une prédiction erronée. Dans quel sens le tournez-vous ?",
+      "modelSaid": "Le modèle a dit",
+      "truth": "Vérité",
+      "towardCat": "‹ vers « chat »",
+      "towardDog": "vers « chien » ›",
+      "pushCat": "Vers « chat »",
+      "pushDog": "Vers « chien »",
+      "oops": "{prediction} – oups, plus loin de la vérité",
+      "towardTruth": "{signed} % vers la vérité",
+      "furtherTruth": "{signed} % plus loin de la vérité",
+      "pushOther": "Tournez dans l’autre sens pour corriger.",
+      "again": "Encore →",
+      "next": "Suivant →",
+      "whatHappened": "Que vient-il de se passer ? →",
+      "revealTitle": "Vous n’avez jamais deviné la direction. Chaque erreur indiquait le chemin.",
+      "revealBody": "Imaginez maintenant faire cela sur des millions de cadrans, pour des millions de photos. Trop lent pour vous. Regardez la machine le faire.",
+      "cta": "Laissez-la fonctionner toute seule →"
+    },
+    "train": {
+      "plaque": "Entraînement",
+      "title": "Maintenant, laissez-la faire ça – vite.",
+      "predictSub": "Vous allez l’entraîner sur un million de photos. Où la précision va-t-elle aboutir ?",
+      "emptyChart": "Précision · graphique vide",
+      "ariaEmpty": "Graphique de précision vide, de 0 à 100 pour cent",
+      "ariaFilled": "Précision actuelle d’environ {accuracy} pour cent après {examples} exemples",
+      "chartMax": "100 %",
+      "chartMin": "0 %",
+      "chartEnd": "1 000 000",
+      "predictAria": "Où la précision va-t-elle aboutir ?",
+      "trainCta": "▶ Entraîner →",
+      "runSub": "Maintenant, il apprend de vos exemples – l’un après l’autre. Vous contrôlez la vitesse.",
+      "overTime": "Précision au fil du temps",
+      "examplesAcc": "{examples} exemples · ~{accuracy} %",
+      "drive": "Réglez le rythme",
+      "holdFf": "Maintenez pour avancer rapidement → 1 000 000",
+      "paceHint": "Appuyez sur Entraîner pour avancer d’un pas, ou maintenez pour foncer jusqu’à un million d’exemples.",
+      "plateauReached": "Plateau atteint…",
+      "payoffTitle": "~98 % – jamais 100 %.",
+      "yourBet": "Votre pari",
+      "payoffGuess": "Vous avez parié {bet}. Le modèle plafonne à 98 % – jamais 100 %.",
+      "payoffBody": "Une photo toute nouvelle peut toujours sembler un peu différente de tout ce que le modèle a vu. 98 % signifie « très probablement un chat », pas « prouvé ».",
+      "bets": {
+        "hundred": "Monte jusqu’à ~100 %",
+        "levels": "Plafonne sous 100 %",
+        "bounces": "Oscille"
+      },
+      "stages": {
+        "1": {
+          "prediction": "Chien · 52 %",
+          "result": "Faux · ajuster vers « chat »"
+        },
+        "2": {
+          "prediction": "Chat · 51 %",
+          "result": "Faux · ajuster vers « chien »"
+        },
+        "7": {
+          "prediction": "Chat · 63 %",
+          "result": "Correct"
+        },
+        "14": {
+          "prediction": "Chien · 55 %",
+          "result": "Encore faux",
+          "dipGloss": "Une bonne réponse ne fait pas tout le travail – la photo suivante est différente."
+        },
+        "100": {
+          "prediction": "Chat · 71 %",
+          "result": "Correct"
+        },
+        "1000": {
+          "prediction": "Chat · 84 %",
+          "result": "Correct"
+        },
+        "10000": {
+          "prediction": "Chat · 91 %",
+          "result": "Correct"
+        },
+        "100000": {
+          "prediction": "Chat · 95 %",
+          "result": "Correct"
+        },
+        "1000000": {
+          "prediction": "Chat · 97 %",
+          "result": "Correct"
+        }
+      }
+    },
+    "loop": {
+      "plaque": "La boucle",
+      "title": "Remettez la boucle dans l’ordre.",
+      "subhead": "Composez les cinq étapes que la machine répète – certaines cartes n’ont rien à faire là.",
+      "pickCard": "Choisissez une carte",
+      "pickHint": "Touchez pour placer la suivante, ou faites-la glisser sur une étape.",
+      "poolAria": "Cartes à placer",
+      "allPlaced": "Toutes les cartes sont placées.",
+      "build": "Construire la boucle",
+      "dropHint": "Déposez ou touchez une étape vide.",
+      "nextOpen": "Prochaine étape libre : {step}",
+      "completeHint": "Boucle complète – continuez ci-dessous.",
+      "removeAria": "Retirer {label} de l’étape {step}",
+      "dropOrTap": "Déposer ou toucher",
+      "waiting": "En attente…",
+      "empty": "Vide",
+      "runLoop": "Exécuter la boucle →",
+      "doesntBelong": "N’a pas sa place",
+      "rejectDecoy": "« {label} » n’a pas sa place ici.",
+      "rejectStep": "« {label} » n’est pas l’étape {step} – essayez une autre carte.",
+      "runTitle": "Le modèle apprend en répétant le même cycle.",
+      "runSub": "Appuyez pour un cycle. Maintenez pour accélérer.",
+      "ready": "Prêt – un appui = prédire → erreur → ajuster",
+      "loopsAcc": "boucles · ~{accuracy} % de précision",
+      "runCta": "▶ Exécuter la boucle →",
+      "holdAcc": "Maintenez pour accélérer → 1 000 000",
+      "holdHintEarly": "Touchez pour un cycle, ou maintenez pour filer jusqu’à un million de boucles.",
+      "holdHintLater": "Maintenez pour ressentir l’échelle – ou continuez d’appuyer une par une.",
+      "done": "Terminé",
+      "doneBody": "Un entraînement supplémentaire ne change plus grand-chose maintenant.",
+      "cards": {
+        "image": {
+          "label": "Image",
+          "gloss": "Un nouvel exemple arrive."
+        },
+        "prediction": {
+          "label": "Prédiction",
+          "gloss": "Le modèle fait sa meilleure estimation – avec un niveau de confiance."
+        },
+        "error": {
+          "label": "Mesurer l’erreur",
+          "gloss": "De combien s’est-il trompé, et dans quel sens ?"
+        },
+        "adjust": {
+          "label": "Ajuster",
+          "gloss": "Déplacez légèrement les valeurs internes dans ce sens."
+        },
+        "repeat": {
+          "label": "Répéter",
+          "gloss": "Refaites-le. Encore et encore. Des millions de fois."
+        },
+        "add-rule": {
+          "label": "Ajouter une règle"
+        },
+        "memorize": {
+          "label": "Mémoriser l’image"
+        }
+      },
+      "flashes": {
+        "0": {
+          "prediction": "Chien · 61 %",
+          "result": "Faux → ajuster vers « chat »"
+        },
+        "1": {
+          "prediction": "Chat · 54 %",
+          "result": "Faux → ajuster vers « chien »"
+        },
+        "2": {
+          "prediction": "Chat · 72 %",
+          "result": "Correct → petit ajustement"
+        },
+        "3": {
+          "prediction": "Chien · 48 %",
+          "result": "Faux → ajuster vers « chat »"
+        },
+        "4": {
+          "prediction": "Chat · 88 %",
+          "result": "Correct → ajustement minuscule"
+        }
+      }
+    },
+    "controlPanel": {
+      "plaque": "Sous le panneau",
+      "title": "Qu’est-ce qui est réellement ajusté ?",
+      "subhead": "Il y a 16 réglages dans le modèle. Lequel, selon vous, l’aide à reconnaître un chat ?",
+      "predEyebrow": "Prédiction · photo de chat",
+      "shifted": "A bougé – de nombreux cadrans à la fois",
+      "barely": "À peine bougé",
+      "guessHint": "À ce stade, vous n’avez pas besoin de comprendre les nombres. Faites simplement une supposition.",
+      "tapFirst": "Touchez un réglage",
+      "tapAnother": "Touchez un autre réglage",
+      "tapMore": "Touchez-en d’autres, ou faites-les bouger ensemble →",
+      "testAria": "Tester le réglage {label}",
+      "off": "désactivé",
+      "notTheOne": "Vous l’avez désactivé complètement – il dit toujours Chat · {confidence} %. Ce n’est pas le bon.",
+      "noCatDial": "Il n’y a pas de cadran « chat ». Le savoir est réparti entre tous – des milliers de petits votes, pas un seul interrupteur.",
+      "parameters": "Ils ont un nom – les paramètres. Un vrai modèle en compte de millions à des milliards.",
+      "tryADial": "Essayez un cadran",
+      "hintFirst": "Touchez un cadran à gauche pour le tester.",
+      "hintSecond": "Essayez-en un autre – ce n’était peut-être pas celui-là.",
+      "hintTogether": "Un seul cadran ne suffit pas. Faites-les bouger ensemble.",
+      "nudgeAll": "Faites-les tous bouger un peu →",
+      "seePoint": "Voir la conclusion",
+      "cta": "Continuer →"
+    },
+    "oneMore": {
+      "plaque": "Entraînement terminé",
+      "title": "Une photo de plus. Observez la courbe.",
+      "subNow": "Vous revenez à environ 98 % – là où l’entraînement a cessé de faire une grande différence.",
+      "subEarly": "Retour à l’exemple 1 – non entraîné, ~50 %. Même +1 photo. Observez l’impact.",
+      "compareAria": "Comparer le début de l’entraînement à maintenant",
+      "nowToggle": "Maintenant · 100 M",
+      "rewindToggle": "Revenir à l’exemple 1",
+      "chartEarly": "Exemple 1 · au début",
+      "chartNow": "Précision au fil du temps",
+      "examplesAcc": "{examples} exemples · ~{accuracy} %",
+      "aria": "Précision d’environ {accuracy} pour cent après {examples} exemples",
+      "twitchEarly": "Même +1 photo – bond de {delta}. L’expérience venait à peine de commencer.",
+      "twitchNow": "La courbe a bougé de {delta} – pratiquement plate.",
+      "reveal": "Au début, une photo le faisait beaucoup bouger. Maintenant, après cent millions, une photo de plus est un murmure. C’est pourquoi la courbe a atteint un plateau – l’apprentissage facile est déjà fait.",
+      "addCue": "Ajouter des exemples",
+      "showOne": "Montrez-lui encore un chat →",
+      "plusOne": "+1 photo →",
+      "alreadyDid": "+1 photo (déjà ajoutée)",
+      "plusMillion": "+1 000 000 de photos →",
+      "millionDone": "+1 000 000 ajoutées",
+      "wait": "Mais attendez… →",
+      "watchHint": "Observez la courbe à gauche – puis continuez.",
+      "deltaOne": "+0,001 %",
+      "deltaMillion": "+0,04 %",
+      "deltaEarly": "+18 %"
+    },
+    "labeled": {
+      "catch": {
+        "plaque": "Un problème",
+        "title": "Pour les chats, quelqu’un a marqué chaque photo « chat » ou « chien ».",
+        "subhead": "Mais à la leçon précédente, vous avez appris que ChatGPT apprenait de tout Internet – livres, code, conversations. Personne ne s’est assis pour étiqueter Internet.",
+        "question": "Comment a-t-il donc obtenu une « bonne réponse » pour mesurer son erreur ?",
+        "aria": "Comment a-t-il obtenu une bonne réponse ?",
+        "noted": "C’est noté – ne vérifiez pas encore. Essayons.",
+        "cta": "Essayer une phrase →"
+      },
+      "choices": {
+        "humans": "Des humains ont étiqueté chaque phrase à la main",
+        "text": "Le texte est son propre corrigé",
+        "none": "Il n’avait pas besoin de mesurer l’erreur"
+      },
+      "play": {
+        "plaque": "Texte à trous · {index}/{total}",
+        "title": "Devinez le mot suivant.",
+        "subhead": "Même boucle que pour les chats – mais la phrase est le corrigé.",
+        "authorRight": "L’auteur a écrit « {answer} ». Vous avez eu raison – et c’est l’étiquette. Personne ne l’a ajoutée.",
+        "authorOff": "L’auteur a écrit « {answer} ». Vous vous êtes trompé – et c’est l’étiquette. Personne ne l’a ajoutée.",
+        "authorAmbiguous": "L’auteur a écrit « {answer} ». Vous vous êtes trompé – et c’est quand même utile – et c’est l’étiquette. Personne ne l’a ajoutée.",
+        "closeMiss": "Même une réponse presque juste (« {guess} ») indique la direction – comme une mauvaise prédiction chat/chien.",
+        "next": "Phrase suivante →",
+        "seePoint": "Voir la conclusion →"
+      },
+      "rounds": {
+        "mat": {
+          "prompt": "Le chat s’est assis sur ___.",
+          "options": {
+            "mat": "le tapis",
+            "moon": "la lune",
+            "idea": "l’idée",
+            "carpet": "la moquette"
+          },
+          "answer": "le tapis"
+        },
+        "cup": {
+          "prompt": "Je lui ai versé une tasse de ___.",
+          "options": {
+            "coffee": "café",
+            "tea": "thé",
+            "rain": "pluie",
+            "code": "code"
+          },
+          "answer": "café"
+        },
+        "door": {
+          "prompt": "Elle a ouvert ___.",
+          "options": {
+            "door": "la porte",
+            "cloud": "le nuage",
+            "algorithm": "l’algorithme",
+            "purple": "le violet"
+          },
+          "answer": "la porte"
+        }
+      },
+      "reveal": {
+        "plaque": "Un problème",
+        "title": "Même boucle. Aucun étiqueteur.",
+        "subhead": "Vous venez de faire ce que fait un modèle de langage – deviner le mot suivant, le vérifier par rapport au vrai texte, ajuster. Internet n’avait pas besoin d’étiqueteurs. Chaque phrase est son propre corrigé.",
+        "earlierBet": "Votre pari précédent",
+        "youSaidHeld": "Vous avez dit : « {label} ». C’était juste.",
+        "youSaidMissed": "Vous avez dit : « {label} ». Ce que vous venez de faire est la réponse : le texte est son propre corrigé.",
+        "cats": "Chats :",
+        "catsBody": "un humain dit « chat ».",
+        "language": "Langage :",
+        "languageBody": "la phrase dit le mot suivant.",
+        "sameLoop": "Même boucle – seule la source de la bonne réponse a changé.",
+        "punchline": "Prédire → vérifier → ajuster → répéter. La seule chose qui change, c’est d’où vient la « bonne réponse »."
+      }
+    },
+    "history": {
+      "plaque": "Ce n’est pas nouveau",
+      "title": "Les machines apprennent ainsi depuis longtemps.",
+      "close": "L’idée d’apprendre de ses erreurs existe depuis des décennies. Ce qui a changé récemment, ce n’est pas l’idée – ce sont trois choses arrivées ensemble : assez de données, des ordinateurs assez rapides et de meilleures méthodes d’entraînement.",
+      "eras": {
+        "perceptron": {
+          "year": "1957–1958",
+          "label": "Perceptron",
+          "blurb": "Frank Rosenblatt construit une machine qui apprend des poids à partir d’exemples – le premier modèle entraînable. Sa règle est exactement l’idée que vous venez d’utiliser : lorsqu’il se trompe, il renforce les entrées qui pointaient vers la bonne réponse et affaiblit celles qui pointaient dans la mauvaise direction."
+        },
+        "backprop": {
+          "year": "Années 1980–1990",
+          "label": "L’ère de la rétropropagation",
+          "blurb": "Une méthode (la rétropropagation, popularisée en 1986) rend enfin pratique le calcul de la bonne direction pour chaque valeur d’un réseau à plusieurs couches – mais les ordinateurs et les jeux de données restent petits."
+        },
+        "scale": {
+          "year": "Années 2000–2010",
+          "label": "L’échelle arrive",
+          "blurb": "De grands jeux de données, du matériel plus rapide et de meilleures méthodes d’entraînement rendent pour la première fois efficace l’entraînement de modèles profonds."
+        }
+      }
+    },
+    "reflection": {
+      "plaque": "Journal de progression",
+      "titleCheck": "Faites-en la preuve vous-même.",
+      "titleComplete": "Complétez les phrases.",
+      "readBet": "Lire · votre pari",
+      "youBet": "Vous avez parié : {bet}.",
+      "unsure": "vous n’étiez pas encore sûr",
+      "watched": "Ce que vous avez vu : il modifie un peu ses valeurs internes, dans la direction indiquée par chaque erreur.",
+      "matched": "Cela correspond.",
+      "different": "Différent – et ce n’est pas grave.",
+      "gotAnswer": "Vous avez maintenant une réponse.",
+      "noBet": "Aucun pari antérieur enregistré – continuez avec la vérification ci-dessous.",
+      "doCheck": "Faire · une vérification",
+      "weatherQ": "Un modèle météo se trompe sur aujourd’hui. En suivant la boucle, que se passe-t-il ensuite ?",
+      "weatherAria": "Que se passe-t-il ensuite dans la boucle d’apprentissage ?",
+      "weatherYes": "Oui – mesurer l’écart, puis ajuster dans ce sens.",
+      "weatherClose": "Presque – la boucle mesure de combien il s’est trompé, puis ajuste.",
+      "noQuiz": "Pas de quiz. Remarquez simplement comment votre idée de « l’apprentissage » a changé.",
+      "writeLog": "Écrire · votre journal",
+      "beforeLabel": "Avant aujourd’hui, je pensais qu’une machine apprenait par…",
+      "beforePlaceholder": "la magie… la mémorisation… le suivi de règles…",
+      "afterLabel": "Maintenant, je pense qu’elle apprend en…",
+      "afterPlaceholder": "devinant, vérifiant, ajustant un peu, répétant…",
+      "save": "Enregistrer mon journal →",
+      "weather": {
+        "rule": "Il ajoute une règle sur les nuages",
+        "nudge": "Il mesure de combien il s’est trompé et ajuste ses valeurs dans ce sens",
+        "delete": "Il supprime les données du jour et recommence"
+      }
+    },
+    "closing": {
+      "takeaways": {
+        "plaque": "Entraînement terminé",
+        "title": "Points clés",
+        "cta": "Continuer →",
+        "items": {
+          "t1": "Une erreur n’est pas simplement « fausse » – elle indique une direction.",
+          "t2": "Le modèle ajuste un peu ses valeurs dans ce sens – des millions de fois.",
+          "t3": "La même boucle apprend le langage : le texte est son propre corrigé."
+        }
+      },
+      "final": {
+        "title": "Apprendre n’est pas de la magie.",
+        "body": "C’est le cycle répété qui consiste à prédire, mesurer l’erreur et apporter une petite amélioration ciblée – encore et encore.",
+        "model": "Votre modèle",
+        "started": "Il est parti d’un tirage à pile ou face. Il est maintenant à 98 %, après tout ce que vous lui avez fait subir.",
+        "cta": "Continuer →"
+      },
+      "transition": {
+        "line1": "Vous avez vu que la machine se modifie elle-même – et qu’elle sait toujours dans quel sens aller.",
+        "line2": "Mais qu’est-ce qui change exactement à l’intérieur ?",
+        "inside": "À l’intérieur de la machine qui apprend.",
+        "toLesson5": "Suivant : les réseaux de neurones",
+        "backHome": "Retour à l’accueil"
+      }
+    },
+    "seoSpine": {
+      "h1": "Comment fonctionne l’apprentissage automatique ?",
+      "lead": "L’apprentissage automatique permet à un système de progresser à partir d’exemples au lieu de suivre un recueil de règles fixe. Une machine apprend en faisant des prédictions, en mesurant l’erreur et en s’ajustant – encore et encore – pour mieux reconnaître les motifs présents dans ses données.",
+      "sections": [
+        {
+          "heading": "Comment une machine apprend-elle à partir de données ?",
+          "body": "Le modèle voit des exemples, produit un résultat et compare ce résultat à une cible ou à un signal. L’écart – l’erreur de prédiction – guide de petites mises à jour. Au fil de nombreux passages, ces mises à jour constituent la manière dont l’IA apprend à partir de données."
+        },
+        {
+          "heading": "Prédiction, erreur et ajustement",
+          "body": "Rien de mystique en une seule étape. L’apprentissage est un empilement de minuscules corrections : prédire, mesurer l’écart, ajuster légèrement les paramètres, répéter. Voilà l’apprentissage automatique expliqué au niveau qui compte pour l’intuition."
+        },
+        {
+          "heading": "Entraînement ou nouveaux cas",
+          "body": "Bien réussir sur les exemples d’entraînement ne suffit pas. Le vrai test, ce sont des entrées nouvelles que le système n’a pas mémorisées – la généralisation, et pas seulement l’ajustement à ce qu’il a déjà vu."
+        }
+      ]
+    }
+  },
+  "lessonsIndex": {
+    "breadcrumbHome": "Qu’est-ce que l’IA",
+    "breadcrumbCurrent": "Leçons",
+    "title": "Leçons interactives sur l’IA",
+    "lead": "Des leçons interactives gratuites sur le fonctionnement de l’intelligence artificielle – apprentissage automatique, réseaux de neurones, apprentissage profond, Transformers et LLM. Sans inscription.",
+    "preferIntro": "Vous préférez l’introduction complète ?",
+    "startHome": "Commencer par la page d’accueil",
+    "aboutCourse": "À propos de ce cours",
+    "entries": {
+      "lessons/1": {
+        "title": "Qu’est-ce que l’intelligence artificielle ? Une introduction interactive",
+        "description": "Découvrez ce qui est réellement considéré comme de l’IA – de ChatGPT aux outils du quotidien – et ce qui ne l’est pas. Une introduction interactive sans inscription."
+      },
+      "lessons/2": {
+        "title": "Pourquoi les règles ne suffisent pas à l’IA",
+        "description": "Voyez ce qui se passe quand on écrit l’intelligence sous forme de règles : les notes adhésives s’accumulent, les cas limites se multiplient et le système craque. Une leçon interactive sur l’IA."
+      },
+      "lessons/3": {
+        "title": "Comment les données ont changé l’intelligence artificielle",
+        "description": "Découvrez pourquoi apprendre à partir de données a transformé l’IA – et pourquoi des systèmes capables d’apprendre depuis des décennies n’ont décollé que lorsque les données et la puissance de calcul sont arrivées."
+      },
+      "lessons/4": {
+        "title": "Comment fonctionne l’apprentissage automatique ?",
+        "description": "Comment une machine apprend-elle à partir de données ? Découvrez la prédiction, l’erreur et les ajustements répétés – l’apprentissage automatique expliqué sans mur de jargon."
+      },
+      "lessons/5": {
+        "title": "Qu’est-ce qu’un réseau de neurones ?",
+        "description": "Qu’est-ce qu’un réseau de neurones et comment apprend-il ? Explorez les poids, les couches et la façon dont les réseaux reconnaissent des motifs – sans aucun calcul différentiel requis."
+      },
+      "lessons/6": {
+        "title": "Qu’est-ce que l’apprentissage profond ?",
+        "description": "L’apprentissage profond expliqué : pourquoi les réseaux de neurones sont profonds, ce qu’apprennent leurs couches, et ce qui devient possible quand les représentations s’empilent."
+      },
+      "lessons/7": {
+        "title": "Que sont les représentations apprises en IA ?",
+        "description": "L’apprentissage de représentations expliqué : comment les réseaux de neurones apprennent des caractéristiques, et en quoi cela diffère de l’ingénierie des caractéristiques faite à la main."
+      },
+      "lessons/8": {
+        "title": "Qu’est-ce qu’un Transformer ? Comment fonctionne l’attention",
+        "description": "Qu’est-ce qu’un Transformer et comment fonctionne l’attention ? La self-attention, pourquoi les Transformers ont été inventés, et comment les modèles prédisent la suite."
+      },
+      "lessons/working-with-llms": {
+        "title": "Comment fonctionnent réellement les grands modèles de langage ?",
+        "description": "Comment fonctionnent les LLM – tokens, prédiction du mot suivant et génération de texte par un modèle de langage ? Une leçon pratique et interactive. Gratuite, sans inscription."
+      },
+      "lessons/delegate-real-work": {
+        "title": "Qu’est-ce qui change quand l’IA fait le travail ?",
+        "description": "Découvrez ce qui change la première fois que l’IA fait le travail au lieu de simplement répondre à des questions – passation, jugement et présence dans la boucle."
+      },
+      "lessons/just-because-it-can": {
+        "title": "À quoi l’IA devrait-elle être autorisée à toucher ?",
+        "description": "Découvrez les connecteurs, les autorisations, et qui décide de ce qu’un assistant peut toucher lorsqu’il est relié à de vraies données et à de vrais comptes."
+      }
+    },
+    "breadcrumbAria": "Fil d’Ariane"
+  }
+}
